@@ -11423,6 +11423,22 @@
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
+      "PKR110_17.0.0.102(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "c66d40afc2adcbbfbe219bd066832efa",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-07",
+        "last_checked": "2026-12-07",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
       "PKR110_17.0.0.101(CN01)": {
         "arb": 0,
         "arb_detected": true,
@@ -11433,7 +11449,7 @@
         "is_incremental": false,
         "first_seen": "2026-11-03",
         "last_checked": "2026-11-03",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "CN"
