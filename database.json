@@ -4037,8 +4037,13 @@
         "status": "current",
         "is_hardcoded": false,
         "regions": [
-          "GLO"
-        ]
+          "GLO",
+          "EU"
+        ],
+        "md5_by_region": {
+          "GLO": "0f806a60891223c1e25e2eedd35a2d09",
+          "EU": "b5a68b547e212d9faf2adb59261951b3"
+        }
       },
       "CPH2609_16.0.5.1301(EX01)": {
         "arb": 0,
