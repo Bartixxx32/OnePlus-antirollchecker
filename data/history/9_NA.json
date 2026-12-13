@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "incremental",
-      "md5": "d4eae70a130e6e2d8eaaa1ec80ac0822"
+      "md5": "d4eae70a130e6e2d8eaaa1ec80ac0822",
+      "ota_version": "LE2115_11.H.29_3290_202510271426"
     }
   ],
   "device": "OnePlus 9",

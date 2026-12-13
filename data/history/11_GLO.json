@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "full",
-      "md5": "346a3349b4d31b5c8a14de6b0eb23b6d"
+      "md5": "346a3349b4d31b5c8a14de6b0eb23b6d",
+      "ota_version": "CPH2449_11.H.17_3170_202611170008"
     },
     {
       "version": "CPH2449_16.0.5.1002(EX01)",
@@ -21,7 +22,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "2989f602832ec78246156589950fdf2d",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "CPH2449_11.H.15_3150_202607172114"
     },
     {
       "version": "CPH2449_16.0.5.1301(EX01)",
@@ -61,7 +63,8 @@
       "first_seen": "2026-02-25",
       "last_checked": "2026-04-28",
       "status": "archived",
-      "md5": "8744bb0bfc9b3bc5e02bf0c3ad0d8352"
+      "md5": "8744bb0bfc9b3bc5e02bf0c3ad0d8352",
+      "ota_version": "CPH2449_11.H.11_3110_202601281935"
     },
     {
       "version": "CPH2449_14.0.0.833(EX01)",
@@ -71,7 +74,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-02-13",
       "status": "archived",
-      "md5": "b9d025ed11a63e79b8a27120f528bcd5"
+      "md5": "b9d025ed11a63e79b8a27120f528bcd5",
+      "ota_version": "CPH2449_11.C.60_1600_202410241807"
     },
     {
       "version": "CPH2449_14.0.0.304(EX01)",
@@ -91,7 +95,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "b5745266807941dfbd1740eb4d81b26c"
+      "md5": "b5745266807941dfbd1740eb4d81b26c",
+      "ota_version": "CPH2449_11.H.09_3090_202512180027"
     },
     {
       "version": "CPH2449_15.0.0.862(EX01)",
@@ -112,7 +117,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-04",
       "status": "archived",
-      "md5": "419b9c2222c3db98dd3dab2092b071ea"
+      "md5": "419b9c2222c3db98dd3dab2092b071ea",
+      "ota_version": "CPH2449_11.F.27_2270_202502182233"
     }
   ],
   "device": "OnePlus 11",

@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "package_type": "full",
-      "md5": "79b6018bda18016377577a6af4269785"
+      "md5": "79b6018bda18016377577a6af4269785",
+      "ota_version": "PJE110_11.F.21_3210_202611231131"
     },
     {
       "version": "PJE110_16.0.5.1301(CN01)",
@@ -81,7 +82,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-18",
       "status": "archived",
-      "md5": "aa6baa53941cb20c2cb430343c16bdba"
+      "md5": "aa6baa53941cb20c2cb430343c16bdba",
+      "ota_version": "PJE110_11.C.33_1330_202502131954"
     }
   ],
   "device": "OnePlus Ace 3",

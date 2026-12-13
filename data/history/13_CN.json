@@ -50,7 +50,8 @@
       "first_seen": "2026-07-10",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "d5a4233c25e2890a70909fc5eff74d7b"
+      "md5": "d5a4233c25e2890a70909fc5eff74d7b",
+      "ota_version": "PJZ110_11.C.91_1910_202607021252"
     },
     {
       "version": "PJZ110_16.0.8.301(CN01)",
@@ -121,7 +122,8 @@
       "first_seen": "2026-02-05",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "adbce2f7f46d081e68a87bb75b524fd0"
+      "md5": "adbce2f7f46d081e68a87bb75b524fd0",
+      "ota_version": "PJZ110_11.C.85_1850_202601281636"
     },
     {
       "version": "PJZ110_16.0.3.501(CN01)",

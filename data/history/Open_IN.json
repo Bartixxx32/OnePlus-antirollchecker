@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "full",
-      "md5": "da124246183d150b66ee3bbe45bf59bf"
+      "md5": "da124246183d150b66ee3bbe45bf59bf",
+      "ota_version": "CPH2551_11.H.11_4110_202611051435"
     },
     {
       "version": "CPH2551_16.0.5.1301(EX01)",

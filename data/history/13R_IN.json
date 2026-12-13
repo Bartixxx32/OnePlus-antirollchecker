@@ -60,7 +60,8 @@
       "first_seen": "2026-05-20",
       "last_checked": "2026-06-17",
       "status": "archived",
-      "md5": "2b16072f901557b5b6261f5a40288017"
+      "md5": "2b16072f901557b5b6261f5a40288017",
+      "ota_version": "CPH2691_11.F.52_2520_202605102102"
     },
     {
       "version": "CPH2691_16.0.5.701(EX01)",
@@ -120,7 +121,8 @@
       "first_seen": "2026-02-11",
       "last_checked": "2026-02-11",
       "status": "archived",
-      "md5": "bea10f391a69cffabf770457a1c65953"
+      "md5": "bea10f391a69cffabf770457a1c65953",
+      "ota_version": "CPH2691_11.F.30_2300_202511251316"
     }
   ],
   "device": "OnePlus 13R",

@@ -22,7 +22,8 @@
       "last_checked": "2026-11-27",
       "status": "archived",
       "package_type": "full",
-      "md5": "0a08fd5834434729c9fab6143d585947"
+      "md5": "0a08fd5834434729c9fab6143d585947",
+      "ota_version": "CPH2707_11.C.26_1260_202611172138"
     },
     {
       "version": "CPH2707_16.0.5.1301(EX01)",

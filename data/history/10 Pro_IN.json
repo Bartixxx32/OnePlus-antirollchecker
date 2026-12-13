@@ -8,7 +8,8 @@
       "first_seen": "2026-09-16",
       "last_checked": "2026-09-16",
       "status": "current",
-      "md5": "ca20a2980bb18361683843489f26c07a"
+      "md5": "ca20a2980bb18361683843489f26c07a",
+      "ota_version": "NE2211_11.C.60_1600_202310112228"
     },
     {
       "version": "NE2211_14.0.0.500(EX01)",
@@ -30,7 +31,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "88e0e6108203a30e4c5ad43319e67e37",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "NE2211_11.J.94_4940_202606122011"
     },
     {
       "version": "NE2211_16.0.3.520(EX01)",
@@ -50,7 +52,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-03-10",
       "status": "archived",
-      "md5": "e80f3c13212f59565f7d325c0545bfbb"
+      "md5": "e80f3c13212f59565f7d325c0545bfbb",
+      "ota_version": "NE2211_11.F.79_2790_202412202228"
     },
     {
       "version": "NE2211_14.0.0.300(EX01)",
@@ -60,7 +63,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-03-18",
       "status": "archived",
-      "md5": "6a3d5f4f7b52ef32358820b4adaa3b6c"
+      "md5": "6a3d5f4f7b52ef32358820b4adaa3b6c",
+      "ota_version": "NE2211_11.F.66_2660_202401032257"
     },
     {
       "version": "NE2211_16.0.3.510(EX01)",
@@ -90,7 +94,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-11",
       "status": "archived",
-      "md5": "2b63361c7ace205d733e9d7d1847b79e"
+      "md5": "2b63361c7ace205d733e9d7d1847b79e",
+      "ota_version": "NE2211_11.H.84_3840_202503211550"
     },
     {
       "version": "NE2211_15.0.0.1302(EX01)",

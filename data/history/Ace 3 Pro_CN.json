@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "package_type": "full",
-      "md5": "981bc64cd529498fe5eb0f7684fc3340"
+      "md5": "981bc64cd529498fe5eb0f7684fc3340",
+      "ota_version": "PJX110_11.F.11_3110_202611252004"
     },
     {
       "version": "PJX110_16.0.5.1301(CN01)",
@@ -20,7 +21,8 @@
       "first_seen": "2026-10-26",
       "last_checked": "2026-10-26",
       "status": "current",
-      "md5": "085e8b4d31677c1f4232480631533c67"
+      "md5": "085e8b4d31677c1f4232480631533c67",
+      "ota_version": "PJX110_11.F.18_2180_202610152246"
     },
     {
       "version": "PJX110_16.0.5.1001(CN01)",
@@ -31,7 +33,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "12acd5d1b01dc3a03fec06a9a4f1a9c3",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "PJX110_11.F.17_2170_202607201354"
     },
     {
       "version": "PJX110_16.0.5.701(CN01)",
@@ -41,7 +44,8 @@
       "first_seen": "2026-05-23",
       "last_checked": "2026-08-06",
       "status": "archived",
-      "md5": "7730a2a0baf2376a6bb857d9e9767c93"
+      "md5": "7730a2a0baf2376a6bb857d9e9767c93",
+      "ota_version": "PJX110_11.F.16_2160_202604131742"
     },
     {
       "version": "PJX110_14.1.0.510(CN01)",
@@ -51,7 +55,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-02-25",
       "status": "archived",
-      "md5": "8cd9735ba7301c2b9311f0a1aae46b75"
+      "md5": "8cd9735ba7301c2b9311f0a1aae46b75",
+      "ota_version": "PJX110_11.A.41_0410_202410221156"
     },
     {
       "version": "PJX110_16.0.1.301(CN01)",
@@ -61,7 +66,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "171c22c558cc25e3624419a11a80a420"
+      "md5": "171c22c558cc25e3624419a11a80a420",
+      "ota_version": "PJX110_11.F.12_2120_202511161234"
     },
     {
       "version": "PJX110_15.0.0.861(CN01)",
@@ -71,7 +77,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-10",
       "status": "archived",
-      "md5": "8b9af5316e75bf1a3332a3dae65deacf"
+      "md5": "8b9af5316e75bf1a3332a3dae65deacf",
+      "ota_version": "PJX110_11.C.39_1390_202510112122"
     },
     {
       "version": "PJX110_15.0.0.500(CN01)",
@@ -81,7 +88,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-06",
       "status": "archived",
-      "md5": "9d263a30644f553dcd0958a84c3894c3"
+      "md5": "9d263a30644f553dcd0958a84c3894c3",
+      "ota_version": "PJX110_11.C.21_1210_202501102256"
     }
   ],
   "device": "OnePlus Ace 3 Pro",

@@ -50,7 +50,8 @@
       "first_seen": "2026-07-14",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "9405af9464898ad1e50e14ab7d64baf9"
+      "md5": "9405af9464898ad1e50e14ab7d64baf9",
+      "ota_version": "PLR110_11.A.63_0630_202607031936"
     },
     {
       "version": "PLR110_16.0.8.301(CN01)",
@@ -110,7 +111,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-02-13",
       "status": "archived",
-      "md5": "273266741cdbcad2217c4c3d256a1853"
+      "md5": "273266741cdbcad2217c4c3d256a1853",
+      "ota_version": "PLR110_11.A.40_0400_202512250036"
     },
     {
       "version": "PLR110_16.0.1.308(CN01)",

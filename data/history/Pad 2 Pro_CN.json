@@ -10,7 +10,8 @@
       "last_checked": "2026-11-13",
       "status": "current",
       "package_type": "full",
-      "md5": "e08a8f50a437f32f57a027c8d87969d3"
+      "md5": "e08a8f50a437f32f57a027c8d87969d3",
+      "ota_version": "OPD2413_11.F.33_2330_202611050127"
     },
     {
       "version": "OPD2413_16.0.10.600(CN01)",
@@ -71,7 +72,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-05-22",
       "status": "archived",
-      "md5": "7af2eda10018ec1b4c0d66b1df258e55"
+      "md5": "7af2eda10018ec1b4c0d66b1df258e55",
+      "ota_version": "OPD2413_11.C.23_1230_202601200148"
     },
     {
       "version": "OPD2413_16.0.2.400(CN01)",

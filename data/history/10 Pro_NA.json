@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "incremental",
-      "md5": "d6c7913b2ae5dc9e4d7d9d619c0d5217"
+      "md5": "d6c7913b2ae5dc9e4d7d9d619c0d5217",
+      "ota_version": "NE2215_11.H.88_3880_202511060041"
     }
   ],
   "device": "OnePlus 10 Pro",

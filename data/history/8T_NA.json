@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "package_type": "incremental",
-      "md5": "87d85da1c6f67561034d2f712350a774"
+      "md5": "87d85da1c6f67561034d2f712350a774",
+      "ota_version": "KB2005_11.H.26_3260_202409291636"
     },
     {
       "version": "KB2005_11_F.67",

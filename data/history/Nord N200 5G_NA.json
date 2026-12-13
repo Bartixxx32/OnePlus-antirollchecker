@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "package_type": "incremental",
-      "md5": "a45075fea5890b88a4e47cb0bc73600b"
+      "md5": "a45075fea5890b88a4e47cb0bc73600b",
+      "ota_version": "DE2117_11.C.37_1370_202510212052"
     },
     {
       "version": "DE2117_11_C.34",

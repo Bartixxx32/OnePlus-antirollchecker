@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "full",
-      "md5": "e7af302fb008dbf86589c593d5d8d7da"
+      "md5": "e7af302fb008dbf86589c593d5d8d7da",
+      "ota_version": "CPH2649_11.H.08_3080_202611130253"
     },
     {
       "version": "CPH2649_17.0.0.102(EX01)",
@@ -152,7 +153,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "d9b18f26264785200dfcdf42e625338c",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "CPH2649_11.F.80_2800_202511110337"
     }
   ],
   "device": "OnePlus 13",

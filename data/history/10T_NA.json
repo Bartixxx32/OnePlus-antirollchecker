@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "incremental",
-      "md5": "edfa7fa9d888399b2149617dbdcb9e70"
+      "md5": "edfa7fa9d888399b2149617dbdcb9e70",
+      "ota_version": "CPH2417_11.H.83_3830_202601271336"
     }
   ],
   "device": "OnePlus 10T",

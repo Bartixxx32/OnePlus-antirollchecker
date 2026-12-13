@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "incremental",
-      "md5": "490322d1aabe9feea3d68b88433ae61b"
+      "md5": "490322d1aabe9feea3d68b88433ae61b",
+      "ota_version": "IN2015_11.F.75_2750_202511041649"
     }
   ],
   "device": "OnePlus 8",

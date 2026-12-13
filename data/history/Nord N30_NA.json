@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "incremental",
-      "md5": "21e30f2aa88d457aef59d1b30ddb8b24"
+      "md5": "21e30f2aa88d457aef59d1b30ddb8b24",
+      "ota_version": "CPH2513_11.C.83_1830_202606111432"
     },
     {
       "version": "CPH2513_11_C.62",
