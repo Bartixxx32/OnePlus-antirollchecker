@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "version": "CPH2611_16.0.5.1302(EX01)",
+      "arb": 0,
+      "major": 2,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "status": "current",
+      "package_type": "incremental",
+      "md5": "12851da78eadc2a9efb874af80b8abb3"
+    },
+    {
       "version": "CPH2611_16.0.5.1301(EX01)",
       "arb": 0,
       "major": 2,

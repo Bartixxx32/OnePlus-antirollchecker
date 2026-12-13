@@ -27,9 +27,10 @@
       "major": 2,
       "minor": 0,
       "first_seen": "2026-06-25",
-      "last_checked": "2026-11-08",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "88e0e6108203a30e4c5ad43319e67e37"
+      "md5": "88e0e6108203a30e4c5ad43319e67e37",
+      "package_type": "full"
     },
     {
       "version": "NE2211_16.0.3.520(EX01)",

@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "version": "OPD2403_17.0.0.101(EX01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "status": "current",
+      "package_type": "full",
+      "md5": "127695bcd96d7a30783a4f3dfac4ef98"
+    },
+    {
       "version": "OPD2403_16.0.5.1302(EX01)",
       "arb": 1,
       "major": 3,
@@ -8,7 +20,7 @@
       "arb_detected": true,
       "first_seen": "2026-11-25",
       "last_checked": "2026-11-25",
-      "status": "current",
+      "status": "archived",
       "package_type": "full",
       "md5": "7d01c195e08f4650ce0c635a39978d97"
     },

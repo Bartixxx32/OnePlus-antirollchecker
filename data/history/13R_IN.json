@@ -6,9 +6,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-10-31",
-      "last_checked": "2026-10-31",
+      "last_checked": "2026-12-13",
       "status": "current",
-      "md5": "cdf9aad40830604d9df60100a1778ef7"
+      "md5": "cdf9aad40830604d9df60100a1778ef7",
+      "package_type": "full"
     },
     {
       "version": "CPH2691_16.0.10.600(EX01)",
