@@ -54,7 +54,8 @@
       "first_seen": "2026-03-28",
       "last_checked": "2026-05-19",
       "status": "archived",
-      "md5": "75cb2c75c9f1c1c2c34515a6462b871a"
+      "md5": "75cb2c75c9f1c1c2c34515a6462b871a",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2663_15.0.0.401(EX01)",

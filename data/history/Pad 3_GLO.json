@@ -66,7 +66,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-26",
       "status": "archived",
-      "md5": "64101499d86baf3ef11eb91384f782fe"
+      "md5": "64101499d86baf3ef11eb91384f782fe",
+      "seed_status": "not_found"
     },
     {
       "version": "OPD2415_16.0.1.302(EX01)",

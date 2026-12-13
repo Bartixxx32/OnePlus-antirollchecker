@@ -154,7 +154,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-11",
       "status": "archived",
-      "md5": "e88c0d89f3feffed5dc9e8d5c4ce99fb"
+      "md5": "e88c0d89f3feffed5dc9e8d5c4ce99fb",
+      "ota_version": "PJZ110_11.C.83_1830_202512070008"
     },
     {
       "version": "PJZ110_16.0.1.303(CN01)",

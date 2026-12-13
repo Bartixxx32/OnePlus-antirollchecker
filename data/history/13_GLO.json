@@ -44,7 +44,8 @@
       "first_seen": "2026-08-21",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "3531ddd50c5b229d68a690de1e0a4103"
+      "md5": "3531ddd50c5b229d68a690de1e0a4103",
+      "ota_version": "CPH2653_11.F.93_2930_202608071055"
     },
     {
       "version": "CPH2653_16.0.9.402(EX01)",
@@ -98,7 +99,8 @@
       "first_seen": "2026-04-21",
       "last_checked": "2026-05-25",
       "status": "archived",
-      "md5": "bd7bffda1812ac8732704fb38a0fc1c8"
+      "md5": "bd7bffda1812ac8732704fb38a0fc1c8",
+      "ota_version": "CPH2653_11.F.88_2880_202604012206"
     },
     {
       "version": "CPH2653_16.0.5.701(EX01)",
@@ -108,7 +110,8 @@
       "first_seen": "2026-03-25",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "385877a9463d7b5de2f5a2ffea4a12d6"
+      "md5": "385877a9463d7b5de2f5a2ffea4a12d6",
+      "ota_version": "CPH2653_11.F.86_2860_202603061817"
     },
     {
       "version": "CPH2653_16.0.0.210(EX01)",

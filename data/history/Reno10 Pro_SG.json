@@ -42,7 +42,8 @@
       "first_seen": "2026-03-28",
       "last_checked": "2026-05-28",
       "status": "archived",
-      "md5": "308573b1553dc7381448f4a4a669b42c"
+      "md5": "308573b1553dc7381448f4a4a669b42c",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2525_15.0.0.1600(EX01)",
@@ -52,7 +53,8 @@
       "first_seen": "2026-03-10",
       "last_checked": "2026-03-27",
       "status": "archived",
-      "md5": "3835050ceee6140cf06affe9cf7db263"
+      "md5": "3835050ceee6140cf06affe9cf7db263",
+      "seed_status": "not_found"
     }
   ],
   "device": "Oppo Reno10 Pro",
