@@ -185,7 +185,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
 | Global | CPH2769 | CPH2769_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>e733849115b91c35b76f25e000f336f2</code></details><br><details><summary>OTA Seed</summary><code>CPH2769_11.C.17_1170_202611052047</code></details> | **0** | Major: 3, Minor: 0 | 2026-11-26 | ✅ Safe |
-| Europe | CPH2769 | CPH2769_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>5ebd65fa2f75a2cf4e3c1d866ac15e49</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-02 | ✅ Safe |
+| Europe | CPH2769 | CPH2769_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>5ebd65fa2f75a2cf4e3c1d866ac15e49</code></details><br><details><summary>OTA Seed</summary><code>CPH2769_11.C.17_1170_202611052047</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-02 | ✅ Safe |
 | India | CPH2767 | CPH2767_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>e632730641900aa4f8e4239d90d0e403</code></details><br><details><summary>OTA Seed</summary><code>CPH2767_11.C.17_1170_202611052046</code></details> | **0** | Major: 3, Minor: 0 | 2026-11-16 | ✅ Safe |
 | North America | CPH2771 | CPH2771_17.0.1.200(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>7e582b99e7cadf24fbb5bf379bc2dbdb</code></details><br><details><summary>OTA Seed</summary><code>CPH2771_11.C.17_1170_202611052046</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-13 | ✅ Safe |
 
@@ -214,8 +214,8 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 |:---|:---|:---|:---|:---|
 | CPH2769_17.0.0.106(EX01)<br><details><summary>MD5</summary><code>26d67036e96c9e109c02bea7dc50210f</code></details><br><details><summary>OTA Seed</summary><code>CPH2769_11.A.16_1160_202610211249</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-13 | ✅ Safe |
 | CPH2769_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>4a2db16fc788b2a287e2fe069af46c53</code></details><br><details><summary>OTA Seed</summary><code>CPH2769_11.A.52_0520_202609111127</code></details> | 0 | Major: 3, Minor: 0 | 2026-10-09 | ✅ Safe |
-| CPH2769_16.0.10.500(EX01)<br><details><summary>MD5</summary><code>cd3119ca3a50d88cbfb21ea5f7f2dc00</code></details> | 0 | Major: 3, Minor: 0 | 2026-09-09 | ✅ Safe |
-| CPH2769_16.0.9.401(EX01)<br><details><summary>MD5</summary><code>6274539f5aacc16ad7fd85a08989eca6</code></details> | 0 | Major: 3, Minor: 0 | 2026-08-24 | ✅ Safe |
+| CPH2769_16.0.10.500(EX01)<br><details><summary>MD5</summary><code>cd3119ca3a50d88cbfb21ea5f7f2dc00</code></details><br><details><summary>OTA Seed</summary><code>CPH2769_11.A.51_0510_202608102211</code></details> | 0 | Major: 3, Minor: 0 | 2026-09-09 | ✅ Safe |
+| CPH2769_16.0.9.401(EX01)<br><details><summary>MD5</summary><code>6274539f5aacc16ad7fd85a08989eca6</code></details><br><details><summary>OTA Seed</summary><code>CPH2769_11.A.49_0490_202607102252</code></details> | 0 | Major: 3, Minor: 0 | 2026-08-24 | ✅ Safe |
 | CPH2769_16.0.8.300(EX01)<br><details><summary>MD5</summary><code>8a6301512fb52435b326267dbcda4b1d</code></details><br><details><summary>OTA Seed</summary><code>CPH2769_11.A.47_0470_202606060132</code></details> | 0 | Major: 3, Minor: 0 | 2026-11-08 | ✅ Safe |
 | CPH2769_16.0.7.200(EX01)<br><details><summary>MD5</summary><code>954065b5798bb138339848fd8249a71f</code></details><br><details><summary>OTA Seed</summary><code>CPH2769_11.A.46_0460_202605090142</code></details> | 0 | Major: 3, Minor: 0 | 2026-06-26 | ✅ Safe |
 | CPH2769_16.0.5.703(EX01)<br><details><summary>MD5</summary><code>d2fe430aa902110c362112888bc3046e</code></details><br><details><summary>OTA Seed</summary><code>CPH2769_11.A.38_0380_202604021323</code></details> | 0 | Major: 3, Minor: 0 | 2026-05-20 | ✅ Safe |
@@ -300,13 +300,13 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 |:---|:---|:---|:---|:---|
 | CPH2653_17.0.0.102(EX01)<br><details><summary>MD5</summary><code>04bb82938d782824efb252891dc2b806</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.05_3050_202610210134</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-03 | ❌ Protected |
 | CPH2653_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>d1ad561d34a539c2c5bf3005bc2bc0ef</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.94_2940_202609141259</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-12 | ❌ Protected |
-| CPH2653_16.0.10.501(EX01)<br><details><summary>MD5</summary><code>3531ddd50c5b229d68a690de1e0a4103</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
+| CPH2653_16.0.10.501(EX01)<br><details><summary>MD5</summary><code>3531ddd50c5b229d68a690de1e0a4103</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.93_2930_202608071055</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
 | CPH2653_16.0.9.402(EX01)<br><details><summary>MD5</summary><code>e3f642ed721b645660403fdda8b842c6</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.92_2920_202607071721</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-29 | ❌ Protected |
 | CPH2653_16.0.9.401(EX01)<br><details><summary>MD5</summary><code>c2efa338e688545a0b568ea6bb381dc7</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.91_2910_202607050051</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-28 | ❌ Protected |
 | CPH2653_16.0.8.301(EX01)<br><details><summary>MD5</summary><code>fd6b67496242dce6b2201add3ddddced</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.90_2900_202606032317</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-17 | ❌ Protected |
 | CPH2653_16.0.7.201(EX01)<br><details><summary>MD5</summary><code>677bceae8e8b2ebd370d5c06e0ae2ce8</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.89_2890_202605091219</code></details> | 1 | Major: 3, Minor: 0 | 2026-06-24 | ❌ Protected |
-| CPH2653_16.0.5.703(EX01)<br><details><summary>MD5</summary><code>bd7bffda1812ac8732704fb38a0fc1c8</code></details> | 1 | Major: 3, Minor: 0 | 2026-05-25 | ❌ Protected |
-| CPH2653_16.0.5.701(EX01)<br><details><summary>MD5</summary><code>385877a9463d7b5de2f5a2ffea4a12d6</code></details> | 1 | Major: 3, Minor: 0 | 2026-04-20 | ❌ Protected |
+| CPH2653_16.0.5.703(EX01)<br><details><summary>MD5</summary><code>bd7bffda1812ac8732704fb38a0fc1c8</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.88_2880_202604012206</code></details> | 1 | Major: 3, Minor: 0 | 2026-05-25 | ❌ Protected |
+| CPH2653_16.0.5.701(EX01)<br><details><summary>MD5</summary><code>385877a9463d7b5de2f5a2ffea4a12d6</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.86_2860_202603061817</code></details> | 1 | Major: 3, Minor: 0 | 2026-04-20 | ❌ Protected |
 | CPH2653_16.0.3.501(EX01)<br><details><summary>MD5</summary><code>55382e1f872388d09a539d64ce09d65e</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.85_2850_202601060236</code></details> | 1 | Major: 3, Minor: 0 | 2026-03-24 | ❌ Protected |
 | CPH2653_16.0.2.402(EX01)<br><details><summary>MD5</summary><code>515f5110ca780fda710ef1ff1ad9f100</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.83_2830_202512070006</code></details> | 0 | Major: 3, Minor: 0 | 2026-11-08 | ✅ Safe |
 | CPH2653_16.0.1.304(EX01)<br><details><summary>MD5</summary><code>e854bde9b2f472d1cfb499c886b1cbe9</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.80_2800_202511110338</code></details> | 0 | Major: 3, Minor: 0 | 2026-02-06 | ✅ Safe |
@@ -321,9 +321,9 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
 | CPH2653_17.0.0.102(EX01)<br><details><summary>MD5</summary><code>a5c990650585cb4733365ae6171b8a68</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.05_3050_202610210134</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
-| CPH2653_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>d163fc51f9629c2f2ba6b6cc557a1f95</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
+| CPH2653_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>d163fc51f9629c2f2ba6b6cc557a1f95</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.94_2940_202609141259</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
 | CPH2653_16.0.10.501(EX01)<br><details><summary>MD5</summary><code>430b63773eaeab3f03df9aeafcf72873</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.93_2930_202608071055</code></details> | 1 | Major: 3, Minor: 0 | 2026-09-16 | ❌ Protected |
-| CPH2653_16.0.9.401(EX01)<br><details><summary>MD5</summary><code>4e82c1e89828c614b644a9ea908d972a</code></details> | 1 | Major: 3, Minor: 0 | 2026-08-22 | ❌ Protected |
+| CPH2653_16.0.9.401(EX01)<br><details><summary>MD5</summary><code>4e82c1e89828c614b644a9ea908d972a</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.91_2910_202607050051</code></details> | 1 | Major: 3, Minor: 0 | 2026-08-22 | ❌ Protected |
 | CPH2653_16.0.8.301(EX01)<br><details><summary>MD5</summary><code>bf13e97fa069c2b690e3a9997593baef</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.90_2900_202606032317</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-27 | ❌ Protected |
 | CPH2653_16.0.7.201(EX01)<br><details><summary>MD5</summary><code>bb0f615b0156ac9a9ab2df48d9530b3b</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.89_2890_202605091219</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
 | CPH2653_16.0.5.703(EX01)<br><details><summary>MD5</summary><code>5eb404fefe6c48fd4996f25bda682034</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.F.88_2880_202604012206</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
@@ -341,19 +341,19 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| CPH2649_17.0.0.102(EX01)<br><details><summary>MD5</summary><code>c30c01967a0fef250a69608d7173592d</code></details> | 1 | Major: 3, Minor: 0 | 2026-10-28 | ❌ Protected |
+| CPH2649_17.0.0.102(EX01)<br><details><summary>MD5</summary><code>c30c01967a0fef250a69608d7173592d</code></details><br><details><summary>OTA Seed</summary><code>CPH2649_11.H.05_3050_202610210133</code></details> | 1 | Major: 3, Minor: 0 | 2026-10-28 | ❌ Protected |
 | CPH2649_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>5e117f0e20529af43b280c82a6e88458</code></details><br><details><summary>OTA Seed</summary><code>CPH2649_11.F.94_2940_202609141258</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-12 | ❌ Protected |
 | CPH2649_16.0.10.501(EX01)<br><details><summary>MD5</summary><code>32b8fa2cd3cc2d8e5ff1b7411211529a</code></details><br><details><summary>OTA Seed</summary><code>CPH2649_11.F.93_2930_202608071054</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
 | CPH2649_16.0.9.402(EX01)<br><details><summary>MD5</summary><code>5f1e9815a8171f76d276fe160b26c8b7</code></details><br><details><summary>OTA Seed</summary><code>CPH2649_11.F.92_2920_202607071720</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-28 | ❌ Protected |
 | CPH2649_16.0.9.401(EX01)<br><details><summary>MD5</summary><code>83949d825358fae6d52acdfa2c9bdaca</code></details><br><details><summary>OTA Seed</summary><code>CPH2649_11.F.91_2910_202607050050</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-23 | ❌ Protected |
 | CPH2649_16.0.8.301(EX01)<br><details><summary>MD5</summary><code>1a3a1364e8ed5bae71a0bab4008b0485</code></details><br><details><summary>OTA Seed</summary><code>CPH2649_11.F.90_2900_202606032316</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-13 | ❌ Protected |
 | CPH2649_16.0.7.201(EX01)<br><details><summary>MD5</summary><code>5d9c6f88d64fff22d6f6ca659e4dfc1f</code></details><br><details><summary>OTA Seed</summary><code>CPH2649_11.F.89_2890_202605091218</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
-| CPH2649_16.0.5.703(EX01)<br><details><summary>MD5</summary><code>0efa2594bf5466c84bafd4e19073d95e</code></details> | 1 | Major: 3, Minor: 0 | 2026-05-14 | ❌ Protected |
+| CPH2649_16.0.5.703(EX01)<br><details><summary>MD5</summary><code>0efa2594bf5466c84bafd4e19073d95e</code></details><br><details><summary>OTA Seed</summary><code>CPH2649_11.F.88_2880_202604012207</code></details> | 1 | Major: 3, Minor: 0 | 2026-05-14 | ❌ Protected |
 | CPH2649_16.0.5.701(EX01)<br><details><summary>MD5</summary><code>6998133c921d754bf06e693455aabcdc</code></details><br><details><summary>OTA Seed</summary><code>CPH2649_11.F.86_2860_202603061816</code></details> | 1 | Major: 3, Minor: 0 | 2026-04-13 | ❌ Protected |
 | CPH2649_16.0.3.501(EX01)<br><details><summary>MD5</summary><code>c5987fd6c9052e39b5dce573883b2f97</code></details><br><details><summary>OTA Seed</summary><code>CPH2649_11.F.85_2850_202601060235</code></details> | 1 | Major: 3, Minor: 0 | 2026-03-16 | ❌ Protected |
 | CPH2649_16.0.2.402(EX01)<br><details><summary>MD5</summary><code>b8bb28a60b49b828a5e5fb93a9a76c55</code></details><br><details><summary>OTA Seed</summary><code>CPH2649_11.F.83_2830_202512070007</code></details> | 0 | Major: 3, Minor: 0 | 2026-03-18 | ✅ Safe |
 | CPH2649_16.0.1.304(EX01)<br><details><summary>MD5</summary><code>d9b18f26264785200dfcdf42e625338c</code></details><br><details><summary>OTA Seed</summary><code>CPH2649_11.F.80_2800_202511110337</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-13 | ✅ Safe |
-| CPH2649_16.0.0.210(EX01)<br><details><summary>MD5</summary><code>9207f5e5aa09b192946b30026f6569d3</code></details> | 0 | Major: 3, Minor: 0 | 2026-02-13 | ✅ Safe |
+| CPH2649_16.0.0.210(EX01)<br><details><summary>MD5</summary><code>9207f5e5aa09b192946b30026f6569d3</code></details><br><details><summary>OTA Seed</summary><code>CPH2649_11.F.74_2740_202510230519</code></details> | 0 | Major: 3, Minor: 0 | 2026-02-13 | ✅ Safe |
 | CPH2649_15.0.0.860(EX01)<br><details><summary>MD5</summary><code>7792bdabc5d756298ab6891d6fa4711c</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.C.70_1700_202510060039</code></details> | 0 | Major: 3, Minor: 0 | 2026-03-10 | ✅ Safe |
 
 </details>
@@ -395,7 +395,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | PJZ110_16.0.5.701(CN01)<br><details><summary>MD5</summary><code>552380013ed612435e17774068d3dc38</code></details><br><details><summary>OTA Seed</summary><code>PJZ110_11.C.86_1860_202603040058</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
 | PJZ110_16.0.3.502(CN01)<br><details><summary>MD5</summary><code>adbce2f7f46d081e68a87bb75b524fd0</code></details><br><details><summary>OTA Seed</summary><code>PJZ110_11.C.85_1850_202601281636</code></details> | 1 | Major: 3, Minor: 0 | 2026-04-20 | ❌ Protected |
 | PJZ110_16.0.3.501(CN01)<br><details><summary>MD5</summary><code>084a427ff00012ce4b2dbeb683f1601d</code></details><br><details><summary>OTA Seed</summary><code>PJZ110_11.C.84_1840_202601060309</code></details> | 1 | Major: 3, Minor: 0 | 2026-02-04 | ❌ Protected |
-| PJZ110_16.0.2.403(CN01)<br><details><summary>MD5</summary><code>e88c0d89f3feffed5dc9e8d5c4ce99fb</code></details> | 0 | Major: 3, Minor: 0 | 2026-02-11 | ✅ Safe |
+| PJZ110_16.0.2.403(CN01)<br><details><summary>MD5</summary><code>e88c0d89f3feffed5dc9e8d5c4ce99fb</code></details><br><details><summary>OTA Seed</summary><code>PJZ110_11.C.83_1830_202512070008</code></details> | 0 | Major: 3, Minor: 0 | 2026-02-11 | ✅ Safe |
 | PJZ110_16.0.1.303(CN01)<br><details><summary>MD5</summary><code>bbe9311fd7953f89af8faa8863920654</code></details><br><details><summary>OTA Seed</summary><code>PJZ110_11.C.80_1800_202511091616</code></details> | 0 | Major: 3, Minor: 0 | 2026-03-18 | ✅ Safe |
 | PJZ110_16.0.0.212(EX01)<br><details><summary>MD5</summary><code>2cd31ab98ebfd28e0331bcabdffcb976</code></details><br><details><summary>OTA Seed</summary><code>PJZ110_11.C.74_1740_202510242212</code></details> | 0 | Major: 3, Minor: 0 | 2026-02-13 | ✅ Safe |
 
@@ -530,10 +530,10 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | CPH2723_16.0.9.401(EX01)<br><details><summary>MD5</summary><code>7d7b89ad8e72342568a0dee0dc9764c1</code></details><br><details><summary>OTA Seed</summary><code>CPH2723_11.C.55_1550_202607141013</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
 | CPH2723_16.0.9.400(EX01)<br><details><summary>MD5</summary><code>cfd062e1bdae9086d9f587c9e6c2b84c</code></details><br><details><summary>OTA Seed</summary><code>CPH2723_11.C.50_1500_202607051932</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-23 | ❌ Protected |
 | CPH2723_16.0.8.301(EX01)<br><details><summary>MD5</summary><code>d3207cb91375529ce63c57b0e8c8ac1c</code></details><br><details><summary>OTA Seed</summary><code>CPH2723_11.C.48_1480_202606072112</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-13 | ❌ Protected |
-| CPH2723_16.0.7.200(EX01)<br><details><summary>MD5</summary><code>464bf8a0901693b5540818d5f59ce50f</code></details> | 1 | Major: 3, Minor: 0 | 2026-06-12 | ❌ Protected |
+| CPH2723_16.0.7.200(EX01)<br><details><summary>MD5</summary><code>464bf8a0901693b5540818d5f59ce50f</code></details><br><details><summary>OTA Seed</summary><code>CPH2723_11.C.45_1450_202605070200</code></details> | 1 | Major: 3, Minor: 0 | 2026-06-12 | ❌ Protected |
 | CPH2723_16.0.5.700(EX01)<br><details><summary>MD5</summary><code>7352d39b42bef6e0bc79263925e4df51</code></details><br><details><summary>OTA Seed</summary><code>CPH2723_11.C.40_1400_202603061042</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
-| CPH2723_16.0.3.501(EX01)<br><details><summary>MD5</summary><code>8d3c3d88720a2097c02e7de193a9d969</code></details> | 1 | Major: 3, Minor: 0 | 2026-03-13 | ❌ Protected |
-| CPH2723_16.0.2.400(EX01)<br><details><summary>MD5</summary><code>83966b4ce06e0839f885db0f1f32d674</code></details> | 0 | Major: 3, Minor: 0 | 2026-03-18 | ✅ Safe |
+| CPH2723_16.0.3.501(EX01)<br><details><summary>MD5</summary><code>8d3c3d88720a2097c02e7de193a9d969</code></details><br><details><summary>OTA Seed</summary><code>CPH2723_11.C.39_1390_202601071154</code></details> | 1 | Major: 3, Minor: 0 | 2026-03-13 | ❌ Protected |
+| CPH2723_16.0.2.400(EX01)<br><details><summary>MD5</summary><code>83966b4ce06e0839f885db0f1f32d674</code></details><br><details><summary>OTA Seed</summary><code>CPH2723_11.C.38_1380_202512071936</code></details> | 0 | Major: 3, Minor: 0 | 2026-03-18 | ✅ Safe |
 | CPH2723_16.0.1.303(EX01)<br><details><summary>MD5</summary><code>7f19055c5ac85499a884c510e6494423</code></details><br><details><summary>OTA Seed</summary><code>CPH2723_11.C.37_1370_202511110304</code></details> | 0 | Major: 3, Minor: 0 | 2026-03-12 | ✅ Safe |
 | CPH2723_16.0.0.211(EX01)<br><details><summary>MD5</summary><code>b8f70c2ec2e24c9bcadfcae362580780</code></details><br><details><summary>OTA Seed</summary><code>CPH2723_11.C.32_1320_202510231252</code></details> | 0 | Major: 3, Minor: 0 | 2026-04-20 | ✅ Safe |
 | CPH2723_15.0.2.601(EX01)<br><details><summary>MD5</summary><code>295320daf7b8f7c7299c0be010a689c4</code></details><br><details><summary>OTA Seed</summary><code>CPH2723_11.A.55_0550_202508261950</code></details> | 0 | Major: 3, Minor: 0 | 2026-03-12 | ✅ Safe |
@@ -1205,10 +1205,10 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 |:---|:---|:---|:---|:---|
 | CPH2793_16.0.5.1300(EX01)<br><details><summary>MD5</summary><code>b418e789f745b84ee037ca44f4f32a15</code></details><br><details><summary>OTA Seed</summary><code>CPH2793_11.A.23_0230_202610122110</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-13 | ✅ Safe |
 | CPH2793_16.0.5.1200(EX01)<br><details><summary>MD5</summary><code>aaea1aa12e925aedb5d0a97be21e9bf0</code></details><br><details><summary>OTA Seed</summary><code>CPH2793_11.A.22_0220_202608072000</code></details> | 0 | Major: 3, Minor: 0 | 2026-09-09 | ✅ Safe |
-| CPH2793_16.0.5.1000(EX01)<br><details><summary>MD5</summary><code>5b4905ed21df9b065f5a18a275d1fc83</code></details> | 0 | Major: 3, Minor: 0 | 2026-11-08 | ✅ Safe |
-| CPH2793_16.0.5.901(EX01)<br><details><summary>MD5</summary><code>0a03056a6010d1bbfc876f8e0590e46d</code></details> | 0 | Major: 3, Minor: 0 | 2026-06-23 | ✅ Safe |
+| CPH2793_16.0.5.1000(EX01)<br><details><summary>MD5</summary><code>5b4905ed21df9b065f5a18a275d1fc83</code></details><br><details><summary>OTA Seed</summary><code>CPH2793_11.A.21_0210_202606131710</code></details> | 0 | Major: 3, Minor: 0 | 2026-11-08 | ✅ Safe |
+| CPH2793_16.0.5.901(EX01)<br><details><summary>MD5</summary><code>0a03056a6010d1bbfc876f8e0590e46d</code></details><br><details><summary>OTA Seed</summary><code>CPH2793_11.A.20_0200_202605222024</code></details> | 0 | Major: 3, Minor: 0 | 2026-06-23 | ✅ Safe |
 | CPH2793_16.0.5.702(EX01)<br><details><summary>MD5</summary><code>c69e38c64e0a5cb3d6ebb81be977e068</code></details><br><details><summary>OTA Seed</summary><code>CPH2793_11.A.17_0170_202604202244</code></details> | 0 | Major: 3, Minor: 0 | 2026-05-28 | ✅ Safe |
-| CPH2793_16.0.5.701(EX01)<br><details><summary>MD5</summary><code>56285eae96225639455ced95c7228801</code></details> | 0 | Major: 3, Minor: 0 | 2026-11-08 | ✅ Safe |
+| CPH2793_16.0.5.701(EX01)<br><details><summary>MD5</summary><code>56285eae96225639455ced95c7228801</code></details><br><details><summary>OTA Seed</summary><code>CPH2793_11.A.16_0160_202603242324</code></details> | 0 | Major: 3, Minor: 0 | 2026-11-08 | ✅ Safe |
 
 </details>
 
@@ -2534,4 +2534,4 @@ Prefer a native mobile experience? We have an official Android app on F-Droid! C
 > **Important:** The bot **only** works within this group to prevent spam and ensure availability. DM checks are disabled.
 
 ---
-*Last updated: 2026-12-13 05:52 UTC*
+*Last updated: 2026-12-13 05:56 UTC*

@@ -20,7 +20,8 @@
       "first_seen": "2026-07-08",
       "last_checked": "2026-07-28",
       "status": "archived",
-      "md5": "51f6e934a1f55bd32fe46026895d55ab"
+      "md5": "51f6e934a1f55bd32fe46026895d55ab",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2525_15.0.0.1801(EX01)",

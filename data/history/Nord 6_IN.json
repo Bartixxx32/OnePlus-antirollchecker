@@ -44,7 +44,8 @@
       "first_seen": "2026-06-24",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "5b4905ed21df9b065f5a18a275d1fc83"
+      "md5": "5b4905ed21df9b065f5a18a275d1fc83",
+      "ota_version": "CPH2793_11.A.21_0210_202606131710"
     },
     {
       "version": "CPH2793_16.0.5.901(EX01)",
@@ -54,7 +55,8 @@
       "first_seen": "2026-05-29",
       "last_checked": "2026-06-23",
       "status": "archived",
-      "md5": "0a03056a6010d1bbfc876f8e0590e46d"
+      "md5": "0a03056a6010d1bbfc876f8e0590e46d",
+      "ota_version": "CPH2793_11.A.20_0200_202605222024"
     },
     {
       "version": "CPH2793_16.0.5.702(EX01)",
@@ -75,7 +77,8 @@
       "first_seen": "2026-04-16",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "56285eae96225639455ced95c7228801"
+      "md5": "56285eae96225639455ced95c7228801",
+      "ota_version": "CPH2793_11.A.16_0160_202603242324"
     }
   ],
   "device": "OnePlus Nord 6",
