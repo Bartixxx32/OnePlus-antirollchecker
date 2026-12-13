@@ -45,7 +45,8 @@
       "last_checked": "2026-11-09",
       "status": "archived",
       "md5": "8c422427ca613c06ea1a5675893a6fa7",
-      "package_type": "incremental"
+      "package_type": "incremental",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2583_16.0.10.501(EX01)",

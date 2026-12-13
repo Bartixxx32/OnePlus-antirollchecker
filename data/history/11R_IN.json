@@ -55,7 +55,8 @@
       "first_seen": "2026-03-10",
       "last_checked": "2026-05-22",
       "status": "archived",
-      "md5": "be9da74a7e6549b50b667f9420d1df84"
+      "md5": "be9da74a7e6549b50b667f9420d1df84",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2487_14.0.0.300(EX01)",
@@ -87,7 +88,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-09",
       "status": "archived",
-      "md5": "d81040f0f7c1ce65b89094847abbec6a"
+      "md5": "d81040f0f7c1ce65b89094847abbec6a",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2487_15.0.0.870(EX01)",

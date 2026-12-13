@@ -10,7 +10,8 @@
       "last_checked": "2026-11-26",
       "status": "current",
       "package_type": "full",
-      "md5": "f7d10f5a3f0de4e509f8d8b369bdd79a"
+      "md5": "f7d10f5a3f0de4e509f8d8b369bdd79a",
+      "seed_status": "not_found"
     },
     {
       "version": "OPD2403_16.0.5.1301(EX01)",
@@ -20,7 +21,8 @@
       "first_seen": "2026-09-25",
       "last_checked": "2026-09-25",
       "status": "archived",
-      "md5": "5ac05b3d73acbda3b6b108a888856238"
+      "md5": "5ac05b3d73acbda3b6b108a888856238",
+      "seed_status": "not_found"
     },
     {
       "version": "OPD2403_16.0.5.1002(EX01)",
@@ -30,7 +32,8 @@
       "first_seen": "2026-07-29",
       "last_checked": "2026-07-29",
       "status": "archived",
-      "md5": "21569a230e8d2ba0e284cfd09b38bd4e"
+      "md5": "21569a230e8d2ba0e284cfd09b38bd4e",
+      "seed_status": "not_found"
     },
     {
       "version": "OPD2403_16.0.5.702(EX01)",
@@ -40,7 +43,8 @@
       "first_seen": "2026-05-23",
       "last_checked": "2026-07-27",
       "status": "archived",
-      "md5": "781a23dab883a68036e86367a2bee006"
+      "md5": "781a23dab883a68036e86367a2bee006",
+      "seed_status": "not_found"
     },
     {
       "version": "OPD2403_16.0.5.701(EX01)",
@@ -50,7 +54,8 @@
       "first_seen": "2026-03-26",
       "last_checked": "2026-05-22",
       "status": "archived",
-      "md5": "a2af0d57211c379b8bf70f5a0bd381a5"
+      "md5": "a2af0d57211c379b8bf70f5a0bd381a5",
+      "seed_status": "not_found"
     },
     {
       "version": "OPD2403_16.0.3.501(EX01)",
@@ -60,7 +65,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-26",
       "status": "archived",
-      "md5": "dcf3998f433db53966a08aa889ce5228"
+      "md5": "dcf3998f433db53966a08aa889ce5228",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus Pad 2",

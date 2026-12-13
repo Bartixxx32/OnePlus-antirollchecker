@@ -20,7 +20,8 @@
       "last_checked": "2026-11-12",
       "status": "archived",
       "md5": "ba2bc492a059033a1bbc5ac30cdea645",
-      "package_type": "full"
+      "package_type": "full",
+      "seed_status": "not_found"
     },
     {
       "version": "NE2211_16.0.3.530(EX01)",
@@ -42,7 +43,8 @@
       "first_seen": "2026-03-18",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "46f577fb0b2656d629b5993c3a7762e3"
+      "md5": "46f577fb0b2656d629b5993c3a7762e3",
+      "ota_version": "NE2211_11.J.93_4930_202603032239"
     },
     {
       "version": "NE2211_14.0.0.940(EX01)",
@@ -74,7 +76,8 @@
       "first_seen": "2026-02-11",
       "last_checked": "2026-03-17",
       "status": "archived",
-      "md5": "6789b9fa5b12cea96885ed118c29cf7b"
+      "md5": "6789b9fa5b12cea96885ed118c29cf7b",
+      "seed_status": "not_found"
     },
     {
       "version": "NE2211_16.0.3.500(EX01)",
@@ -84,7 +87,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "c55ab503dde1551ecd950c06b01dae79"
+      "md5": "c55ab503dde1551ecd950c06b01dae79",
+      "ota_version": "NE2211_11.J.91_4910_202601172258"
     },
     {
       "version": "NE2211_15.0.0.700(EX01)",
@@ -105,7 +109,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-25",
       "status": "archived",
-      "md5": "7ff5b88637be13d09bae0b4fa1c7cf99"
+      "md5": "7ff5b88637be13d09bae0b4fa1c7cf99",
+      "ota_version": "NE2211_11.H.88_3880_202511060041"
     }
   ],
   "device": "OnePlus 10 Pro",

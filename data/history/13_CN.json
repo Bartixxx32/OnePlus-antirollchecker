@@ -10,7 +10,8 @@
       "last_checked": "2026-11-26",
       "status": "current",
       "package_type": "full",
-      "md5": "ec8c5cee5e0fa04d89fd6ece03069216"
+      "md5": "ec8c5cee5e0fa04d89fd6ece03069216",
+      "ota_version": "PJZ110_11.F.10_2100_202611130306"
     },
     {
       "version": "PJZ110_17.0.0.103(CN01)",
@@ -20,7 +21,8 @@
       "first_seen": "2026-10-12",
       "last_checked": "2026-10-12",
       "status": "archived",
-      "md5": "ef71905c53243c0f2c75c2b64ac6edde"
+      "md5": "ef71905c53243c0f2c75c2b64ac6edde",
+      "ota_version": "PJZ110_11.F.07_2070_202610080010"
     },
     {
       "version": "PJZ110_16.0.10.501(CN01)",
@@ -30,7 +32,8 @@
       "first_seen": "2026-08-14",
       "last_checked": "2026-08-14",
       "status": "archived",
-      "md5": "6bd2956979795c267a062462ad7fc50f"
+      "md5": "6bd2956979795c267a062462ad7fc50f",
+      "ota_version": "PJZ110_11.C.93_1930_202608031342"
     },
     {
       "version": "PJZ110_16.0.9.402(CN01)",
@@ -40,7 +43,8 @@
       "first_seen": "2026-07-24",
       "last_checked": "2026-07-29",
       "status": "archived",
-      "md5": "3d1b183bf4edd4f785675c6e5f770a69"
+      "md5": "3d1b183bf4edd4f785675c6e5f770a69",
+      "ota_version": "PJZ110_11.C.92_1920_202607071800"
     },
     {
       "version": "PJZ110_16.0.9.401(CN01)",
@@ -61,7 +65,8 @@
       "first_seen": "2026-06-11",
       "last_checked": "2026-07-09",
       "status": "archived",
-      "md5": "498a7b0a15616fcfec77416681bda790"
+      "md5": "498a7b0a15616fcfec77416681bda790",
+      "ota_version": "PJZ110_11.C.90_1900_202606022330"
     },
     {
       "version": "PJZ110_16.0.7.201(CN01)",
@@ -71,7 +76,8 @@
       "first_seen": "2026-05-12",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "afc5eb1ec721995687d4f27833d0f8e0"
+      "md5": "afc5eb1ec721995687d4f27833d0f8e0",
+      "ota_version": "PJZ110_11.C.89_1890_202604292214"
     },
     {
       "version": "PJZ110_16.0.5.703(CN01)",
@@ -81,7 +87,8 @@
       "first_seen": "2026-04-14",
       "last_checked": "2026-05-11",
       "status": "archived",
-      "md5": "2cc8031b2589dd4e80bd3c93326c7c7e"
+      "md5": "2cc8031b2589dd4e80bd3c93326c7c7e",
+      "ota_version": "PJZ110_11.C.88_1880_202604101200"
     },
     {
       "version": "PJZ110_16.0.5.702(CN01)",
@@ -91,7 +98,8 @@
       "first_seen": "2026-04-08",
       "last_checked": "2026-04-13",
       "status": "archived",
-      "md5": "e79027edfae91a2594e965cc21b14f99"
+      "md5": "e79027edfae91a2594e965cc21b14f99",
+      "ota_version": "PJZ110_11.C.87_1870_202604042014"
     },
     {
       "version": "PJZ110_16.0.5.701(CN01)",
@@ -102,7 +110,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "552380013ed612435e17774068d3dc38",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "PJZ110_11.C.86_1860_202603040058"
     },
     {
       "version": "PJZ110_16.0.0.212(EX01)",
@@ -112,7 +121,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-02-13",
       "status": "archived",
-      "md5": "2cd31ab98ebfd28e0331bcabdffcb976"
+      "md5": "2cd31ab98ebfd28e0331bcabdffcb976",
+      "ota_version": "PJZ110_11.C.74_1740_202510242212"
     },
     {
       "version": "PJZ110_16.0.3.502(CN01)",
@@ -133,7 +143,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-04",
       "status": "archived",
-      "md5": "084a427ff00012ce4b2dbeb683f1601d"
+      "md5": "084a427ff00012ce4b2dbeb683f1601d",
+      "ota_version": "PJZ110_11.C.84_1840_202601060309"
     },
     {
       "version": "PJZ110_16.0.2.403(CN01)",
@@ -153,7 +164,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-18",
       "status": "archived",
-      "md5": "bbe9311fd7953f89af8faa8863920654"
+      "md5": "bbe9311fd7953f89af8faa8863920654",
+      "ota_version": "PJZ110_11.C.80_1800_202511091616"
     }
   ],
   "device": "OnePlus 13",

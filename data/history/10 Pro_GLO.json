@@ -9,7 +9,8 @@
       "last_checked": "2026-11-12",
       "status": "current",
       "md5": "0a219c952c05649ac12dc46934bfc697",
-      "package_type": "full"
+      "package_type": "full",
+      "seed_status": "not_found"
     },
     {
       "version": "NE2213_16.0.3.530(EX01)",
@@ -64,7 +65,8 @@
       "first_seen": "2026-02-06",
       "last_checked": "2026-03-30",
       "status": "archived",
-      "md5": "442a1ffc6ab53fdcafb05e4b555a7c31"
+      "md5": "442a1ffc6ab53fdcafb05e4b555a7c31",
+      "seed_status": "not_found"
     },
     {
       "version": "NE2213_15.0.0.700(EX01)",
@@ -85,7 +87,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-18",
       "status": "archived",
-      "md5": "4f4678dc3a6898a2c76745886fa79313"
+      "md5": "4f4678dc3a6898a2c76745886fa79313",
+      "ota_version": "NE2213_11.H.88_3880_202511060042"
     },
     {
       "version": "NE2213_14.0.0.940(EX01)",
@@ -95,7 +98,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "6fd2cf03a80a55fe4337a754f76d16a8"
+      "md5": "6fd2cf03a80a55fe4337a754f76d16a8",
+      "ota_version": "NE2213_11.F.79_2790_202412202229"
     }
   ],
   "device": "OnePlus 10 Pro",

@@ -21,7 +21,8 @@
       "first_seen": "2026-09-30",
       "last_checked": "2026-09-30",
       "status": "archived",
-      "md5": "aef84a65577444a3a7d2bbae6c068b3a"
+      "md5": "aef84a65577444a3a7d2bbae6c068b3a",
+      "ota_version": "OPD2413_11.C.35_1350_202609120016"
     },
     {
       "version": "OPD2413_16.0.9.400(CN01)",
@@ -31,7 +32,8 @@
       "first_seen": "2026-07-14",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "c7d36364f94daa509c19f71b1e100982"
+      "md5": "c7d36364f94daa509c19f71b1e100982",
+      "ota_version": "OPD2413_11.C.34_1340_202607031844"
     },
     {
       "version": "OPD2413_16.0.8.300(CN01)",
@@ -42,7 +44,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "2681c6c59925c4cf41efeb658f765afe",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "OPD2413_11.C.33_1330_202606041639"
     },
     {
       "version": "OPD2413_16.0.7.200(CN01)",
@@ -52,7 +55,8 @@
       "first_seen": "2026-05-23",
       "last_checked": "2026-06-15",
       "status": "archived",
-      "md5": "f6a77eeb8ff0270c4f557d84999d4891"
+      "md5": "f6a77eeb8ff0270c4f557d84999d4891",
+      "ota_version": "OPD2413_11.C.32_1320_202604291823"
     },
     {
       "version": "OPD2413_15.0.1.801(CN01)",
@@ -62,7 +66,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-02-25",
       "status": "archived",
-      "md5": "92b47da43846054c6906e8d5fb78c1a2"
+      "md5": "92b47da43846054c6906e8d5fb78c1a2",
+      "ota_version": "OPD2413_11.A.37_0370_202509231754"
     },
     {
       "version": "OPD2413_16.0.3.501(CN01)",
@@ -83,7 +88,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "d91040afb739f2b5b119cc9cc585a7c9"
+      "md5": "d91040afb739f2b5b119cc9cc585a7c9",
+      "ota_version": "OPD2413_11.C.20_1200_202512101921"
     },
     {
       "version": "OPD2413_16.0.1.301(CN01)",
@@ -93,7 +99,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-26",
       "status": "archived",
-      "md5": "a29d0fc70c772358d489097213b8e2ad"
+      "md5": "a29d0fc70c772358d489097213b8e2ad",
+      "ota_version": "OPD2413_11.C.19_1190_202511222331"
     }
   ],
   "device": "OnePlus Pad 2 Pro",

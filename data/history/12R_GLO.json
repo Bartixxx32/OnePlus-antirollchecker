@@ -10,7 +10,8 @@
       "last_checked": "2026-11-18",
       "status": "current",
       "package_type": "full",
-      "md5": "0f806a60891223c1e25e2eedd35a2d09"
+      "md5": "0f806a60891223c1e25e2eedd35a2d09",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2609_16.0.5.1301(EX01)",
@@ -20,7 +21,8 @@
       "first_seen": "2026-09-22",
       "last_checked": "2026-09-22",
       "status": "archived",
-      "md5": "c5b0894201de900fb8f72741a7c6ccd5"
+      "md5": "c5b0894201de900fb8f72741a7c6ccd5",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2609_16.0.5.1002(EX01)",
@@ -30,7 +32,8 @@
       "first_seen": "2026-07-29",
       "last_checked": "2026-07-29",
       "status": "archived",
-      "md5": "b9c03939ee9dc63d0c8ca1306a11897d"
+      "md5": "b9c03939ee9dc63d0c8ca1306a11897d",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2609_16.0.5.702(EX01)",
@@ -40,7 +43,8 @@
       "first_seen": "2026-05-26",
       "last_checked": "2026-07-28",
       "status": "archived",
-      "md5": "970ad6b730d407802c015afbb1ab5b16"
+      "md5": "970ad6b730d407802c015afbb1ab5b16",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2609_16.0.5.701(EX01)",
@@ -50,7 +54,8 @@
       "first_seen": "2026-04-24",
       "last_checked": "2026-05-25",
       "status": "archived",
-      "md5": "21b571911450b6b291bf4be623a0973b"
+      "md5": "21b571911450b6b291bf4be623a0973b",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2609_16.0.3.500(EX01)",
@@ -60,7 +65,8 @@
       "first_seen": "2026-02-23",
       "last_checked": "2026-04-24",
       "status": "archived",
-      "md5": "3d8966b0addcc72059f43c75c910eeac"
+      "md5": "3d8966b0addcc72059f43c75c910eeac",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2609_16.0.1.300(EX01)",
@@ -70,7 +76,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-22",
       "status": "archived",
-      "md5": "27066da992805a67c321ab81caf83ff7"
+      "md5": "27066da992805a67c321ab81caf83ff7",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus 12R",

@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "package_type": "full",
-      "md5": "9c879889fc0cabba20982922b528c0e2"
+      "md5": "9c879889fc0cabba20982922b528c0e2",
+      "ota_version": "PLZ110_11.C.18_1180_202611040742"
     },
     {
       "version": "PLZ110_17.0.2.301(CN01)",
@@ -22,7 +23,8 @@
       "last_checked": "2026-12-10",
       "status": "current",
       "package_type": "full",
-      "md5": "27c8854e1a265a74ac94b1d735328900"
+      "md5": "27c8854e1a265a74ac94b1d735328900",
+      "ota_version": "PLZ110_11.C.25_1250_202612042338"
     },
     {
       "version": "PLZ110_17.0.0.107(CN01)",
@@ -32,7 +34,8 @@
       "first_seen": "2026-10-09",
       "last_checked": "2026-10-09",
       "status": "archived",
-      "md5": "4d6df6f2b832e42e3e0e116dd8e58609"
+      "md5": "4d6df6f2b832e42e3e0e116dd8e58609",
+      "ota_version": "PLZ110_11.C.17_1170_202610051858"
     },
     {
       "version": "PLZ110_17.0.0.106(CN01)",
@@ -42,7 +45,8 @@
       "first_seen": "2026-09-28",
       "last_checked": "2026-09-28",
       "status": "archived",
-      "md5": "ae75a29627fa341be311e9cdb6603ba1"
+      "md5": "ae75a29627fa341be311e9cdb6603ba1",
+      "ota_version": "PLZ110_11.C.16_1160_202609240642"
     },
     {
       "version": "PLZ110_16.0.10.500(CN01)",
@@ -63,7 +67,8 @@
       "first_seen": "2026-07-03",
       "last_checked": "2026-07-28",
       "status": "archived",
-      "md5": "b5b3730e9d5f92f6ba4ef5a6685ce384"
+      "md5": "b5b3730e9d5f92f6ba4ef5a6685ce384",
+      "ota_version": "PLZ110_11.A.33_0330_202606250758"
     },
     {
       "version": "PLZ110_16.0.8.300(CN01)",
@@ -74,7 +79,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "cb6375da24d98d90048a13f9d6a67d5f",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "PLZ110_11.A.31_0310_202605280615"
     },
     {
       "version": "PLZ110_16.0.7.201(CN01)",
@@ -84,7 +90,8 @@
       "first_seen": "2026-05-21",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "55f12e234207b43bcfcd81ae36828d6c"
+      "md5": "55f12e234207b43bcfcd81ae36828d6c",
+      "ota_version": "PLZ110_11.A.30_0300_202605140820"
     },
     {
       "version": "PLZ110_16.0.7.200(CN01)",
@@ -94,7 +101,8 @@
       "first_seen": "2026-05-09",
       "last_checked": "2026-05-20",
       "status": "archived",
-      "md5": "80ad2fbae8b1b4d167e9f70316753eca"
+      "md5": "80ad2fbae8b1b4d167e9f70316753eca",
+      "ota_version": "PLZ110_11.A.29_0290_202604240127"
     },
     {
       "version": "PLZ110_16.0.5.703(CN01)",
@@ -104,7 +112,8 @@
       "first_seen": "2026-05-09",
       "last_checked": "2026-05-09",
       "status": "archived",
-      "md5": "48f9cceb8612a45706d33d9f7ae405ac"
+      "md5": "48f9cceb8612a45706d33d9f7ae405ac",
+      "ota_version": "PLZ110_11.A.19_0190_202604090054"
     },
     {
       "version": "PLZ110_16.0.5.701(CN01)",
@@ -114,7 +123,8 @@
       "first_seen": "2026-05-09",
       "last_checked": "2026-05-09",
       "status": "archived",
-      "md5": "b347f3dd914bb44b809bb5297aea73ac"
+      "md5": "b347f3dd914bb44b809bb5297aea73ac",
+      "ota_version": "PLZ110_11.A.17_0170_202603140620"
     }
   ],
   "device": "OnePlus 15T",

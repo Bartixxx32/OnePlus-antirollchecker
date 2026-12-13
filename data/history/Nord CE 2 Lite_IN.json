@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "full",
-      "md5": "e7f176ad6ea52cf5865751c2fb3d876d"
+      "md5": "e7f176ad6ea52cf5865751c2fb3d876d",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2381_14.0.0.3000(EX01)",
@@ -20,7 +21,8 @@
       "first_seen": "2026-09-09",
       "last_checked": "2026-09-30",
       "status": "archived",
-      "md5": "67130cd50f5b870b193d00bea8594851"
+      "md5": "67130cd50f5b870b193d00bea8594851",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2381_14.0.0.2900(EX01)",
@@ -30,7 +32,8 @@
       "first_seen": "2026-05-26",
       "last_checked": "2026-07-28",
       "status": "archived",
-      "md5": "d3d404aee89bd994b3c751eb6e416844"
+      "md5": "d3d404aee89bd994b3c751eb6e416844",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2381_14.0.0.2700(EX01)",
@@ -40,7 +43,8 @@
       "first_seen": "2026-03-10",
       "last_checked": "2026-05-25",
       "status": "archived",
-      "md5": "99fec841bb7c8abb22a11dd88b8bd73e"
+      "md5": "99fec841bb7c8abb22a11dd88b8bd73e",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus Nord CE 2 Lite",

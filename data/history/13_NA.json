@@ -156,7 +156,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "5b693110ced8964a707defcd198acfc4",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "CPH2655_11.C.65_1650_202507071509"
     }
   ],
   "device": "OnePlus 13",

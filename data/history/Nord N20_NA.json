@@ -22,7 +22,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "md5": "b2dac2cc86b0f5315ce9f5ff861ac6cb",
-      "package_type": "full"
+      "package_type": "full",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus Nord N20",

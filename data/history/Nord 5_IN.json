@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "full",
-      "md5": "6561a3c4059d4d784580e2e41c9c9aaf"
+      "md5": "6561a3c4059d4d784580e2e41c9c9aaf",
+      "ota_version": "CPH2707_11.C.08_2080_202611271650"
     },
     {
       "version": "CPH2707_16.0.5.1302(EX01)",
@@ -33,7 +34,8 @@
       "first_seen": "2026-10-24",
       "last_checked": "2026-10-24",
       "status": "archived",
-      "md5": "5a7aece47ade5074e45b3b1c067883d7"
+      "md5": "5a7aece47ade5074e45b3b1c067883d7",
+      "ota_version": "CPH2707_11.C.25_1250_202610142244"
     },
     {
       "version": "CPH2707_16.0.5.1201(EX01)",
@@ -43,7 +45,8 @@
       "first_seen": "2026-08-19",
       "last_checked": "2026-09-09",
       "status": "archived",
-      "md5": "53fc8f372873c69fdf9b40dc14452586"
+      "md5": "53fc8f372873c69fdf9b40dc14452586",
+      "ota_version": "CPH2707_11.C.24_1240_202608051258"
     },
     {
       "version": "CPH2707_16.0.5.1002(EX01)",
@@ -53,7 +56,8 @@
       "first_seen": "2026-06-06",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "feb0d9f702a59a262fbd288b1289db4b"
+      "md5": "feb0d9f702a59a262fbd288b1289db4b",
+      "ota_version": "CPH2707_11.C.23_1230_202606010808"
     },
     {
       "version": "CPH2707_16.0.5.710(EX01)",
@@ -63,7 +67,8 @@
       "first_seen": "2026-04-16",
       "last_checked": "2026-06-05",
       "status": "archived",
-      "md5": "ec123d1d3ca88e2f553ed2e4758fae79"
+      "md5": "ec123d1d3ca88e2f553ed2e4758fae79",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2707_16.0.5.701(EX01)",
@@ -73,7 +78,8 @@
       "first_seen": "2026-03-25",
       "last_checked": "2026-04-16",
       "status": "archived",
-      "md5": "8a0c0fc15a64768dd40c6599197c5e46"
+      "md5": "8a0c0fc15a64768dd40c6599197c5e46",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2707_16.0.2.400(EX01)",
@@ -83,7 +89,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-24",
       "status": "archived",
-      "md5": "3dcfeee921d76d936ed403304bd8179c"
+      "md5": "3dcfeee921d76d936ed403304bd8179c",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus Nord 5",

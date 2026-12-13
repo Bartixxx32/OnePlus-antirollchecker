@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "full",
-      "md5": "b885fe7c8471980db2387d60728d8e22"
+      "md5": "b885fe7c8471980db2387d60728d8e22",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2551_16.0.5.1302(EX01)",
@@ -100,7 +101,8 @@
       "first_seen": "2026-02-06",
       "last_checked": "2026-03-21",
       "status": "archived",
-      "md5": "c6e40fec39894a2f17684fc5d826dbce"
+      "md5": "c6e40fec39894a2f17684fc5d826dbce",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2551_16.0.2.400(EX01)",
@@ -109,7 +111,8 @@
       "minor": 0,
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-06",
-      "status": "archived"
+      "status": "archived",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2551_16.0.1.300(EX01)",
@@ -130,7 +133,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "142855cdadd173b2b515e24663b89ae9"
+      "md5": "142855cdadd173b2b515e24663b89ae9",
+      "ota_version": "CPH2551_11.H.14_3140_202511010001"
     },
     {
       "version": "CPH2551_15.0.0.863(EX01)",
@@ -141,7 +145,8 @@
       "last_checked": "2026-11-12",
       "status": "archived",
       "md5": "4f1b8c4f45cfb394c05e1ef5728b13a2",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "CPH2551_11.F.92_2920_202510060106"
     }
   ],
   "device": "OnePlus Open",

@@ -22,7 +22,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "md5": "e24f761bbadffeab86ecf56ce42b1434",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "PJE110_11.F.32_2320_202610191534"
     },
     {
       "version": "PJE110_16.0.5.1002(CN01)",
@@ -32,7 +33,8 @@
       "first_seen": "2026-07-24",
       "last_checked": "2026-07-31",
       "status": "archived",
-      "md5": "fd1b0301a17e416e4eab063ec082ac68"
+      "md5": "fd1b0301a17e416e4eab063ec082ac68",
+      "ota_version": "PJE110_11.F.31_2310_202607172126"
     },
     {
       "version": "PJE110_16.0.5.701(CN01)",
@@ -42,7 +44,8 @@
       "first_seen": "2026-05-23",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "20e0b3d0af30642118e358cb3cbf6bc8"
+      "md5": "20e0b3d0af30642118e358cb3cbf6bc8",
+      "ota_version": "PJE110_11.F.29_2290_202604091628"
     },
     {
       "version": "PJE110_14.0.0.817(CN01)",
@@ -52,7 +55,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-02-26",
       "status": "archived",
-      "md5": "e0487fc4818e8a2837aaf5f01dfae06e"
+      "md5": "e0487fc4818e8a2837aaf5f01dfae06e",
+      "ota_version": "PJE110_11.A.78_0780_202411072112"
     },
     {
       "version": "PJE110_16.0.1.300(CN01)",
@@ -62,7 +66,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-05-22",
       "status": "archived",
-      "md5": "2133450d657b8accda00dcd97101de80"
+      "md5": "2133450d657b8accda00dcd97101de80",
+      "ota_version": "PJE110_11.F.25_2250_202511171936"
     },
     {
       "version": "PJE110_15.0.0.870(CN01)",
@@ -72,7 +77,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "41ecfd297b1aa4b2d71410e4dd817781"
+      "md5": "41ecfd297b1aa4b2d71410e4dd817781",
+      "ota_version": "PJE110_11.C.48_1480_202509281306"
     },
     {
       "version": "PJE110_15.0.0.600(CN01)",

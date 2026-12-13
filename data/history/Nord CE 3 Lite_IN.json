@@ -10,7 +10,8 @@
       "last_checked": "2026-12-10",
       "status": "current",
       "package_type": "full",
-      "md5": "343539bbbb434b0b6edbd745b2690529"
+      "md5": "343539bbbb434b0b6edbd745b2690529",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2467_15.0.0.2000(EX01)",
@@ -20,7 +21,8 @@
       "first_seen": "2026-10-08",
       "last_checked": "2026-10-08",
       "status": "archived",
-      "md5": "51a6e665d1533fffc8c28e551fb8191d"
+      "md5": "51a6e665d1533fffc8c28e551fb8191d",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2467_14.0.0.201(EX01)",
@@ -30,7 +32,8 @@
       "first_seen": "2026-09-16",
       "last_checked": "2026-09-16",
       "status": "archived",
-      "md5": "1f2420ba594f9354c87339d8497a9807"
+      "md5": "1f2420ba594f9354c87339d8497a9807",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2467_15.0.0.1910(EX01)",
@@ -40,7 +43,8 @@
       "first_seen": "2026-08-03",
       "last_checked": "2026-08-03",
       "status": "archived",
-      "md5": "05e595476654d5cd3bf0e23007f460f2"
+      "md5": "05e595476654d5cd3bf0e23007f460f2",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2467_15.0.0.1900(EX01)",
@@ -50,7 +54,8 @@
       "first_seen": "2026-06-25",
       "last_checked": "2026-07-27",
       "status": "archived",
-      "md5": "7b708d145fda9722c7b62c4260516662"
+      "md5": "7b708d145fda9722c7b62c4260516662",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2467_15.0.0.1810(EX01)",
@@ -60,7 +65,8 @@
       "first_seen": "2026-05-20",
       "last_checked": "2026-07-28",
       "status": "archived",
-      "md5": "e7c3ef3766eb129e5735e49124051886"
+      "md5": "e7c3ef3766eb129e5735e49124051886",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2467_15.0.0.1800(EX01)",
@@ -70,7 +76,8 @@
       "first_seen": "2026-03-21",
       "last_checked": "2026-05-19",
       "status": "archived",
-      "md5": "8726ea7cfe6acb09a6c31ac8a0e82679"
+      "md5": "8726ea7cfe6acb09a6c31ac8a0e82679",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2467_15.0.0.1600(EX01)",
@@ -80,7 +87,8 @@
       "first_seen": "2026-03-10",
       "last_checked": "2026-03-20",
       "status": "archived",
-      "md5": "479a7a4ead369db901314969f4728b37"
+      "md5": "479a7a4ead369db901314969f4728b37",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus Nord CE 3 Lite",

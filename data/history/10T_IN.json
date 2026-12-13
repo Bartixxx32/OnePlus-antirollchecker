@@ -8,7 +8,8 @@
       "first_seen": "2026-09-04",
       "last_checked": "2026-09-04",
       "status": "current",
-      "md5": "0832b5e46c144562813d25a14e757a7f"
+      "md5": "0832b5e46c144562813d25a14e757a7f",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2413_15.0.0.700(EX01)",
@@ -19,7 +20,8 @@
       "last_checked": "2026-11-12",
       "status": "archived",
       "md5": "1a8f7ad9d729ca7868003c3f39920af5",
-      "package_type": "full"
+      "package_type": "full",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2413_15.0.0.1901(EX01)",
@@ -30,7 +32,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "173a45209c63a1209099660c1cc22331",
-      "package_type": "full"
+      "package_type": "full",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2413_15.0.0.1800(EX01)",
@@ -40,7 +43,8 @@
       "first_seen": "2026-04-24",
       "last_checked": "2026-07-01",
       "status": "archived",
-      "md5": "1999fd17ccd05c608406d2b5da4706bb"
+      "md5": "1999fd17ccd05c608406d2b5da4706bb",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2413_15.0.0.1603(EX01)",
@@ -50,7 +54,8 @@
       "first_seen": "2026-02-06",
       "last_checked": "2026-04-24",
       "status": "archived",
-      "md5": "f2f49f81fdec15884d9b6df3f8018d4b"
+      "md5": "f2f49f81fdec15884d9b6df3f8018d4b",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2413_15.0.0.1601(EX01)",
@@ -59,7 +64,8 @@
       "minor": 0,
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-05",
-      "status": "archived"
+      "status": "archived",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus 10T",

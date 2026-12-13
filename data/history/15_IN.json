@@ -10,7 +10,8 @@
       "last_checked": "2026-11-12",
       "status": "current",
       "package_type": "full",
-      "md5": "51e2aa56649482ce9c6941430c333dbd"
+      "md5": "51e2aa56649482ce9c6941430c333dbd",
+      "ota_version": "CPH2745_11.C.80_1800_202610290517"
     },
     {
       "version": "CPH2745_17.0.0.102(EX01)",
@@ -20,7 +21,8 @@
       "first_seen": "2026-10-23",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "fedc90595e398e735acf66b9c37a7f56"
+      "md5": "fedc90595e398e735acf66b9c37a7f56",
+      "ota_version": "CPH2745_11.A.75_1750_202610181120"
     },
     {
       "version": "CPH2745_16.0.10.601(EX01)",
@@ -30,7 +32,8 @@
       "first_seen": "2026-09-20",
       "last_checked": "2026-09-20",
       "status": "archived",
-      "md5": "5114c2acf395b280c32265b95d8db95e"
+      "md5": "5114c2acf395b280c32265b95d8db95e",
+      "ota_version": "CPH2745_11.A.48_0480_202609111033"
     },
     {
       "version": "CPH2745_16.0.10.500(EX01)",
@@ -40,7 +43,8 @@
       "first_seen": "2026-08-14",
       "last_checked": "2026-09-09",
       "status": "archived",
-      "md5": "27466b035e8a04bc244aafcb38c88ee2"
+      "md5": "27466b035e8a04bc244aafcb38c88ee2",
+      "ota_version": "CPH2745_11.A.46_0460_202607312128"
     },
     {
       "version": "CPH2745_16.0.9.400(EX01)",
@@ -50,7 +54,8 @@
       "first_seen": "2026-07-09",
       "last_checked": "2026-07-28",
       "status": "archived",
-      "md5": "d2989d5dd9fa2f666ea71d7add31456d"
+      "md5": "d2989d5dd9fa2f666ea71d7add31456d",
+      "ota_version": "CPH2745_11.A.43_0430_202607012228"
     },
     {
       "version": "CPH2745_16.0.8.300(EX01)",
@@ -60,7 +65,8 @@
       "first_seen": "2026-06-10",
       "last_checked": "2026-07-08",
       "status": "archived",
-      "md5": "650355d564fd488164ea9f86b0114496"
+      "md5": "650355d564fd488164ea9f86b0114496",
+      "ota_version": "CPH2745_11.A.42_0420_202606022356"
     },
     {
       "version": "CPH2745_16.0.7.201(EX01)",
@@ -70,7 +76,8 @@
       "first_seen": "2026-05-09",
       "last_checked": "2026-06-09",
       "status": "archived",
-      "md5": "5fb43a8766343df4f0a378535673a931"
+      "md5": "5fb43a8766343df4f0a378535673a931",
+      "ota_version": "CPH2745_11.A.40_0400_202605071112"
     },
     {
       "version": "CPH2745_16.0.5.703(EX01)",
@@ -80,7 +87,8 @@
       "first_seen": "2026-04-21",
       "last_checked": "2026-05-09",
       "status": "archived",
-      "md5": "0318988062a72a31d0095e7cc9cff92a"
+      "md5": "0318988062a72a31d0095e7cc9cff92a",
+      "ota_version": "CPH2745_11.A.33_0330_202604102048"
     },
     {
       "version": "CPH2745_16.0.5.702(EX01)",
@@ -90,7 +98,8 @@
       "first_seen": "2026-04-06",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "d4bd922b0f7b55021795751e74bbf009"
+      "md5": "d4bd922b0f7b55021795751e74bbf009",
+      "ota_version": "CPH2745_11.A.32_0320_202603280054"
     },
     {
       "version": "CPH2745_16.0.5.700(EX01)",
@@ -100,7 +109,8 @@
       "first_seen": "2026-03-11",
       "last_checked": "2026-04-06",
       "status": "archived",
-      "md5": "b01f22e57655584a93a7e6051752f4c4"
+      "md5": "b01f22e57655584a93a7e6051752f4c4",
+      "ota_version": "CPH2745_11.A.30_0300_202602270113"
     },
     {
       "version": "CPH2745_16.0.1.305(EX01)",
@@ -110,7 +120,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-02-13",
       "status": "archived",
-      "md5": "2b6eca2467b6456e921574278b1d3a89"
+      "md5": "2b6eca2467b6456e921574278b1d3a89",
+      "ota_version": "CPH2745_11.A.24_0240_202511231154"
     },
     {
       "version": "CPH2745_16.0.1.303(EX01)",
@@ -120,7 +131,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-02-13",
       "status": "archived",
-      "md5": "3e1530d09182e7a10cd673b6d142d0fc"
+      "md5": "3e1530d09182e7a10cd673b6d142d0fc",
+      "ota_version": "CPH2745_11.A.22_0220_202511110029"
     },
     {
       "version": "CPH2745_16.0.3.503(EX01)",
@@ -130,7 +142,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "e9e6a68cc908913ac7a03578dc41366d"
+      "md5": "e9e6a68cc908913ac7a03578dc41366d",
+      "ota_version": "CPH2745_11.A.27_0270_202601280008"
     },
     {
       "version": "CPH2745_16.0.3.501(EX01)",
@@ -140,7 +153,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-10",
       "status": "archived",
-      "md5": "3b72808a5cd0d8133fb7311e53f5f7e3"
+      "md5": "3b72808a5cd0d8133fb7311e53f5f7e3",
+      "ota_version": "CPH2745_11.A.26_0260_202512260233"
     },
     {
       "version": "CPH2745_16.0.2.401(EX01)",
@@ -151,7 +165,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "45404f2227169e79b328fde3c008aef6",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "CPH2745_11.A.25_0250_202512052342"
     }
   ],
   "device": "OnePlus 15",

@@ -49,7 +49,8 @@
       "first_seen": "2026-03-10",
       "last_checked": "2026-03-25",
       "status": "archived",
-      "md5": "0da7796177735bd736ae027aad6ffbde"
+      "md5": "0da7796177735bd736ae027aad6ffbde",
+      "seed_status": "not_found"
     }
   ],
   "device": "Oppo Reno10 Pro",

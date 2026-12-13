@@ -10,7 +10,8 @@
       "last_checked": "2026-12-10",
       "status": "current",
       "package_type": "full",
-      "md5": "83b191b86d4e395ebbba8e01fa0a8d86"
+      "md5": "83b191b86d4e395ebbba8e01fa0a8d86",
+      "ota_version": "PLK110_11.C.86_1860_202611250553"
     },
     {
       "version": "PLK110_17.0.1.201(CN01)",
@@ -22,7 +23,8 @@
       "last_checked": "2026-11-11",
       "status": "archived",
       "package_type": "full",
-      "md5": "24e9049cd27d03a2e5d5dd2d2d466d41"
+      "md5": "24e9049cd27d03a2e5d5dd2d2d466d41",
+      "ota_version": "PLK110_11.C.80_1800_202610290542"
     },
     {
       "version": "PLK110_16.0.0.211(CN01)",
@@ -32,7 +34,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "f2a24e0321a88315e6a229a49a651544"
+      "md5": "f2a24e0321a88315e6a229a49a651544",
+      "ota_version": "PLK110_11.A.32_0320_202511062205"
     },
     {
       "version": "PLK110_16.0.0.210(CN01)",
@@ -42,7 +45,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "93ea2f91961c0aef9b06d66f43da5fbb"
+      "md5": "93ea2f91961c0aef9b06d66f43da5fbb",
+      "ota_version": "PLK110_11.A.31_0310_202511031936"
     },
     {
       "version": "PLK110_16.0.0.208(CN01)",
@@ -52,7 +56,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "972de7e37c1a7703874c61fb2ba8e0b6"
+      "md5": "972de7e37c1a7703874c61fb2ba8e0b6",
+      "ota_version": "PLK110_11.A.25_0250_202510232056"
     },
     {
       "version": "PLK110_17.0.0.105(CN01)",
@@ -62,7 +67,8 @@
       "first_seen": "2026-10-09",
       "last_checked": "2026-10-09",
       "status": "archived",
-      "md5": "23541cc2dacaa0af4020c8aff60b3d96"
+      "md5": "23541cc2dacaa0af4020c8aff60b3d96",
+      "ota_version": "PLK110_11.C.76_1760_202610051308"
     },
     {
       "version": "PLK110_17.0.0.102(CN01)",
@@ -72,7 +78,8 @@
       "first_seen": "2026-09-28",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "56745dd76b1f4872583cf224d2e9d2f6"
+      "md5": "56745dd76b1f4872583cf224d2e9d2f6",
+      "ota_version": "PLK110_11.C.75_1750_202609240641"
     },
     {
       "version": "PLK110_16.0.10.502(CN01)",
@@ -93,7 +100,8 @@
       "first_seen": "2026-08-09",
       "last_checked": "2026-08-09",
       "status": "archived",
-      "md5": "2cbe1af4dece932fff62c81f5e6dbb68"
+      "md5": "2cbe1af4dece932fff62c81f5e6dbb68",
+      "seed_status": "not_found"
     },
     {
       "version": "PLK110_16.0.9.400(CN01)",
@@ -103,7 +111,8 @@
       "first_seen": "2026-07-04",
       "last_checked": "2026-09-02",
       "status": "archived",
-      "md5": "8fdbfd42136ac85e4a763129491a2b7f"
+      "md5": "8fdbfd42136ac85e4a763129491a2b7f",
+      "ota_version": "PLK110_11.A.68_0680_202606250030"
     },
     {
       "version": "PLK110_16.0.8.302(CN01)",
@@ -113,7 +122,8 @@
       "first_seen": "2026-06-24",
       "last_checked": "2026-07-03",
       "status": "archived",
-      "md5": "2d0b064afc1f4b6a14be08c145675f84"
+      "md5": "2d0b064afc1f4b6a14be08c145675f84",
+      "ota_version": "PLK110_11.A.67_0670_202606152347"
     },
     {
       "version": "PLK110_16.0.8.301(CN01)",
@@ -123,7 +133,8 @@
       "first_seen": "2026-06-03",
       "last_checked": "2026-06-23",
       "status": "archived",
-      "md5": "65d2d81db01d26b927d6c85b0ea326f0"
+      "md5": "65d2d81db01d26b927d6c85b0ea326f0",
+      "ota_version": "PLK110_11.A.66_0660_202605280626"
     },
     {
       "version": "PLK110_16.0.7.207(CN01)",
@@ -133,7 +144,8 @@
       "first_seen": "2026-05-25",
       "last_checked": "2026-06-03",
       "status": "archived",
-      "md5": "ef665e808208196e826d450d898e4f0d"
+      "md5": "ef665e808208196e826d450d898e4f0d",
+      "ota_version": "PLK110_11.A.64_0640_202605182124"
     },
     {
       "version": "PLK110_16.0.7.206(CN01)",
@@ -143,7 +155,8 @@
       "first_seen": "2026-05-09",
       "last_checked": "2026-05-24",
       "status": "archived",
-      "md5": "c6b58a0acdd0b5854d3a9d7ac192ea2c"
+      "md5": "c6b58a0acdd0b5854d3a9d7ac192ea2c",
+      "ota_version": "PLK110_11.A.63_0630_202605061316"
     },
     {
       "version": "PLK110_16.0.5.702(CN01)",
@@ -153,7 +166,8 @@
       "first_seen": "2026-04-21",
       "last_checked": "2026-05-08",
       "status": "archived",
-      "md5": "da74d6223be403d8b7a6d7c1e041baa1"
+      "md5": "da74d6223be403d8b7a6d7c1e041baa1",
+      "ota_version": "PLK110_11.A.47_0470_202604091338"
     },
     {
       "version": "PLK110_16.0.5.701(CN01)",
@@ -163,7 +177,8 @@
       "first_seen": "2026-03-10",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "9e9688532ff5ec1eb19b4ca9de363199"
+      "md5": "9e9688532ff5ec1eb19b4ca9de363199",
+      "ota_version": "PLK110_11.A.46_0460_202603042220"
     },
     {
       "version": "PLK110_16.0.2.401(CN01)",
@@ -174,7 +189,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "6866e32183304023149907b7899c1963",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "PLK110_11.A.35_0350_202512032352"
     },
     {
       "version": "PLK110_16.0.1.301(CN01)",
@@ -184,7 +200,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-02-13",
       "status": "archived",
-      "md5": "18f1654b5f21e2af8c19190042a3c612"
+      "md5": "18f1654b5f21e2af8c19190042a3c612",
+      "ota_version": "PLK110_11.A.33_0330_202511131500"
     },
     {
       "version": "PLK110_16.0.3.503(CN01)",
@@ -194,7 +211,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-10",
       "status": "archived",
-      "md5": "0912b44f2bcc36beec783941e1016c47"
+      "md5": "0912b44f2bcc36beec783941e1016c47",
+      "ota_version": "PLK110_11.A.42_0420_202601130103"
     },
     {
       "version": "PLK110_16.0.3.502(CN01)",
@@ -204,7 +222,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-10",
       "status": "archived",
-      "md5": "2620712413a1f04dfae81b64ec32eb6e"
+      "md5": "2620712413a1f04dfae81b64ec32eb6e",
+      "ota_version": "PLK110_11.A.41_0410_202601040056"
     },
     {
       "version": "PLK110_16.0.2.402(CN01)",
@@ -214,7 +233,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "6e5ecbdbd9f49e6e5d054340f52b9641"
+      "md5": "6e5ecbdbd9f49e6e5d054340f52b9641",
+      "ota_version": "PLK110_11.A.37_0370_202512122226"
     }
   ],
   "device": "OnePlus 15",

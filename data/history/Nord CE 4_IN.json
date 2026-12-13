@@ -10,7 +10,8 @@
       "last_checked": "2026-11-16",
       "status": "current",
       "package_type": "full",
-      "md5": "525d9f03a8d02938f06fb61d9cd3fe0c"
+      "md5": "525d9f03a8d02938f06fb61d9cd3fe0c",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2613_16.0.5.1301(EX01)",
@@ -20,7 +21,8 @@
       "first_seen": "2026-10-10",
       "last_checked": "2026-10-10",
       "status": "archived",
-      "md5": "d0102208bfb0f4ee79a1f9d82345f76d"
+      "md5": "d0102208bfb0f4ee79a1f9d82345f76d",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2613_16.0.5.1201(EX01)",
@@ -30,7 +32,8 @@
       "first_seen": "2026-09-09",
       "last_checked": "2026-09-09",
       "status": "archived",
-      "md5": "fd7a535f1ebda437cdd48fee31d3ce82"
+      "md5": "fd7a535f1ebda437cdd48fee31d3ce82",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2613_16.0.5.1001(EX01)",
@@ -40,7 +43,8 @@
       "first_seen": "2026-06-19",
       "last_checked": "2026-07-28",
       "status": "archived",
-      "md5": "d2b1b3a176c10d0042cb3e402d24a965"
+      "md5": "d2b1b3a176c10d0042cb3e402d24a965",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2613_16.0.5.700(EX01)",
@@ -50,7 +54,8 @@
       "first_seen": "2026-04-01",
       "last_checked": "2026-06-18",
       "status": "archived",
-      "md5": "f08b3046c8ed7b7a6baf1e72d16d815f"
+      "md5": "f08b3046c8ed7b7a6baf1e72d16d815f",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2613_16.0.3.500(EX01)",
@@ -60,7 +65,8 @@
       "first_seen": "2026-03-18",
       "last_checked": "2026-03-31",
       "status": "archived",
-      "md5": "3990e7a5b3eb6dd87b82ab4ee9efebbd"
+      "md5": "3990e7a5b3eb6dd87b82ab4ee9efebbd",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus Nord CE 4",

@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "full",
-      "md5": "ded6ed47a59c1347cd36c4e28a433831"
+      "md5": "ded6ed47a59c1347cd36c4e28a433831",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2499_16.0.5.1301(EX01)",
@@ -20,7 +21,8 @@
       "first_seen": "2026-09-30",
       "last_checked": "2026-09-30",
       "status": "archived",
-      "md5": "53f1723df2fb0fc0806fe860d4df9713"
+      "md5": "53f1723df2fb0fc0806fe860d4df9713",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2499_16.0.5.1002(EX01)",
@@ -30,7 +32,8 @@
       "first_seen": "2026-07-25",
       "last_checked": "2026-09-09",
       "status": "archived",
-      "md5": "7e4bdd74c76e6964d1a1bed5f33fa3fb"
+      "md5": "7e4bdd74c76e6964d1a1bed5f33fa3fb",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2499_16.0.5.701(EX01)",
@@ -40,7 +43,8 @@
       "first_seen": "2026-05-30",
       "last_checked": "2026-07-24",
       "status": "archived",
-      "md5": "4725bd55759c2c2c287292fa965333ec"
+      "md5": "4725bd55759c2c2c287292fa965333ec",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2499_16.0.3.505(EX01)",
@@ -50,7 +54,8 @@
       "first_seen": "2026-03-21",
       "last_checked": "2026-05-29",
       "status": "archived",
-      "md5": "7be67cb2c369073250877959ca0ca104"
+      "md5": "7be67cb2c369073250877959ca0ca104",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2499_16.0.3.500(EX01)",
@@ -60,7 +65,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-21",
       "status": "archived",
-      "md5": "b7cfb500593a0367872fbf860d1d31f5"
+      "md5": "b7cfb500593a0367872fbf860d1d31f5",
+      "seed_status": "not_found"
     }
   ],
   "device": "Oppo Find N3",

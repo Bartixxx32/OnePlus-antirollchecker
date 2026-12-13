@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "package_type": "full",
-      "md5": "26d67036e96c9e109c02bea7dc50210f"
+      "md5": "26d67036e96c9e109c02bea7dc50210f",
+      "ota_version": "CPH2769_11.A.16_1160_202610211249"
     },
     {
       "version": "CPH2769_17.0.1.200(EX01)",
@@ -74,7 +75,8 @@
       "first_seen": "2026-05-21",
       "last_checked": "2026-06-26",
       "status": "archived",
-      "md5": "954065b5798bb138339848fd8249a71f"
+      "md5": "954065b5798bb138339848fd8249a71f",
+      "ota_version": "CPH2769_11.A.46_0460_202605090142"
     },
     {
       "version": "CPH2769_16.0.5.703(EX01)",
@@ -84,7 +86,8 @@
       "first_seen": "2026-04-20",
       "last_checked": "2026-05-20",
       "status": "archived",
-      "md5": "d2fe430aa902110c362112888bc3046e"
+      "md5": "d2fe430aa902110c362112888bc3046e",
+      "ota_version": "CPH2769_11.A.38_0380_202604021323"
     },
     {
       "version": "CPH2769_16.0.5.701(EX01)",
@@ -94,7 +97,8 @@
       "first_seen": "2026-03-30",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "8ed18c461d884a4b5108147840644bb7"
+      "md5": "8ed18c461d884a4b5108147840644bb7",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2769_16.0.3.501(EX01)",
@@ -116,7 +120,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "77e4748592f464726b8d72f6614d2875",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "CPH2769_11.A.29_0290_202512310232"
     }
   ],
   "device": "OnePlus 15R",

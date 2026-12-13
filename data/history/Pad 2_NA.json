@@ -23,7 +23,8 @@
       "last_checked": "2026-11-09",
       "status": "archived",
       "package_type": "incremental",
-      "md5": "7960b7ad33e046dab083d252971fec40"
+      "md5": "7960b7ad33e046dab083d252971fec40",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus Pad 2",

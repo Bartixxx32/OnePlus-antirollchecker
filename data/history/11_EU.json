@@ -54,7 +54,8 @@
       "first_seen": "2026-04-29",
       "last_checked": "2026-05-25",
       "status": "archived",
-      "md5": "5d8b993a4940e0e315053b2c126c851e"
+      "md5": "5d8b993a4940e0e315053b2c126c851e",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2449_16.0.3.500(EX01)",
@@ -86,7 +87,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-02-13",
       "status": "archived",
-      "md5": "c1f0435152c274076284d579f94b3427"
+      "md5": "c1f0435152c274076284d579f94b3427",
+      "ota_version": "CPH2449_11.C.48_1480_202312122101"
     },
     {
       "version": "CPH2449_16.0.2.401(EX01)",
@@ -96,7 +98,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-25",
       "status": "archived",
-      "md5": "7f3b8a402aaba42654f4b23aa3065120"
+      "md5": "7f3b8a402aaba42654f4b23aa3065120",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2449_16.0.2.400(EX01)",
@@ -130,7 +133,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "34bbda6b42e72c2e9e536087355df1ae"
+      "md5": "34bbda6b42e72c2e9e536087355df1ae",
+      "ota_version": "CPH2449_11.F.27_2270_202502182233"
     }
   ],
   "device": "OnePlus 11",

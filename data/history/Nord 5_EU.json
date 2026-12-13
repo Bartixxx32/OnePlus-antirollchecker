@@ -42,7 +42,8 @@
       "first_seen": "2026-06-11",
       "last_checked": "2026-10-08",
       "status": "archived",
-      "md5": "1197aaa3eaf341c7fcae6b251346d315"
+      "md5": "1197aaa3eaf341c7fcae6b251346d315",
+      "ota_version": "CPH2709_11.C.23_1230_202606010806"
     },
     {
       "version": "CPH2709_16.0.5.710(EX01)",
@@ -94,7 +95,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-04",
       "status": "archived",
-      "md5": "07641d9d8bf4466472600f8ea8a083a0"
+      "md5": "07641d9d8bf4466472600f8ea8a083a0",
+      "ota_version": "CPH2709_11.A.32_0320_202511051123"
     }
   ],
   "device": "OnePlus Nord 5",

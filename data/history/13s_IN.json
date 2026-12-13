@@ -54,7 +54,8 @@
       "first_seen": "2026-07-24",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "7d7b89ad8e72342568a0dee0dc9764c1"
+      "md5": "7d7b89ad8e72342568a0dee0dc9764c1",
+      "ota_version": "CPH2723_11.C.55_1550_202607141013"
     },
     {
       "version": "CPH2723_16.0.9.400(EX01)",
@@ -64,7 +65,8 @@
       "first_seen": "2026-07-14",
       "last_checked": "2026-07-23",
       "status": "archived",
-      "md5": "cfd062e1bdae9086d9f587c9e6c2b84c"
+      "md5": "cfd062e1bdae9086d9f587c9e6c2b84c",
+      "ota_version": "CPH2723_11.C.50_1500_202607051932"
     },
     {
       "version": "CPH2723_16.0.8.301(EX01)",
@@ -74,7 +76,8 @@
       "first_seen": "2026-06-13",
       "last_checked": "2026-07-13",
       "status": "archived",
-      "md5": "d3207cb91375529ce63c57b0e8c8ac1c"
+      "md5": "d3207cb91375529ce63c57b0e8c8ac1c",
+      "ota_version": "CPH2723_11.C.48_1480_202606072112"
     },
     {
       "version": "CPH2723_16.0.7.200(EX01)",
@@ -94,7 +97,8 @@
       "first_seen": "2026-03-13",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "7352d39b42bef6e0bc79263925e4df51"
+      "md5": "7352d39b42bef6e0bc79263925e4df51",
+      "ota_version": "CPH2723_11.C.40_1400_202603061042"
     },
     {
       "version": "CPH2723_16.0.3.501(EX01)",
@@ -135,7 +139,8 @@
       "first_seen": "2026-03-12",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "b8f70c2ec2e24c9bcadfcae362580780"
+      "md5": "b8f70c2ec2e24c9bcadfcae362580780",
+      "ota_version": "CPH2723_11.C.32_1320_202510231252"
     },
     {
       "version": "CPH2723_15.0.2.601(EX01)",
@@ -145,7 +150,8 @@
       "first_seen": "2026-03-12",
       "last_checked": "2026-03-12",
       "status": "archived",
-      "md5": "295320daf7b8f7c7299c0be010a689c4"
+      "md5": "295320daf7b8f7c7299c0be010a689c4",
+      "ota_version": "CPH2723_11.A.55_0550_202508261950"
     }
   ],
   "device": "OnePlus 13s",

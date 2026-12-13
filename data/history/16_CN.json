@@ -10,7 +10,8 @@
       "last_checked": "2026-12-02",
       "status": "current",
       "package_type": "full",
-      "md5": "3144191e9be47421397335bc010ddcfb"
+      "md5": "3144191e9be47421397335bc010ddcfb",
+      "ota_version": "PYB110_11.A.48_0480_202611262122"
     },
     {
       "version": "PYB110_17.0.0.157(CN01)",
@@ -20,7 +21,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "c4feadc0eb3829c677513289fead516f"
+      "md5": "c4feadc0eb3829c677513289fead516f",
+      "ota_version": "PYB110_11.A.41_0410_202610202144"
     },
     {
       "version": "PYB110_17.0.0.155(CN01)",
@@ -30,7 +32,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "c318ff201a433664be964545587de3a1"
+      "md5": "c318ff201a433664be964545587de3a1",
+      "ota_version": "PYB110_11.A.14_0140_202610151306"
     },
     {
       "version": "PYB110_17.0.0.152(CN01)",
@@ -41,7 +44,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "3f14a193c0da4c188d2207354239f391",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "PYB110_11.A.13_0130_202610101418"
     },
     {
       "version": "PYB110_17.0.1.201(CN01)",
@@ -51,7 +55,8 @@
       "first_seen": "2026-11-07",
       "last_checked": "2026-11-07",
       "status": "archived",
-      "md5": "6aaf2ba845841892d2e447171630918b"
+      "md5": "6aaf2ba845841892d2e447171630918b",
+      "ota_version": "PYB110_11.A.44_0440_202610302310"
     }
   ],
   "device": "OnePlus 16",

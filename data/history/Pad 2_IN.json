@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "full",
-      "md5": "127695bcd96d7a30783a4f3dfac4ef98"
+      "md5": "127695bcd96d7a30783a4f3dfac4ef98",
+      "ota_version": "OPD2403_11.F.10_3100_202611231801"
     },
     {
       "version": "OPD2403_16.0.5.1302(EX01)",
@@ -33,7 +34,8 @@
       "first_seen": "2026-09-22",
       "last_checked": "2026-09-22",
       "status": "archived",
-      "md5": "7a4fa50bc05cab42eb3a252a173fc263"
+      "md5": "7a4fa50bc05cab42eb3a252a173fc263",
+      "ota_version": "OPD2403_11.F.32_2320_202609102304"
     },
     {
       "version": "OPD2403_16.0.5.1002(EX01)",
@@ -44,7 +46,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "e24794214f2487fd0b792ac5fae98825",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "OPD2403_11.F.31_2310_202607201811"
     },
     {
       "version": "OPD2403_16.0.5.702(EX01)",
@@ -54,7 +57,8 @@
       "first_seen": "2026-05-20",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "2656de07da8debe1664be8d63cca8492"
+      "md5": "2656de07da8debe1664be8d63cca8492",
+      "ota_version": "OPD2403_11.F.29_2290_202605081200"
     },
     {
       "version": "OPD2403_16.0.5.701(EX01)",
@@ -64,7 +68,8 @@
       "first_seen": "2026-03-23",
       "last_checked": "2026-05-19",
       "status": "archived",
-      "md5": "81159aae331be32f00155760c8b14b14"
+      "md5": "81159aae331be32f00155760c8b14b14",
+      "seed_status": "not_found"
     },
     {
       "version": "OPD2403_16.0.3.501(EX01)",
@@ -74,7 +79,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "b549aa2ee70831834ff52baada2f91f0"
+      "md5": "b549aa2ee70831834ff52baada2f91f0",
+      "ota_version": "OPD2403_11.F.27_2270_202601201220"
     },
     {
       "version": "OPD2403_16.0.1.301(EX01)",
@@ -84,7 +90,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "b45470fbeb6a785f32209d7711e37ffa"
+      "md5": "b45470fbeb6a785f32209d7711e37ffa",
+      "ota_version": "OPD2403_11.F.25_2250_202512102154"
     },
     {
       "version": "OPD2403_16.0.0.202(EX01)",
@@ -94,7 +101,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-18",
       "status": "archived",
-      "md5": "d3dd8401e908aa37be0d34921c04068e"
+      "md5": "d3dd8401e908aa37be0d34921c04068e",
+      "ota_version": "OPD2403_11.F.21_2210_202510311239"
     }
   ],
   "device": "OnePlus Pad 2",
