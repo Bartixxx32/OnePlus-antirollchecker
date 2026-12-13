@@ -1,0 +1,60 @@
+name: Backfill OTA Seeds
+
+# Fills ota_version (internal OTA build / seed) and missing MD5s for
+# every history entry Springer knows about. Downloads no firmware,
+# so even versions whose CDN link died still get their seed.
+on:
+  workflow_dispatch:
+    inputs:
+      workers:
+        description: "Parallel Springer requests"
+        required: false
+        default: "4"
+      limit:
+        description: "Only first N missing entries (0 = all)"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backfill-seeds
+  cancel-in-progress: false
+
+jobs:
+  backfill-seeds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Backfill seeds from Springer
+        run: |
+          python3 backfill_seeds.py \
+            --workers "${{ inputs.workers }}" \
+            --limit "${{ inputs.limit }}"
+
+      - name: Regenerate database and README
+        run: |
+          python3 generate_database.py || true
+          python3 generate_readme.py || true
+
+      - name: Commit seed backfill
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/history data/database.json README.md
+          if git diff --cached --quiet; then
+            echo "No seed changes to commit"
+          else
+            git commit -m "Backfill OTA build seeds from Springer"
+            git push
+          fi
