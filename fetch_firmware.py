@@ -323,6 +323,33 @@ def get_signed_url_springer(device_id: str, region: str, target_version: str = N
         logger.error("No download URL found in the response")
         return None
 
+def fetch_springer_details(device_id: str, region: str, target_version: str):
+    """Return MD5/OTA build for a Springer version, even if its
+    download URL is gone (dead CDN link). Seed backfill only needs
+    the package-details block, not the package itself."""
+    headers = {'User-Agent': USER_AGENT}
+    session = requests.Session()
+    res = get_springer_versions(device_id, region, session)
+    if not res:
+        return None
+    versions, device_name = res
+    found_idx = next((i for i, v in enumerate(versions) if target_version in v), -1)
+    if found_idx == -1:
+        return None
+    response = session.post(
+        SPRINGER_API_URL,
+        data={'device': device_name, 'region': region,
+              'version_index': str(found_idx)},
+        headers={**headers, 'Content-Type': 'application/x-www-form-urlencoded',
+                 'Referer': SPRINGER_API_URL},
+        timeout=15,
+    )
+    response.raise_for_status()
+    details = parse_springer_package_details(response.text)
+    details['version'] = versions[found_idx]
+    return details
+
+
 def main():
     parser = argparse.ArgumentParser(description="Fetch signed firmware URL and version.")
     parser.add_argument("device_id", help="Device ID (e.g., 15, 15R)")

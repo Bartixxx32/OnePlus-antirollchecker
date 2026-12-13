@@ -65,6 +65,7 @@ def update_history_entry(
     is_historical: bool = False,
     md5: str = None,
     package_type: str = None,
+    ota_version: str = None,
 ) -> bool:
     """
     Update or add a version to history.
@@ -90,6 +91,10 @@ def update_history_entry(
             # that an older parser could not read.
             if package_type:
                 entry['package_type'] = package_type
+            if ota_version:
+                if entry.get('ota_version') and entry['ota_version'] != ota_version:
+                    print(f"WARNING: OTA version changed for {version}: {entry['ota_version']} -> {ota_version}")
+                entry['ota_version'] = ota_version
             if arb_detected and coerce_int(entry.get('arb'), -1) < 0:
                 entry['arb'] = int(arb)
                 entry['major'] = int(major)
@@ -125,6 +130,8 @@ def update_history_entry(
 
     if md5:
         new_entry["md5"] = md5
+    if ota_version:
+        new_entry["ota_version"] = ota_version
     
     if not is_historical:
         # Mark all existing as archived because we found a NEW current version
@@ -151,6 +158,7 @@ def main():
     parser.add_argument("minor", nargs='?', help="Keymaster minor version")
     
     parser.add_argument("--md5", help="MD5 checksum of the firmware", default=None)
+    parser.add_argument("--ota-version", help="Internal OTA build (seed)", default=None)
     parser.add_argument(
         "--package-type",
         choices=["incremental", "full", "unknown"],
@@ -192,6 +200,8 @@ def main():
             package_type = package_type or data.get('package_type')
             if not args.md5 and data.get('md5'):
                 args.md5 = data.get('md5')
+            if not args.ota_version:
+                args.ota_version = data.get('ota_version') or (data.get('ota_metadata') or {}).get('ota_version')
         except Exception as e:
             print(f"Error reading JSON file: {e}")
             sys.exit(1)
@@ -230,6 +240,7 @@ def main():
         args.historical,
         md5=args.md5,
         package_type=package_type,
+        ota_version=args.ota_version,
     )
     save_history(history_file, history)
     
