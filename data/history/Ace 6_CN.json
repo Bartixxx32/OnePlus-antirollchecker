@@ -31,7 +31,8 @@
       "last_checked": "2026-11-27",
       "status": "archived",
       "md5": "529b2115db3b3dc306769314bf2a3115",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "PLQ110_11.C.14_1140_202610072355"
     },
     {
       "version": "PLQ110_16.0.10.500(CN01)",
@@ -101,7 +102,8 @@
       "first_seen": "2026-04-14",
       "last_checked": "2026-05-14",
       "status": "archived",
-      "md5": "46eeabc74d38321151cb824c32dab035"
+      "md5": "46eeabc74d38321151cb824c32dab035",
+      "ota_version": "PLQ110_11.A.42_0420_202604101212"
     },
     {
       "version": "PLQ110_16.0.5.701(CN01)",
@@ -172,7 +174,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "8204d55061bfa575e58c18a0de3622aa",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "PLQ110_11.A.28_0280_202511050246"
     }
   ],
   "device": "OnePlus Ace 6",

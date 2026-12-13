@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "package_type": "full",
-      "md5": "5cb68a05e451b3a4b3d7f537b2ad97d0"
+      "md5": "5cb68a05e451b3a4b3d7f537b2ad97d0",
+      "ota_version": "PKJ110_11.F.30_2300_202611110048"
     },
     {
       "version": "PKU110_17.0.1.201(CN01)",
@@ -22,7 +23,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "package_type": "full",
-      "md5": "3b131c9fe5efca5cfdb65e318ae48538"
+      "md5": "3b131c9fe5efca5cfdb65e318ae48538",
+      "ota_version": "PKU110_11.F.30_2300_202611110049"
     },
     {
       "version": "PKU110_17.0.0.104(CN01)",
@@ -52,7 +54,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "a03c8ef2d0f66b86674a0761d754da8b"
+      "md5": "a03c8ef2d0f66b86674a0761d754da8b",
+      "ota_version": "PKU110_11.C.71_1710_202607020043"
     },
     {
       "version": "PKU110_16.0.8.300(CN01)",
@@ -182,7 +185,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "2dfbaceba35ba1579c0e2abbc2529d19"
+      "md5": "2dfbaceba35ba1579c0e2abbc2529d19",
+      "ota_version": "PKJ110_11.C.69_1690_202604291747"
     },
     {
       "version": "PKJ110_16.0.3.500(CN01)",

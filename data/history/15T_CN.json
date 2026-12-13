@@ -52,7 +52,8 @@
       "first_seen": "2026-08-08",
       "last_checked": "2026-08-08",
       "status": "archived",
-      "md5": "c613b61ceaf628f331eefc5856f3d88f"
+      "md5": "c613b61ceaf628f331eefc5856f3d88f",
+      "ota_version": "PLZ110_11.A.37_0370_202607300001"
     },
     {
       "version": "PLZ110_16.0.9.400(CN01)",

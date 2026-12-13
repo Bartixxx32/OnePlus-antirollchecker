@@ -21,7 +21,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "b418e789f745b84ee037ca44f4f32a15",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "CPH2793_11.A.23_0230_202610122110"
     },
     {
       "version": "CPH2793_16.0.5.1200(EX01)",

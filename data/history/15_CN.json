@@ -82,7 +82,8 @@
       "first_seen": "2026-09-20",
       "last_checked": "2026-09-20",
       "status": "archived",
-      "md5": "b7bb3c38d5ab12ec276fcadff4e30222"
+      "md5": "b7bb3c38d5ab12ec276fcadff4e30222",
+      "ota_version": "PLK110_11.A.75_0750_202609100021"
     },
     {
       "version": "PLK110_16.0.10.500(CN01)",

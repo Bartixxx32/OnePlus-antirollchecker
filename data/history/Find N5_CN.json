@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "package_type": "full",
-      "md5": "f9a508d05016090da132fafc0f864f77"
+      "md5": "f9a508d05016090da132fafc0f864f77",
+      "ota_version": "PKH110_11.F.12_2120_202611071953"
     },
     {
       "version": "PKH120_17.0.1.200(CN01)",
@@ -22,7 +23,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "package_type": "full",
-      "md5": "6c5ccc5006fc5db104cdfffc80ec55f1"
+      "md5": "6c5ccc5006fc5db104cdfffc80ec55f1",
+      "ota_version": "PKH120_11.F.12_2120_202611071952"
     },
     {
       "version": "PKH120_17.0.0.103(CN01)",
@@ -32,7 +34,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "340001b159e7cd2df87ed2d2e0908bd2"
+      "md5": "340001b159e7cd2df87ed2d2e0908bd2",
+      "ota_version": "PKH120_11.F.11_2110_202610072359"
     },
     {
       "version": "PKH120_16.0.9.400(CN01)",
@@ -42,7 +45,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "df8780bbebf60275031e6133215792d0"
+      "md5": "df8780bbebf60275031e6133215792d0",
+      "ota_version": "PKH120_11.C.95_1950_202607021857"
     },
     {
       "version": "PKH120_16.0.8.300(CN01)",
@@ -53,7 +57,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "09ed251bdc89e81dd27b542c46967544",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "PKH120_11.C.94_1940_202606021757"
     },
     {
       "version": "PKH120_16.0.7.200(CN01)",
@@ -63,7 +68,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "85a1e88c2e223704109a0b43f8973402"
+      "md5": "85a1e88c2e223704109a0b43f8973402",
+      "ota_version": "PKH120_11.C.93_1930_202604291023"
     },
     {
       "version": "PKH120_16.0.2.401(CN01)",
@@ -73,7 +79,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "631ce46effd485ca83ffc38d274df0f4"
+      "md5": "631ce46effd485ca83ffc38d274df0f4",
+      "ota_version": "PKH120_11.C.72_1720_202512062355"
     },
     {
       "version": "PKH120_16.0.10.501(CN01)",
@@ -103,7 +110,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "c8c678ba8ba5fbc86d22843764b83e8c"
+      "md5": "c8c678ba8ba5fbc86d22843764b83e8c",
+      "ota_version": "PKH120_11.C.65_1650_202510250030"
     },
     {
       "version": "PKH110_17.0.0.103(CN01)",
@@ -133,7 +141,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "5c65e5440765728b5f0f44c274e37354"
+      "md5": "5c65e5440765728b5f0f44c274e37354",
+      "ota_version": "PKH110_11.C.94_1940_202606021756"
     },
     {
       "version": "PKH110_16.0.7.200(CN01)",
@@ -193,7 +202,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "b2c749968762898844999f838b9a658f"
+      "md5": "b2c749968762898844999f838b9a658f",
+      "ota_version": "PKH110_11.C.65_1650_202510250034"
     },
     {
       "version": "PKH110_15.0.1.860(CN01)",

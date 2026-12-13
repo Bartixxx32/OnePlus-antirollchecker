@@ -81,7 +81,8 @@
       "first_seen": "2026-03-18",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "ffb1c3aa990044f327a8171e6162af21"
+      "md5": "ffb1c3aa990044f327a8171e6162af21",
+      "ota_version": "CPH2769_11.A.36_0360_202603102343"
     },
     {
       "version": "CPH2769_16.0.3.503(EX01)",

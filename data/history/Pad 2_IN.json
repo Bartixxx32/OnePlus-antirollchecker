@@ -22,7 +22,8 @@
       "last_checked": "2026-11-25",
       "status": "archived",
       "package_type": "full",
-      "md5": "7d01c195e08f4650ce0c635a39978d97"
+      "md5": "7d01c195e08f4650ce0c635a39978d97",
+      "ota_version": "OPD2403_11.F.33_2330_202611102229"
     },
     {
       "version": "OPD2403_16.0.5.1301(EX01)",

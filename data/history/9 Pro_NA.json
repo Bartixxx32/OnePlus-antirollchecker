@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "incremental",
-      "md5": "2cefb4bd8f1b39bcc313346ff35a2b92"
+      "md5": "2cefb4bd8f1b39bcc313346ff35a2b92",
+      "ota_version": "LE2125_11.H.29_3290_202510271432"
     },
     {
       "version": "LE2125_11_F.30",

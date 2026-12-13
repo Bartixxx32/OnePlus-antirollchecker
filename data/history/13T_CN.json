@@ -10,7 +10,8 @@
       "last_checked": "2026-11-19",
       "status": "current",
       "package_type": "full",
-      "md5": "13fb8b11b71d8c68e22bdc77562782c8"
+      "md5": "13fb8b11b71d8c68e22bdc77562782c8",
+      "ota_version": "PKX110_11.F.18_2180_202611110041"
     },
     {
       "version": "PKX110_16.0.0.213(CN01)",
@@ -61,7 +62,8 @@
       "first_seen": "2026-07-31",
       "last_checked": "2026-07-31",
       "status": "archived",
-      "md5": "782c1416f4fb1a3b7d52e98c483789e0"
+      "md5": "782c1416f4fb1a3b7d52e98c483789e0",
+      "ota_version": "PKX110_11.C.55_1550_202607141012"
     },
     {
       "version": "PKX110_16.0.9.400(CN01)",
@@ -141,7 +143,8 @@
       "first_seen": "2026-03-11",
       "last_checked": "2026-03-11",
       "status": "archived",
-      "md5": "77b376681c8ac0a7a4d1a65e0a6b12f5"
+      "md5": "77b376681c8ac0a7a4d1a65e0a6b12f5",
+      "ota_version": "PKX110_11.C.36_1360_202511101042"
     }
   ],
   "device": "OnePlus 13T",

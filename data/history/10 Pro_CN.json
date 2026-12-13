@@ -8,7 +8,8 @@
       "first_seen": "2026-06-16",
       "last_checked": "2026-11-08",
       "status": "current",
-      "md5": "53e8751e9ce8ad0f1a1fafa289ee53ac"
+      "md5": "53e8751e9ce8ad0f1a1fafa289ee53ac",
+      "ota_version": "NE2210_11.J.94_4940_202606031902"
     },
     {
       "version": "NE2210_16.0.3.520(CN01)",
@@ -19,7 +20,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "15182e9d311e30866a5a5c0f526193cf",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "NE2210_11.J.93_4930_202603182256"
     },
     {
       "version": "NE2210_14.0.0.940(CN01)",
@@ -29,7 +31,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-03-18",
       "status": "archived",
-      "md5": "58d3a22b4a1e05194d5ce7374fe58282"
+      "md5": "58d3a22b4a1e05194d5ce7374fe58282",
+      "ota_version": "NE2210_11.F.80_2800_202412131718"
     },
     {
       "version": "NE2210_14.0.0.300(CN01)",
@@ -39,7 +42,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-02-26",
       "status": "archived",
-      "md5": "2f8b4435bd0db699fbce689846ed46ae"
+      "md5": "2f8b4435bd0db699fbce689846ed46ae",
+      "ota_version": "NE2210_11.F.66_2660_202312261622"
     },
     {
       "version": "NE2210_15.0.0.700(CN01)",
@@ -49,7 +53,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-25",
       "status": "archived",
-      "md5": "83bfd50e3b49ebc8c73a3fa7f7ddae50"
+      "md5": "83bfd50e3b49ebc8c73a3fa7f7ddae50",
+      "ota_version": "NE2210_11.H.84_3840_202503210240"
     },
     {
       "version": "NE2210_15.0.0.1301(CN01)",
@@ -59,7 +64,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-05-25",
       "status": "archived",
-      "md5": "d1b71c63550e15270a3580cf7220e927"
+      "md5": "d1b71c63550e15270a3580cf7220e927",
+      "ota_version": "NE2210_11.H.88_3880_202510171156"
     },
     {
       "version": "NE2210_15.0.0.1202(CN01)",
@@ -69,7 +75,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "851094bc9f6829aae556cb124ae35a55"
+      "md5": "851094bc9f6829aae556cb124ae35a55",
+      "ota_version": "NE2210_11.H.87_3870_202508291254"
     }
   ],
   "device": "OnePlus 10 Pro",

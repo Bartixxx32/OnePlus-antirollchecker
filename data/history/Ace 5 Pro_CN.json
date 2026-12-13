@@ -61,7 +61,8 @@
       "first_seen": "2026-08-13",
       "last_checked": "2026-08-13",
       "status": "archived",
-      "md5": "b17e5b486bf2992bea1e37db111b4c6b"
+      "md5": "b17e5b486bf2992bea1e37db111b4c6b",
+      "ota_version": "PKR110_11.C.28_1280_202607171720"
     },
     {
       "version": "PKR110_16.0.9.400(CN01)",
@@ -131,7 +132,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-02-13",
       "status": "archived",
-      "md5": "0f44432e4b1ff820e1cd2e36da6058f7"
+      "md5": "0f44432e4b1ff820e1cd2e36da6058f7",
+      "ota_version": "PKR110_11.A.43_0430_202509191621"
     },
     {
       "version": "PKR110_16.0.3.500(CN01)",

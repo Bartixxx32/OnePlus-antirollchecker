@@ -111,7 +111,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "310d2f5237de8789f0cb8f886b4c0bb4",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "CPH2767_11.A.29_0290_202512310231"
     },
     {
       "version": "CPH2767_16.0.1.305(EX01)",
