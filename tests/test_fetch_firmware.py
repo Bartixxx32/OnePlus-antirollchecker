@@ -2,7 +2,11 @@ from unittest.mock import patch
 
 from bs4 import BeautifulSoup
 
-from fetch_firmware import get_signed_url_springer, resolve_springer_package_url
+from fetch_firmware import (
+    get_signed_url_springer,
+    parse_springer_package_details,
+    resolve_springer_package_url,
+)
 
 
 RESULT_WITHOUT_URL = """
@@ -99,6 +103,7 @@ class TestGetSignedUrlSpringer:
             "url": "https://cdn.example.com/firmware.zip?token=xyz",
             "version": "PYB110_17.0.0.155(CN01)",
             "md5": None,
+            "ota_version": None,
         }
         assert session.posts[0][1]["data"]["version_index"] == "0"
         assert session.posts[1][1]["allow_redirects"] is False
@@ -115,3 +120,27 @@ class TestGetSignedUrlSpringer:
 
         assert result["url"] == "https://cdn.example.com/firmware.zip?a=1&b=2"
         assert len(session.posts) == 1
+
+
+RESULT_WITH_DETAILS = """
+<div id="resultBox" data-url="https://cdn.example.com/firmware.zip"></div>
+<dl class="ota-package-details">
+  <div><dt>OTA build</dt><dd><code>CPH2653_11.H.08_3080_202611130254</code></dd></div>
+  <div><dt>MD5</dt><dd><code>D046F4E15477E949DAB6D949F9F8272A</code></dd></div>
+  <div><dt>Published</dt><dd>7 Dec 2026, 11:58 UTC</dd></div>
+</dl>
+"""
+
+
+class TestParseSpringerPackageDetails:
+    def test_extracts_md5_and_ota_build(self):
+        assert parse_springer_package_details(RESULT_WITH_DETAILS) == {
+            "md5": "d046f4e15477e949dab6d949f9f8272a",
+            "ota_version": "CPH2653_11.H.08_3080_202611130254",
+        }
+
+    def test_missing_details_return_none(self):
+        assert parse_springer_package_details(RESULT_WITH_URL) == {
+            "md5": None,
+            "ota_version": None,
+        }

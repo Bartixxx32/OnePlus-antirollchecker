@@ -5,6 +5,7 @@ import html
 import sys
 import argparse
 import logging
+import re
 import time
 from urllib.parse import urljoin
 from bs4 import BeautifulSoup
@@ -217,6 +218,29 @@ def resolve_springer_package_url(soup, session, headers):
     return None
 
 
+def parse_springer_package_details(page_html: str) -> dict:
+    """Extract MD5 and internal OTA build (seed) from Springer's result page.
+
+    The POST response that resolves the download URL already contains an
+    ``ota-package-details`` block with both values, so no extra request
+    to the build page is needed.
+    """
+    details = {"md5": None, "ota_version": None}
+    md5_match = re.search(
+        r"<dt>\s*MD5\s*</dt>\s*<dd>\s*<code>([0-9a-fA-F]{32})</code>",
+        page_html,
+    )
+    if md5_match:
+        details["md5"] = md5_match.group(1).lower()
+    build_match = re.search(
+        r"<dt>\s*OTA build\s*</dt>\s*<dd>\s*<code>([^<]+)</code>",
+        page_html,
+    )
+    if build_match:
+        details["ota_version"] = html.unescape(build_match.group(1)).strip()
+    return details
+
+
 def get_signed_url_springer(device_id: str, region: str, target_version: str = None) -> dict:
     """
     Fetches a signed download URL from roms.danielspringer.at
@@ -288,10 +312,12 @@ def get_signed_url_springer(device_id: str, region: str, target_version: str = N
         download_url = resolve_springer_package_url(soup, session, post_headers)
 
     if download_url:
+        details = parse_springer_package_details(response.text)
         return {
             "url": download_url,
             "version": found_version_name,
-            "md5": None # Springer doesn't easily provide MD5 currently
+            "md5": details["md5"],
+            "ota_version": details["ota_version"],
         }
     else:
         logger.error("No download URL found in the response")
