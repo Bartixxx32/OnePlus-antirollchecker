@@ -90,6 +90,7 @@ def upsert_versions(models_data):
                 "major": ver["major"],
                 "minor": ver["minor"],
                 "md5": md5,
+                "ota_version": ver.get("ota_version"),
                 "first_seen": ver["first_seen"],
                 "last_checked": ver["last_checked"],
                 "status": ver["status"],
