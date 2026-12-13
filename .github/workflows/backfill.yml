@@ -1,4 +1,4 @@
-name: Historical Backfill (OOS API)
+name: Historical Backfill
 
 run-name: Backfill for ${{ inputs.device || 'All' }} ${{ inputs.variant || '' }} (versions = ${{ inputs.max_versions == '0' && 'all' || inputs.max_versions || '10' }})
 

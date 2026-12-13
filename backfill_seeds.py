@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Backfill OTA build seeds (ota_version) and MD5s into history files.
 
-Walks every data/history/*.json entry that is missing ota_version and
-asks Springer for the package-details block of that exact version.
-No firmware is downloaded; dead CDN links still yield their seed.
-NA variants are skipped: Springer does not carry them, their seeds
-come from the OU history chain instead.
+Primary source is our own oosdownloader API
+(GET /api/v2/firmware/{device}/{variant}?version=...), which resolves
+Springer server-side; direct Springer scraping is only a fallback.
+NA variants come from the Oxygen Updater history chain, the only
+source that carries them. No firmware is downloaded; dead CDN links
+still yield their seed. Requests are deliberately slow (few workers,
+delay, 429 backoff) - OU and our Fly app rate-limit bursts.
 """
 
 import argparse
@@ -15,6 +17,9 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import requests
+
+from config import OOS_API_URL, USER_AGENT
 from fetch_firmware import fetch_springer_details
 
 logger = logging.getLogger(__name__)
@@ -28,8 +33,6 @@ def collect_missing(history_dir=HISTORY_DIR):
     missing = []
     for path in sorted(history_dir.glob("*.json")):
         device_short, _, variant = path.stem.rpartition("_")
-        if variant == "NA":
-            continue
         data = json.loads(path.read_text())
         for entry in data.get("history", []):
             if not entry.get("ota_version"):
@@ -37,21 +40,88 @@ def collect_missing(history_dir=HISTORY_DIR):
     return missing
 
 
+_OU_SEED_CACHE = {}
+
+
+def fetch_via_our_api(device_short, variant, version, session=None):
+    """Seed/MD5 from oosdownloader v2 firmware gateway."""
+    session = session or requests.Session()
+    base = OOS_API_URL.rstrip("/")
+    if base.endswith("/api"):
+        base = base[:-4]
+    for attempt in range(4):
+        resp = session.get(
+            f"{base}/api/v2/firmware/{device_short}/{variant}",
+            params={"version": version},
+            headers={"User-Agent": USER_AGENT},
+            timeout=60,
+        )
+        if resp.status_code != 429:
+            break
+        wait = min(2 ** attempt * 5, 60)
+        logger.warning("OOS API 429, retry in %ss", wait)
+        time.sleep(wait)
+    resp.raise_for_status()
+    data = resp.json()
+    if not data.get("ota_version") and data.get("url"):
+        # Range-request the seed out of the package metadata via our API.
+        arb = session.post(
+            f"{base}/api/v2/arb",
+            json={"url": data["url"], "version": version,
+                  "md5": data.get("md5")},
+            headers={"User-Agent": USER_AGENT},
+            timeout=300,
+        )
+        arb.raise_for_status()
+        arb_data = arb.json()
+        if arb_data.get("ota_version"):
+            data["ota_version"] = arb_data["ota_version"]
+    if not data.get("ota_version"):
+        raise ValueError(f"no seed in v2 response: {data}")
+    return {"ota_version": data["ota_version"], "md5": data.get("md5")}
+
+
+def fetch_na_seed(device_short, version):
+    """NA seeds only exist in the OU updateData chain."""
+    if device_short not in _OU_SEED_CACHE:
+        from ou_history import get_history_packages
+        packages = get_history_packages(device_short) or []
+        _OU_SEED_CACHE[device_short] = {
+            p["version"]: {"ota_version": p.get("ota_version"), "md5": p.get("md5")}
+            for p in packages
+        }
+    return _OU_SEED_CACHE[device_short].get(version)
+
+
 def fetch_one(task):
     path, device_short, variant, entry = task
+    version = entry["version"]
     try:
-        details = fetch_springer_details(device_short, variant, entry["version"])
+        if variant == "NA":
+            try:
+                details = fetch_via_our_api(device_short, variant, version)
+            except Exception as exc:  # noqa: BLE001 - OU chain below
+                logger.warning("Our API failed %s NA %s: %s; OU chain",
+                               device_short, version, exc)
+                details = fetch_na_seed(device_short, version)
+        else:
+            try:
+                details = fetch_via_our_api(device_short, variant, version)
+            except Exception as exc:  # noqa: BLE001 - fallback below
+                logger.warning("Our API failed %s %s %s: %s; Springer direct",
+                               device_short, variant, version, exc)
+                details = fetch_springer_details(device_short, variant, version)
     except Exception as exc:  # noqa: BLE001 - one bad version must not stop the run
-        logger.warning("%s %s %s: %s", device_short, variant, entry["version"], exc)
+        logger.warning("%s %s %s: %s", device_short, variant, version, exc)
         return task, None
     return task, details
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--workers", type=int, default=4,
-                        help="Parallel Springer requests (be polite)")
-    parser.add_argument("--delay", type=float, default=0.2,
+    parser.add_argument("--workers", type=int, default=2,
+                        help="Parallel requests (be polite, rate limits)")
+    parser.add_argument("--delay", type=float, default=0.5,
                         help="Pause between finished requests, seconds")
     parser.add_argument("--limit", type=int, default=0,
                         help="Only process first N missing entries (0 = all)")

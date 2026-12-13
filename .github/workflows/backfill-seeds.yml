@@ -1,4 +1,4 @@
-name: Backfill OTA Seeds
+name: Backfill OTA Seeds (OOS API + OU)
 
 # Fills ota_version (internal OTA build / seed) and missing MD5s for
 # every history entry Springer knows about. Downloads no firmware,
@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       workers:
-        description: "Parallel Springer requests"
+        description: "Parallel requests (rate limits)"
         required: false
-        default: "4"
+        default: "2"
       limit:
         description: "Only first N missing entries (0 = all)"
         required: false
