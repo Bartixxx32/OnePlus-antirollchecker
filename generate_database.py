@@ -72,6 +72,7 @@ def generate_database():
                     "major": entry.get("major", -1),
                     "minor": entry.get("minor", -1),
                     "md5": entry.get("md5"),
+                    "ota_version": entry.get("ota_version"),
                     "package_type": entry.get("package_type"),
                     "is_incremental": entry.get("package_type") == "incremental",
                     "first_seen": entry.get("first_seen"),
@@ -83,6 +84,8 @@ def generate_database():
             else:
                 existing = database[model]["versions"][version_str]
                 new_package_type = entry.get("package_type")
+                if entry.get("ota_version") and not existing.get("ota_version"):
+                    existing["ota_version"] = entry["ota_version"]
                 if new_package_type and not existing.get("package_type"):
                     existing["package_type"] = new_package_type
                     existing["is_incremental"] = new_package_type == "incremental"
