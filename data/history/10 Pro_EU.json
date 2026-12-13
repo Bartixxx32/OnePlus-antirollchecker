@@ -28,9 +28,10 @@
       "major": 2,
       "minor": 0,
       "first_seen": "2026-04-01",
-      "last_checked": "2026-07-03",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "6f11cb2e7b9ad8ca103927d558605da5"
+      "md5": "6f11cb2e7b9ad8ca103927d558605da5",
+      "package_type": "full"
     },
     {
       "version": "NE2213_14.0.0.202(EX01)",

@@ -118,9 +118,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-03-18",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "b66c873aa39cee31906a1257c46b5261"
+      "md5": "b66c873aa39cee31906a1257c46b5261",
+      "package_type": "full"
     }
   ],
   "device": "OnePlus 12",

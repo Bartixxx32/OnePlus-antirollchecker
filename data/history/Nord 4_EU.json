@@ -88,9 +88,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-11-08",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "57c99d530f04ff66f78acbfce67fb509"
+      "md5": "57c99d530f04ff66f78acbfce67fb509",
+      "package_type": "full"
     },
     {
       "version": "CPH2663_15.0.0.1301(EX01)",

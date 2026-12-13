@@ -19,7 +19,8 @@
       "minor": 0,
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
-      "status": "archived"
+      "status": "archived",
+      "md5": "c4feadc0eb3829c677513289fead516f"
     },
     {
       "version": "PYB110_17.0.0.155(CN01)",
@@ -28,7 +29,8 @@
       "minor": 0,
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
-      "status": "archived"
+      "status": "archived",
+      "md5": "c318ff201a433664be964545587de3a1"
     },
     {
       "version": "PYB110_17.0.0.152(CN01)",
@@ -36,8 +38,10 @@
       "major": 4,
       "minor": 0,
       "first_seen": "2026-11-08",
-      "last_checked": "2026-11-08",
-      "status": "archived"
+      "last_checked": "2026-12-13",
+      "status": "archived",
+      "md5": "3f14a193c0da4c188d2207354239f391",
+      "package_type": "full"
     },
     {
       "version": "PYB110_17.0.1.201(CN01)",

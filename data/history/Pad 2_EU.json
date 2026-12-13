@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "version": "OPD2403_17.0.0.101(EX01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "96e8ee88ae3befac4251996d8cf7fa67"
+    },
+    {
       "version": "OPD2403_16.0.5.1302(EX01)",
       "arb": 1,
       "major": 3,

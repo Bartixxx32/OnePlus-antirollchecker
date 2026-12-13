@@ -58,9 +58,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-04-29",
-      "last_checked": "2026-05-27",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "216d050ba61dd08735ce101fe68f26f4"
+      "md5": "216d050ba61dd08735ce101fe68f26f4",
+      "package_type": "full"
     },
     {
       "version": "CPH2795_16.0.5.701(EX01)",

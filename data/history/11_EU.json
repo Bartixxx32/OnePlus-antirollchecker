@@ -98,9 +98,10 @@
       "major": 2,
       "minor": 0,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-02-04",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "3a0e1f9b1288270b6a9339d36e91012b"
+      "md5": "3a0e1f9b1288270b6a9339d36e91012b",
+      "package_type": "full"
     },
     {
       "version": "CPH2449_15.0.0.862(EX01)",

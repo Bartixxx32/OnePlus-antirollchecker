@@ -39,9 +39,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-08-22",
-      "last_checked": "2026-08-22",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "01cbbeb18a0b9e22c6bda698ce2f080a"
+      "md5": "01cbbeb18a0b9e22c6bda698ce2f080a",
+      "package_type": "full"
     },
     {
       "version": "CPH2747_16.0.9.400(EX01)",

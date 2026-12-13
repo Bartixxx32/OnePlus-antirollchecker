@@ -78,9 +78,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-04-20",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "6070fbd5daf4d3ea7ae7e5e5af4d67cc"
+      "md5": "6070fbd5daf4d3ea7ae7e5e5af4d67cc",
+      "package_type": "full"
     }
   ],
   "device": "OnePlus Pad 3",
