@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "full",
-      "md5": "fd73fe2e58cf53d90e853786c8a7b961"
+      "md5": "fd73fe2e58cf53d90e853786c8a7b961",
+      "ota_version": "CPH2447_11.H.17_3170_202611170007"
     },
     {
       "version": "CPH2447_16.0.5.1301(EX01)",
@@ -21,7 +22,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "a5d16a45776326084cb069ebe92082eb",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "CPH2447_11.H.16_3160_202609101958"
     },
     {
       "version": "CPH2447_16.0.5.1002(EX01)",
@@ -53,7 +55,8 @@
       "first_seen": "2026-04-20",
       "last_checked": "2026-05-13",
       "status": "archived",
-      "md5": "d8c3b0ea8b41f132e45951a5a586e4dc"
+      "md5": "d8c3b0ea8b41f132e45951a5a586e4dc",
+      "ota_version": "CPH2447_11.H.12_3120_202604101720"
     },
     {
       "version": "CPH2447_14.0.0.833(EX01)",
@@ -63,7 +66,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-02-13",
       "status": "archived",
-      "md5": "5339aa54232836e9f81f5b09304ca784"
+      "md5": "5339aa54232836e9f81f5b09304ca784",
+      "ota_version": "CPH2447_11.C.60_1600_202410241806"
     },
     {
       "version": "CPH2447_14.0.0.304(EX01)",
@@ -94,7 +98,8 @@
       "minor": 0,
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-04",
-      "status": "archived"
+      "status": "archived",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2447_16.0.1.300(EX01)",
@@ -104,7 +109,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "642d05f8e9f90941d039053fb2ef9a20"
+      "md5": "642d05f8e9f90941d039053fb2ef9a20",
+      "ota_version": "CPH2447_11.H.08_3080_202511181656"
     },
     {
       "version": "CPH2447_15.0.0.862(EX01)",
@@ -126,7 +132,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-18",
       "status": "archived",
-      "md5": "4cc0d301bd86dd3ff0713e5fade8eaf7"
+      "md5": "4cc0d301bd86dd3ff0713e5fade8eaf7",
+      "ota_version": "CPH2447_11.F.27_2270_202502182232"
     }
   ],
   "device": "OnePlus 11",

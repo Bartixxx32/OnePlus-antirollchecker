@@ -21,7 +21,8 @@
       "first_seen": "2026-03-10",
       "last_checked": "2026-09-30",
       "status": "archived",
-      "md5": "0aee1de71ddf7ea9251b46d0bce01fdd"
+      "md5": "0aee1de71ddf7ea9251b46d0bce01fdd",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus Nord N30",

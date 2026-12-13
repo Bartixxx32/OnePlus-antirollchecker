@@ -9,7 +9,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "md5": "3f6ea5e51cd36086013baf858c5a2f76",
-      "package_type": "full"
+      "package_type": "full",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2305_11_A.22",
@@ -19,7 +20,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-05-07",
       "status": "archived",
-      "md5": "d47d75e64707954fece8083ddb3c5437"
+      "md5": "d47d75e64707954fece8083ddb3c5437",
+      "seed_status": "not_found"
     }
   ],
   "device": "Oppo Find X5 Pro",

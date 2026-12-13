@@ -90,7 +90,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "b8b3645ad387e7bab961909a3e352518"
+      "md5": "b8b3645ad387e7bab961909a3e352518",
+      "ota_version": "PKH120_11.C.97_1970_202608041917"
     },
     {
       "version": "PKH120_16.0.1.302(CN01)",
@@ -100,7 +101,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "2f25e5db5a2d62973480e870ae8c35a6"
+      "md5": "2f25e5db5a2d62973480e870ae8c35a6",
+      "ota_version": "PKH120_11.C.69_1690_202511091558"
     },
     {
       "version": "PKH120_16.0.0.208(CN01)",
@@ -121,7 +123,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "6f1a6e626ab63e74d2491f7dc6865f97"
+      "md5": "6f1a6e626ab63e74d2491f7dc6865f97",
+      "ota_version": "PKH110_11.F.11_2110_202610072358"
     },
     {
       "version": "PKH110_16.0.9.400(CN01)",
@@ -131,7 +134,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "b1e1a2befbc899c7aced3c56f49aee99"
+      "md5": "b1e1a2befbc899c7aced3c56f49aee99",
+      "ota_version": "PKH110_11.C.95_1950_202607021856"
     },
     {
       "version": "PKH110_16.0.8.300(CN01)",
@@ -152,7 +156,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "7392cc41ca8683a2a75f0c6fafbde175"
+      "md5": "7392cc41ca8683a2a75f0c6fafbde175",
+      "ota_version": "PKH110_11.C.93_1930_202604291022"
     },
     {
       "version": "PKH110_16.0.3.500(CN01)",
@@ -162,7 +167,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "0f0d5e5ca45e64af32b99f7401d65a12"
+      "md5": "0f0d5e5ca45e64af32b99f7401d65a12",
+      "ota_version": "PKH110_11.C.73_1730_202601070243"
     },
     {
       "version": "PKH110_16.0.2.401(CN01)",
@@ -172,7 +178,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "00b0dede5abeff5658076861f2ea8792"
+      "md5": "00b0dede5abeff5658076861f2ea8792",
+      "ota_version": "PKH110_11.C.72_1720_202512062354"
     },
     {
       "version": "PKH110_16.0.10.501(CN01)",
@@ -182,7 +189,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "d51c4e21408e351534edd4c0393d3e81"
+      "md5": "d51c4e21408e351534edd4c0393d3e81",
+      "ota_version": "PKH110_11.C.97_1970_202608041916"
     },
     {
       "version": "PKH110_16.0.1.302(CN01)",
@@ -192,7 +200,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "8fb8fbb2d3f009fe0e5ecc9e211736e0"
+      "md5": "8fb8fbb2d3f009fe0e5ecc9e211736e0",
+      "ota_version": "PKH110_11.C.69_1690_202511091559"
     },
     {
       "version": "PKH110_16.0.0.208(CN01)",
@@ -213,7 +222,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "367e3b4be47bcea04f101d4c4aefe5d1"
+      "md5": "367e3b4be47bcea04f101d4c4aefe5d1",
+      "ota_version": "PKH110_11.A.62_0620_202508222050"
     }
   ],
   "device": "Oppo Find N5",

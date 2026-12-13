@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "full",
-      "md5": "be313bb05f016ba67e93d0cc2e05bbb9"
+      "md5": "be313bb05f016ba67e93d0cc2e05bbb9",
+      "ota_version": "PLR110_11.C.11_1110_202611051012"
     },
     {
       "version": "PLR110_16.0.1.306(CN01)",
@@ -20,7 +21,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "f84d18dcf66d28b52ad061d84e6f5f06"
+      "md5": "f84d18dcf66d28b52ad061d84e6f5f06",
+      "ota_version": "PLR110_11.A.35_0350_202511280227"
     },
     {
       "version": "PLR110_17.0.0.101(CN01)",
@@ -30,7 +32,8 @@
       "first_seen": "2026-10-15",
       "last_checked": "2026-10-15",
       "status": "archived",
-      "md5": "a076e2d13d4c61d4390b802264b68b66"
+      "md5": "a076e2d13d4c61d4390b802264b68b66",
+      "ota_version": "PLR110_11.C.09_1090_202610072000"
     },
     {
       "version": "PLR110_16.0.10.500(CN01)",
@@ -40,7 +43,8 @@
       "first_seen": "2026-08-19",
       "last_checked": "2026-08-19",
       "status": "archived",
-      "md5": "2ce9f884cfc5cc27611d4d59f168b887"
+      "md5": "2ce9f884cfc5cc27611d4d59f168b887",
+      "ota_version": "PLR110_11.A.65_0650_202608071634"
     },
     {
       "version": "PLR110_16.0.9.400(CN01)",
@@ -61,7 +65,8 @@
       "first_seen": "2026-06-30",
       "last_checked": "2026-08-06",
       "status": "archived",
-      "md5": "768d172d87e65933801fd6e374aba10b"
+      "md5": "768d172d87e65933801fd6e374aba10b",
+      "ota_version": "PLR110_11.A.62_0620_202606152334"
     },
     {
       "version": "PLR110_16.0.8.300(CN01)",
@@ -71,7 +76,8 @@
       "first_seen": "2026-06-16",
       "last_checked": "2026-06-30",
       "status": "archived",
-      "md5": "1b9f134e55d27732141a72fe0661ec78"
+      "md5": "1b9f134e55d27732141a72fe0661ec78",
+      "ota_version": "PLR110_11.A.61_0610_202606060036"
     },
     {
       "version": "PLR110_16.0.7.201(CN01)",
@@ -81,7 +87,8 @@
       "first_seen": "2026-05-25",
       "last_checked": "2026-06-15",
       "status": "archived",
-      "md5": "cddeb10ac3142d547b1f478556e0f2e1"
+      "md5": "cddeb10ac3142d547b1f478556e0f2e1",
+      "ota_version": "PLR110_11.A.60_0600_202605181458"
     },
     {
       "version": "PLR110_16.0.7.200(CN01)",
@@ -91,7 +98,8 @@
       "first_seen": "2026-05-14",
       "last_checked": "2026-05-24",
       "status": "archived",
-      "md5": "e26c1c2a04e2a44a89668301a2d6cd9e"
+      "md5": "e26c1c2a04e2a44a89668301a2d6cd9e",
+      "ota_version": "PLR110_11.A.58_0580_202605090145"
     },
     {
       "version": "PLR110_16.0.5.702(CN01)",
@@ -101,7 +109,8 @@
       "first_seen": "2026-03-16",
       "last_checked": "2026-05-14",
       "status": "archived",
-      "md5": "d51484f274245087d9eecfbbe5af7c77"
+      "md5": "d51484f274245087d9eecfbbe5af7c77",
+      "ota_version": "PLR110_11.A.50_0500_202603102344"
     },
     {
       "version": "PLR110_16.0.2.402(CN01)",
@@ -122,7 +131,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "6849eca4f011cbfc58b340dff6f6a434"
+      "md5": "6849eca4f011cbfc58b340dff6f6a434",
+      "ota_version": "PLR110_11.A.37_0370_202512170010"
     },
     {
       "version": "PLR110_16.0.3.503(CN01)",
@@ -132,7 +142,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "44b826a364824bfc10d0720402b8822f"
+      "md5": "44b826a364824bfc10d0720402b8822f",
+      "ota_version": "PLR110_11.A.45_0450_202601271922"
     },
     {
       "version": "PLR110_16.0.3.501(CN01)",
@@ -142,7 +153,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-18",
       "status": "archived",
-      "md5": "adc7d4b44fd3c7dcb0bea4a13c78e098"
+      "md5": "adc7d4b44fd3c7dcb0bea4a13c78e098",
+      "ota_version": "PLR110_11.A.43_0430_202601080207"
     },
     {
       "version": "PLR110_16.0.2.403(CN01)",
@@ -152,7 +164,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-04",
       "status": "archived",
-      "md5": "aced29f4184f9065781679b9008375f9"
+      "md5": "aced29f4184f9065781679b9008375f9",
+      "ota_version": "PLR110_11.A.42_0420_202512311448"
     }
   ],
   "device": "OnePlus Ace 6T",

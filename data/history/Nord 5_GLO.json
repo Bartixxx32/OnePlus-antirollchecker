@@ -10,7 +10,8 @@
       "last_checked": "2026-11-27",
       "status": "current",
       "package_type": "full",
-      "md5": "694c78803d8f73a2047f0255924fef82"
+      "md5": "694c78803d8f73a2047f0255924fef82",
+      "ota_version": "CPH2709_11.C.26_1260_202611172139"
     },
     {
       "version": "CPH2709_16.0.5.1301(EX01)",
@@ -20,7 +21,8 @@
       "first_seen": "2026-10-24",
       "last_checked": "2026-10-24",
       "status": "archived",
-      "md5": "eb044e094fcbb937683ed8464156c967"
+      "md5": "eb044e094fcbb937683ed8464156c967",
+      "ota_version": "CPH2709_11.C.25_1250_202610142245"
     },
     {
       "version": "CPH2709_16.0.5.1201(EX01)",
@@ -31,7 +33,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "8704f6d3634aedb81bc88720a7f86e43",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "CPH2709_11.C.24_1240_202608051259"
     },
     {
       "version": "CPH2709_16.0.5.1002(EX01)",
@@ -41,7 +44,8 @@
       "first_seen": "2026-06-11",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "16502d986f9e32425c10097d126e0936"
+      "md5": "16502d986f9e32425c10097d126e0936",
+      "ota_version": "CPH2709_11.C.23_1230_202606010806"
     },
     {
       "version": "CPH2709_16.0.5.710(EX01)",
@@ -51,7 +55,8 @@
       "first_seen": "2026-04-20",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "0007c6da68a5fe81f3328362517b1552"
+      "md5": "0007c6da68a5fe81f3328362517b1552",
+      "ota_version": "CPH2709_11.C.21_1210_202604031903"
     },
     {
       "version": "CPH2709_16.0.5.701(EX01)",
@@ -61,7 +66,8 @@
       "first_seen": "2026-03-28",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "1fa0ad252c46d6ccdc9699a4f331bbd4"
+      "md5": "1fa0ad252c46d6ccdc9699a4f331bbd4",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2709_16.0.2.400(EX01)",
@@ -71,7 +77,8 @@
       "first_seen": "2026-02-23",
       "last_checked": "2026-03-28",
       "status": "archived",
-      "md5": "215ac417ec05bafcd5d2c8afe8fa140f"
+      "md5": "215ac417ec05bafcd5d2c8afe8fa140f",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2709_16.0.1.300(EX01)",
@@ -81,7 +88,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-22",
       "status": "archived",
-      "md5": "e897c75b850e4acbb9a6556d541bc3b7"
+      "md5": "e897c75b850e4acbb9a6556d541bc3b7",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2709_15.0.2.604(EX01)",
@@ -91,7 +99,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "e5d66cec7708b0178f31bd7b6c67c74a"
+      "md5": "e5d66cec7708b0178f31bd7b6c67c74a",
+      "ota_version": "CPH2709_11.A.32_0320_202511051123"
     }
   ],
   "device": "OnePlus Nord 5",

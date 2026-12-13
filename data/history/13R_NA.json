@@ -22,7 +22,8 @@
       "last_checked": "2026-11-09",
       "status": "archived",
       "md5": "aefed95ff8c4cd09f1cf80e17ac1f9eb",
-      "package_type": "incremental"
+      "package_type": "incremental",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus 13R",

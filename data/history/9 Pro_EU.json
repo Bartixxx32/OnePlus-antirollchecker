@@ -8,7 +8,8 @@
       "first_seen": "2026-09-30",
       "last_checked": "2026-09-30",
       "status": "current",
-      "md5": "835f34962cce411431a8b753c4e22958"
+      "md5": "835f34962cce411431a8b753c4e22958",
+      "seed_status": "not_found"
     },
     {
       "version": "LE2123_14.0.0.1902(EX01)",
@@ -19,7 +20,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "95f48596dd863486130da6b32b823036",
-      "package_type": "full"
+      "package_type": "full",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus 9 Pro",

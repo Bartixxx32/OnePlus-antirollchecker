@@ -10,7 +10,8 @@
       "last_checked": "2026-12-07",
       "status": "current",
       "package_type": "full",
-      "md5": "c66d40afc2adcbbfbe219bd066832efa"
+      "md5": "c66d40afc2adcbbfbe219bd066832efa",
+      "ota_version": "PKR110_11.F.12_2120_202611301944"
     },
     {
       "version": "PKR110_15.0.0.870(CN01)",
@@ -20,7 +21,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "1dbfdeb21b8373f6451097aafe6f6cae"
+      "md5": "1dbfdeb21b8373f6451097aafe6f6cae",
+      "ota_version": "PKR110_11.A.42_0420_202509011332"
     },
     {
       "version": "PKR110_17.0.0.101(CN01)",
@@ -31,7 +33,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "ccd61cd0dfa5d296b914af0e16b46156",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "PKR110_11.F.11_2110_202610310143"
     },
     {
       "version": "PKR110_17.0.0.100(CN01)",
@@ -41,7 +44,8 @@
       "first_seen": "2026-10-28",
       "last_checked": "2026-10-28",
       "status": "archived",
-      "md5": "c999b6ff1e026f63fe22d5333bdd3ba0"
+      "md5": "c999b6ff1e026f63fe22d5333bdd3ba0",
+      "ota_version": "PKR110_11.F.10_2100_202610182118"
     },
     {
       "version": "PKR110_16.0.10.500(CN01)",
@@ -51,7 +55,8 @@
       "first_seen": "2026-08-22",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "f08ebc8857b31c98d9565c3542c82b3f"
+      "md5": "f08ebc8857b31c98d9565c3542c82b3f",
+      "ota_version": "PKR110_11.C.29_1290_202608112008"
     },
     {
       "version": "PKR110_16.0.9.401(CN01)",
@@ -72,7 +77,8 @@
       "first_seen": "2026-07-16",
       "last_checked": "2026-07-28",
       "status": "archived",
-      "md5": "e21af44b770bfccfa08ee63401c23b4d"
+      "md5": "e21af44b770bfccfa08ee63401c23b4d",
+      "ota_version": "PKR110_11.C.27_1270_202607081540"
     },
     {
       "version": "PKR110_16.0.8.300(CN01)",
@@ -82,7 +88,8 @@
       "first_seen": "2026-06-18",
       "last_checked": "2026-07-16",
       "status": "archived",
-      "md5": "2fd31a6aad09661b7f59dcc620967c21"
+      "md5": "2fd31a6aad09661b7f59dcc620967c21",
+      "ota_version": "PKR110_11.C.26_1260_202606081952"
     },
     {
       "version": "PKR110_16.0.7.200(CN01)",
@@ -92,7 +99,8 @@
       "first_seen": "2026-05-20",
       "last_checked": "2026-06-17",
       "status": "archived",
-      "md5": "5962a60bd0937eae6f811d0a6e330655"
+      "md5": "5962a60bd0937eae6f811d0a6e330655",
+      "ota_version": "PKR110_11.C.25_1250_202605121118"
     },
     {
       "version": "PKR110_16.0.5.701(CN01)",
@@ -102,7 +110,8 @@
       "first_seen": "2026-04-16",
       "last_checked": "2026-05-19",
       "status": "archived",
-      "md5": "deb779d154c41264bad665cc1ce4606c"
+      "md5": "deb779d154c41264bad665cc1ce4606c",
+      "ota_version": "PKR110_11.C.20_1200_202604091728"
     },
     {
       "version": "PKR110_16.0.5.700(CN01)",
@@ -112,7 +121,8 @@
       "first_seen": "2026-03-23",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "1032105ab6780803db30bfb1ceaf8cff"
+      "md5": "1032105ab6780803db30bfb1ceaf8cff",
+      "ota_version": "PKR110_11.C.19_1190_202603111942"
     },
     {
       "version": "PKR110_16.0.0.204(CN01)",
@@ -122,7 +132,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-03-10",
       "status": "archived",
-      "md5": "b4585916847bf6d7076783d68bcaffe9"
+      "md5": "b4585916847bf6d7076783d68bcaffe9",
+      "ota_version": "PKR110_11.C.15_1150_202510311438"
     },
     {
       "version": "PKR110_15.0.0.871(CN01)",
@@ -143,7 +154,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-23",
       "status": "archived",
-      "md5": "a29150f57f67b99083f6a4081c468171"
+      "md5": "a29150f57f67b99083f6a4081c468171",
+      "ota_version": "PKR110_11.C.18_1180_202601100211"
     },
     {
       "version": "PKR110_16.0.2.400(CN01)",
@@ -153,7 +165,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-04",
       "status": "archived",
-      "md5": "06baa976a14a8410a779a34fe1d73224"
+      "md5": "06baa976a14a8410a779a34fe1d73224",
+      "ota_version": "PKR110_11.C.17_1170_202512101224"
     },
     {
       "version": "PKR110_16.0.1.300(CN01)",
@@ -163,7 +176,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-26",
       "status": "archived",
-      "md5": "b8eca2908e26cf004d9a45601e97bf30"
+      "md5": "b8eca2908e26cf004d9a45601e97bf30",
+      "ota_version": "PKR110_11.C.16_1160_202511141741"
     }
   ],
   "device": "OnePlus Ace 5 Pro",

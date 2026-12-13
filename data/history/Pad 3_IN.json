@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "full",
-      "md5": "62990b12041be63144727539fe86b94e"
+      "md5": "62990b12041be63144727539fe86b94e",
+      "ota_version": "OPD2415_11.C.33_2330_202611050109"
     },
     {
       "version": "OPD2415_16.0.10.600(EX01)",
@@ -21,7 +22,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "c57b6e0e0476998f4f35775297c48bb4",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "OPD2415_11.C.28_1280_202609120013"
     },
     {
       "version": "OPD2415_16.0.9.400(EX01)",
@@ -31,7 +33,8 @@
       "first_seen": "2026-07-20",
       "last_checked": "2026-09-09",
       "status": "archived",
-      "md5": "de27a12f3d0894175dbe17a417c292ad"
+      "md5": "de27a12f3d0894175dbe17a417c292ad",
+      "ota_version": "OPD2415_11.C.27_1270_202607101143"
     },
     {
       "version": "OPD2415_16.0.7.200(EX01)",
@@ -62,7 +65,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "f04541e8fba46fe4b066b7f7deaa0334"
+      "md5": "f04541e8fba46fe4b066b7f7deaa0334",
+      "ota_version": "OPD2415_11.C.22_1220_202601222325"
     },
     {
       "version": "OPD2415_16.0.1.302(EX01)",
@@ -72,7 +76,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-18",
       "status": "archived",
-      "md5": "ed72adfd06e1f9684e051be6fc797d02"
+      "md5": "ed72adfd06e1f9684e051be6fc797d02",
+      "ota_version": "OPD2415_11.C.20_1200_202512011522"
     },
     {
       "version": "OPD2415_16.0.0.211(EX01)",
@@ -82,7 +87,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "31422d40cca779e619e20aec05910e61"
+      "md5": "31422d40cca779e619e20aec05910e61",
+      "ota_version": "OPD2415_11.C.16_1160_202510310219"
     }
   ],
   "device": "OnePlus Pad 3",

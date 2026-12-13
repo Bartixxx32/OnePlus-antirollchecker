@@ -33,7 +33,8 @@
       "first_seen": "2026-08-28",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "d6bbf5b42e24ed89966a7f0fcf23f7e8"
+      "md5": "d6bbf5b42e24ed89966a7f0fcf23f7e8",
+      "ota_version": "CPH2671_11.C.92_1920_202608062206"
     },
     {
       "version": "CPH2671_16.0.9.400(EX01)",
@@ -43,7 +44,8 @@
       "first_seen": "2026-07-22",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "98d7af91dde5fdab7fd4f257496abef4"
+      "md5": "98d7af91dde5fdab7fd4f257496abef4",
+      "ota_version": "CPH2671_11.C.91_1910_202607050044"
     },
     {
       "version": "CPH2671_16.0.8.300(EX01)",
@@ -53,7 +55,8 @@
       "first_seen": "2026-06-16",
       "last_checked": "2026-07-21",
       "status": "archived",
-      "md5": "77b399cfe5dea020c6716b762e918e8d"
+      "md5": "77b399cfe5dea020c6716b762e918e8d",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2671_16.0.7.200(EX01)",
@@ -63,7 +66,8 @@
       "first_seen": "2026-05-21",
       "last_checked": "2026-06-15",
       "status": "archived",
-      "md5": "34c72aaa251dc629a48c24620357c49d"
+      "md5": "34c72aaa251dc629a48c24620357c49d",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2671_16.0.5.700(EX01)",
@@ -73,7 +77,8 @@
       "first_seen": "2026-03-25",
       "last_checked": "2026-05-20",
       "status": "archived",
-      "md5": "84b434d3337990b381cb6de3898f7c8e"
+      "md5": "84b434d3337990b381cb6de3898f7c8e",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2671_16.0.2.401(EX01)",
@@ -83,7 +88,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-25",
       "status": "archived",
-      "md5": "de7a9e13bbc55161b557883f77edb1ca"
+      "md5": "de7a9e13bbc55161b557883f77edb1ca",
+      "seed_status": "not_found"
     }
   ],
   "device": "Oppo Find N5",

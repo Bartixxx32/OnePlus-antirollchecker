@@ -8,7 +8,8 @@
       "first_seen": "2026-09-30",
       "last_checked": "2026-09-30",
       "status": "current",
-      "md5": "72470ed813bb1b2eb9a3a3f465196228"
+      "md5": "72470ed813bb1b2eb9a3a3f465196228",
+      "seed_status": "not_found"
     },
     {
       "version": "LE2113_14.0.0.1902(EX01)",
@@ -19,7 +20,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "ef5915d51a38a0213a15a31102ad904a",
-      "package_type": "full"
+      "package_type": "full",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus 9",

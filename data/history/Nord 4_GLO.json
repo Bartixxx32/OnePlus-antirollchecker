@@ -10,7 +10,8 @@
       "last_checked": "2026-11-26",
       "status": "current",
       "package_type": "full",
-      "md5": "c6d26b41c3ca75f64372d253042b455e"
+      "md5": "c6d26b41c3ca75f64372d253042b455e",
+      "ota_version": "CPH2663_11.F.18_2180_202611132025"
     },
     {
       "version": "CPH2663_16.0.5.1301(EX01)",
@@ -21,7 +22,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "7cfbc7c657d3f4a85cb133defdb89b3d",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "CPH2663_11.F.17_2170_202609082205"
     },
     {
       "version": "CPH2663_16.0.5.1001(EX01)",
@@ -31,7 +33,8 @@
       "first_seen": "2026-07-12",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "5ed1213da153417ef05aaedc851345dd"
+      "md5": "5ed1213da153417ef05aaedc851345dd",
+      "ota_version": "CPH2663_11.F.16_2160_202607011204"
     },
     {
       "version": "CPH2663_16.0.5.702(EX01)",
@@ -41,7 +44,8 @@
       "first_seen": "2026-05-20",
       "last_checked": "2026-07-11",
       "status": "archived",
-      "md5": "719bf704a10e3894ce2a5f95a124ab0e"
+      "md5": "719bf704a10e3894ce2a5f95a124ab0e",
+      "ota_version": "CPH2663_11.F.15_2150_202605071353"
     },
     {
       "version": "CPH2663_16.0.5.701(EX01)",
@@ -61,7 +65,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-02-13",
       "status": "archived",
-      "md5": "89d7e0f18fe0b145fc3ab2e3430a5fea"
+      "md5": "89d7e0f18fe0b145fc3ab2e3430a5fea",
+      "ota_version": "CPH2663_11.A.20_0200_202411122352"
     },
     {
       "version": "CPH2663_16.0.2.401(EX01)",
@@ -71,7 +76,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-25",
       "status": "archived",
-      "md5": "94c3d509d75d2cf2ef7ff546a19d12d2"
+      "md5": "94c3d509d75d2cf2ef7ff546a19d12d2",
+      "ota_version": "CPH2663_11.F.12_2120_202601052124"
     },
     {
       "version": "CPH2663_16.0.1.301(EX01)",
@@ -92,7 +98,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "f35c38d521127a1cfb5be683711fa5db"
+      "md5": "f35c38d521127a1cfb5be683711fa5db",
+      "ota_version": "CPH2663_11.C.23_1230_202412261251"
     }
   ],
   "device": "OnePlus Nord 4",

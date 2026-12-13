@@ -9,7 +9,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "md5": "832d14fdae57427c336532de40191a30",
-      "package_type": "full"
+      "package_type": "full",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2409_14.0.0.2900(EX01)",
@@ -19,7 +20,8 @@
       "first_seen": "2026-05-27",
       "last_checked": "2026-09-09",
       "status": "archived",
-      "md5": "29cf8267e6a4a66a00dc480fae04cfcd"
+      "md5": "29cf8267e6a4a66a00dc480fae04cfcd",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2409_14.0.0.2700(EX01)",
@@ -29,7 +31,8 @@
       "first_seen": "2026-03-10",
       "last_checked": "2026-05-26",
       "status": "archived",
-      "md5": "b101fe4ea22334155ed14c766bb8d1ab"
+      "md5": "b101fe4ea22334155ed14c766bb8d1ab",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus Nord CE 2 Lite",

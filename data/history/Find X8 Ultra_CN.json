@@ -34,7 +34,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "1c2187afca7c8df58488aacffe8c6ee4"
+      "md5": "1c2187afca7c8df58488aacffe8c6ee4",
+      "ota_version": "PKU110_11.F.27_2270_202610072351"
     },
     {
       "version": "PKU110_16.0.9.401(CN01)",
@@ -44,7 +45,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "0e9d216b4634a117eec5f0e66d889fef"
+      "md5": "0e9d216b4634a117eec5f0e66d889fef",
+      "ota_version": "PKU110_11.C.72_1720_202607071034"
     },
     {
       "version": "PKU110_16.0.9.400(CN01)",
@@ -65,7 +67,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "5d178867bdd6a4d9a246ea5cf5ce810e"
+      "md5": "5d178867bdd6a4d9a246ea5cf5ce810e",
+      "ota_version": "PKU110_11.C.70_1700_202605302245"
     },
     {
       "version": "PKU110_16.0.7.200(CN01)",
@@ -75,7 +78,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "882cdfa7d2d11d93ca1490f4534cef3e"
+      "md5": "882cdfa7d2d11d93ca1490f4534cef3e",
+      "ota_version": "PKU110_11.C.69_1690_202604291746"
     },
     {
       "version": "PKU110_16.0.3.500(CN01)",
@@ -85,7 +89,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "6a3d1e81c66175fb5d96a5e8fb14b58a"
+      "md5": "6a3d1e81c66175fb5d96a5e8fb14b58a",
+      "ota_version": "PKU110_11.C.60_1600_202601062324"
     },
     {
       "version": "PKU110_16.0.2.400(CN01)",
@@ -95,7 +100,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "e042339a7da51959fe282be90058b9ac"
+      "md5": "e042339a7da51959fe282be90058b9ac",
+      "ota_version": "PKU110_11.C.55_1550_202512071933"
     },
     {
       "version": "PKU110_16.0.10.501(CN01)",
@@ -105,7 +111,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "091269146c51db71da082907c39813ef"
+      "md5": "091269146c51db71da082907c39813ef",
+      "ota_version": "PKU110_11.C.73_1730_202608011513"
     },
     {
       "version": "PKU110_16.0.1.301(CN01)",
@@ -115,7 +122,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "ed1c8881ce80db440b9e8c7f9e8930ad"
+      "md5": "ed1c8881ce80db440b9e8c7f9e8930ad",
+      "ota_version": "PKU110_11.C.52_1520_202511091957"
     },
     {
       "version": "PKU110_16.0.0.212(CN01)",
@@ -125,7 +133,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "e7f05dde5b3680fc0cffd25ef26f557d"
+      "md5": "e7f05dde5b3680fc0cffd25ef26f557d",
+      "ota_version": "PKU110_11.C.49_1490_202510250035"
     },
     {
       "version": "PKU110_15.0.1.622(CN01)",
@@ -135,7 +144,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "3757532de82a0cb50256a0701438d868"
+      "md5": "3757532de82a0cb50256a0701438d868",
+      "ota_version": "PKU110_11.A.63_0630_202509191810"
     },
     {
       "version": "PKJ110_17.0.0.104(CN01)",
@@ -145,7 +155,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "6a420e780a6c7c3630da0b26c0dc5f37"
+      "md5": "6a420e780a6c7c3630da0b26c0dc5f37",
+      "ota_version": "PKJ110_11.F.27_2270_202610072350"
     },
     {
       "version": "PKJ110_16.0.9.401(CN01)",
@@ -155,7 +166,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "313ec4efe613405542a0f7ea407bd7c5"
+      "md5": "313ec4efe613405542a0f7ea407bd7c5",
+      "ota_version": "PKJ110_11.C.72_1720_202607071040"
     },
     {
       "version": "PKJ110_16.0.9.400(CN01)",
@@ -165,7 +177,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "49fc2db33b7d23f3ee367df05a079861"
+      "md5": "49fc2db33b7d23f3ee367df05a079861",
+      "ota_version": "PKJ110_11.C.71_1710_202607020042"
     },
     {
       "version": "PKJ110_16.0.8.300(CN01)",
@@ -175,7 +188,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "7af0adb613466cb777a96c311e63f9c3"
+      "md5": "7af0adb613466cb777a96c311e63f9c3",
+      "ota_version": "PKJ110_11.C.70_1700_202605302244"
     },
     {
       "version": "PKJ110_16.0.7.200(CN01)",
@@ -196,7 +210,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "0f2a5043def5b99ae0903db69d932bff"
+      "md5": "0f2a5043def5b99ae0903db69d932bff",
+      "ota_version": "PKJ110_11.C.60_1600_202601062326"
     },
     {
       "version": "PKJ110_16.0.2.400(CN01)",
@@ -206,7 +221,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "d6133146502d44b3a9795d2686f0b06c"
+      "md5": "d6133146502d44b3a9795d2686f0b06c",
+      "ota_version": "PKJ110_11.C.55_1550_202512071932"
     },
     {
       "version": "PKJ110_16.0.10.501(CN01)",
@@ -217,7 +233,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "bf9eea5ec1c3bf78918d79dbc2735398",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "PKJ110_11.C.73_1730_202608011512"
     },
     {
       "version": "PKJ110_16.0.1.301(CN01)",
@@ -227,7 +244,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "41e50bbe474aab4c7cfaf60eef6d218e"
+      "md5": "41e50bbe474aab4c7cfaf60eef6d218e",
+      "ota_version": "PKJ110_11.C.52_1520_202511091956"
     },
     {
       "version": "PKJ110_16.0.0.212(CN01)",
@@ -237,7 +255,8 @@
       "first_seen": "2026-11-08",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "3d758b4da350de2dca8a6825984d5486"
+      "md5": "3d758b4da350de2dca8a6825984d5486",
+      "ota_version": "PKJ110_11.C.49_1490_202510250036"
     }
   ],
   "device": "Oppo Find X8 Ultra",

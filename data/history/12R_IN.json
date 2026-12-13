@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "full",
-      "md5": "44767ad134ce70516e4a345f79a44fd8"
+      "md5": "44767ad134ce70516e4a345f79a44fd8",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2585_16.0.5.1302(EX01)",
@@ -22,7 +23,8 @@
       "last_checked": "2026-11-16",
       "status": "archived",
       "package_type": "full",
-      "md5": "4fb11289c02f84115ea6cc20f6454bff"
+      "md5": "4fb11289c02f84115ea6cc20f6454bff",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2585_16.0.5.1301(EX01)",
@@ -32,7 +34,8 @@
       "first_seen": "2026-09-20",
       "last_checked": "2026-09-20",
       "status": "archived",
-      "md5": "708b6d14f4bdbd695dac3300142fbf3a"
+      "md5": "708b6d14f4bdbd695dac3300142fbf3a",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2585_16.0.5.1002(EX01)",
@@ -42,7 +45,8 @@
       "first_seen": "2026-07-25",
       "last_checked": "2026-09-09",
       "status": "archived",
-      "md5": "8b5e3bb7baea261107bce1f74df5651a"
+      "md5": "8b5e3bb7baea261107bce1f74df5651a",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2585_16.0.5.1001(EX01)",
@@ -52,7 +56,8 @@
       "first_seen": "2026-07-16",
       "last_checked": "2026-07-24",
       "status": "archived",
-      "md5": "2b599cf5d3fe8b2e3854da6aed5b6d15"
+      "md5": "2b599cf5d3fe8b2e3854da6aed5b6d15",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2585_16.0.5.702(EX01)",
@@ -62,7 +67,8 @@
       "first_seen": "2026-05-13",
       "last_checked": "2026-07-13",
       "status": "archived",
-      "md5": "bf4e0cccac0d0a2298689a1e5ce22dcf"
+      "md5": "bf4e0cccac0d0a2298689a1e5ce22dcf",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2585_16.0.5.701(EX01)",
@@ -72,7 +78,8 @@
       "first_seen": "2026-04-15",
       "last_checked": "2026-05-12",
       "status": "archived",
-      "md5": "7fd4af4985f528027f5194c152243172"
+      "md5": "7fd4af4985f528027f5194c152243172",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2585_16.0.3.500(EX01)",
@@ -82,7 +89,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-04-14",
       "status": "archived",
-      "md5": "febde3a798251dc6ce1c3d29d6f6cb9e"
+      "md5": "febde3a798251dc6ce1c3d29d6f6cb9e",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus 12R",

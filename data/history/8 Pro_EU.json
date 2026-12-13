@@ -9,7 +9,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "md5": "6cce909b7b011d59bdd04b0830e364c6",
-      "package_type": "full"
+      "package_type": "full",
+      "seed_status": "not_found"
     },
     {
       "version": "IN2023_13.1.0.590(EX01)",
@@ -19,7 +20,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-27",
       "status": "archived",
-      "md5": "2c929877e9643a9f37d548ad7debe4b3"
+      "md5": "2c929877e9643a9f37d548ad7debe4b3",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus 8 Pro",

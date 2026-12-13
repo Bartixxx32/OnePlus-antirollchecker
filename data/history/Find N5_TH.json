@@ -10,7 +10,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "package_type": "full",
-      "md5": "d8661b4b9bf1be27f812e7b2be0f2bc3"
+      "md5": "d8661b4b9bf1be27f812e7b2be0f2bc3",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2671_17.0.0.100(EX01)",
@@ -20,7 +21,8 @@
       "first_seen": "2026-10-28",
       "last_checked": "2026-10-28",
       "status": "archived",
-      "md5": "b617dfd534064d6ec663f01ae6682278"
+      "md5": "b617dfd534064d6ec663f01ae6682278",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2671_16.0.10.600(EX01)",
@@ -30,7 +32,8 @@
       "first_seen": "2026-09-30",
       "last_checked": "2026-09-30",
       "status": "archived",
-      "md5": "a9a22e490aef24b01585aa3e821f175e"
+      "md5": "a9a22e490aef24b01585aa3e821f175e",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2671_16.0.10.500(EX01)",
@@ -40,7 +43,8 @@
       "first_seen": "2026-09-09",
       "last_checked": "2026-09-09",
       "status": "archived",
-      "md5": "e33296552aaefd89bc9fca83d25a1891"
+      "md5": "e33296552aaefd89bc9fca83d25a1891",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2671_16.0.9.400(EX01)",
@@ -50,7 +54,8 @@
       "first_seen": "2026-07-16",
       "last_checked": "2026-07-28",
       "status": "archived",
-      "md5": "1c2ffcff1fef5508ae5671af55b390c1"
+      "md5": "1c2ffcff1fef5508ae5671af55b390c1",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2671_16.0.8.300(EX01)",
@@ -60,7 +65,8 @@
       "first_seen": "2026-06-24",
       "last_checked": "2026-07-15",
       "status": "archived",
-      "md5": "ff0f693dcd7adffbe45521538c3b53c1"
+      "md5": "ff0f693dcd7adffbe45521538c3b53c1",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2671_16.0.7.200(EX01)",
@@ -70,7 +76,8 @@
       "first_seen": "2026-05-21",
       "last_checked": "2026-06-23",
       "status": "archived",
-      "md5": "d0aa59cedacd7a5a8e87573fa23405a3"
+      "md5": "d0aa59cedacd7a5a8e87573fa23405a3",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2671_16.0.5.700(EX01)",
@@ -80,7 +87,8 @@
       "first_seen": "2026-03-25",
       "last_checked": "2026-05-20",
       "status": "archived",
-      "md5": "00a4eb590b6d5ef63a39d4424855cf3a"
+      "md5": "00a4eb590b6d5ef63a39d4424855cf3a",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2671_16.0.2.401(EX01)",
@@ -90,7 +98,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-25",
       "status": "archived",
-      "md5": "d7aa0bf5f0f86e68711f68f2ff8bc7c1"
+      "md5": "d7aa0bf5f0f86e68711f68f2ff8bc7c1",
+      "seed_status": "not_found"
     }
   ],
   "device": "Oppo Find N5",

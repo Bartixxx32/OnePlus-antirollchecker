@@ -9,7 +9,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "md5": "9dfea75816d747806f44e4cfefe708cb",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "PKG110_11.H.31_3310_202610191910"
     },
     {
       "version": "PKG110_16.0.10.500(CN01)",
@@ -19,7 +20,8 @@
       "first_seen": "2026-08-22",
       "last_checked": "2026-08-22",
       "status": "archived",
-      "md5": "91661e97ec24bbfa08f3198530abdb02"
+      "md5": "91661e97ec24bbfa08f3198530abdb02",
+      "ota_version": "PKG110_11.F.56_2560_202608111940"
     },
     {
       "version": "PKG110_16.0.9.400(CN01)",
@@ -29,7 +31,8 @@
       "first_seen": "2026-07-16",
       "last_checked": "2026-11-08",
       "status": "archived",
-      "md5": "6fb0095cc9c07dbdb74074c87cbb643f"
+      "md5": "6fb0095cc9c07dbdb74074c87cbb643f",
+      "ota_version": "PKG110_11.F.54_2540_202607081206"
     },
     {
       "version": "PKG110_16.0.8.300(CN01)",
@@ -50,7 +53,8 @@
       "first_seen": "2026-05-20",
       "last_checked": "2026-06-17",
       "status": "archived",
-      "md5": "a2a682ea36410c580c4a6c5bd3ffcc04"
+      "md5": "a2a682ea36410c580c4a6c5bd3ffcc04",
+      "ota_version": "PKG110_11.F.52_2520_202605102058"
     },
     {
       "version": "PKG110_16.0.5.702(CN01)",
@@ -60,7 +64,8 @@
       "first_seen": "2026-04-16",
       "last_checked": "2026-05-19",
       "status": "archived",
-      "md5": "7a161c112a315fcaf7bdb46442ad68c5"
+      "md5": "7a161c112a315fcaf7bdb46442ad68c5",
+      "ota_version": "PKG110_11.F.35_2350_202604091348"
     },
     {
       "version": "PKG110_16.0.5.701(CN01)",
@@ -70,7 +75,8 @@
       "first_seen": "2026-03-23",
       "last_checked": "2026-04-16",
       "status": "archived",
-      "md5": "9e846bf2d37cfc10168757bbf98f9606"
+      "md5": "9e846bf2d37cfc10168757bbf98f9606",
+      "ota_version": "PKG110_11.F.34_2340_202603192236"
     },
     {
       "version": "PKG110_16.0.0.205(CN01)",
@@ -80,7 +86,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-03-10",
       "status": "archived",
-      "md5": "7a84ff899a56dec114c8bf3b61016208"
+      "md5": "7a84ff899a56dec114c8bf3b61016208",
+      "ota_version": "PKG110_11.A.63_0630_202509012252"
     },
     {
       "version": "PKG110_15.0.0.860(CN01)",
@@ -90,7 +97,8 @@
       "first_seen": "2026-02-13",
       "last_checked": "2026-03-18",
       "status": "archived",
-      "md5": "f1dc5639c3965964bdd99e4f18550857"
+      "md5": "f1dc5639c3965964bdd99e4f18550857",
+      "ota_version": "PKG110_11.A.63_0630_202509012252"
     },
     {
       "version": "PKG110_16.0.3.500(CN01)",
@@ -100,7 +108,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-03-23",
       "status": "archived",
-      "md5": "d216133625b3690b7e66df13d17fc659"
+      "md5": "d216133625b3690b7e66df13d17fc659",
+      "ota_version": "PKG110_11.F.32_2320_202601090217"
     },
     {
       "version": "PKG110_16.0.2.400(CN01)",
@@ -121,7 +130,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-04-20",
       "status": "archived",
-      "md5": "26661ccd5c07e13f010623e83abfdfc5"
+      "md5": "26661ccd5c07e13f010623e83abfdfc5",
+      "ota_version": "PKG110_11.F.30_2300_202511251710"
     }
   ],
   "device": "OnePlus Ace 5",

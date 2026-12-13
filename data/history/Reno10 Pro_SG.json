@@ -9,7 +9,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "md5": "67dc1420fa40c3b4ed75aeb2dd76b658",
-      "package_type": "full"
+      "package_type": "full",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2525_15.0.0.1901(EX01)",
@@ -19,7 +20,8 @@
       "first_seen": "2026-07-02",
       "last_checked": "2026-07-28",
       "status": "archived",
-      "md5": "2f80a6de553f06c5b659806d5fc6b6b9"
+      "md5": "2f80a6de553f06c5b659806d5fc6b6b9",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2525_15.0.0.1801(EX01)",
@@ -29,7 +31,8 @@
       "first_seen": "2026-05-29",
       "last_checked": "2026-07-01",
       "status": "archived",
-      "md5": "59849b739cec623c99e32d1441b2a12b"
+      "md5": "59849b739cec623c99e32d1441b2a12b",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2525_15.0.0.1603(EX01)",

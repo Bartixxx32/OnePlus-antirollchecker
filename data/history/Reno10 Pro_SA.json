@@ -9,7 +9,8 @@
       "last_checked": "2026-12-13",
       "status": "current",
       "md5": "ebac589ae3ea435b59eaf336293bc633",
-      "package_type": "full"
+      "package_type": "full",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2525_15.0.0.1901(EX01)",
@@ -19,7 +20,8 @@
       "first_seen": "2026-07-08",
       "last_checked": "2026-07-28",
       "status": "archived",
-      "md5": "6260acd0c725d9b5d2c66c9ebebe1c55"
+      "md5": "6260acd0c725d9b5d2c66c9ebebe1c55",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2525_15.0.0.1801(EX01)",
@@ -29,7 +31,8 @@
       "first_seen": "2026-05-29",
       "last_checked": "2026-07-07",
       "status": "archived",
-      "md5": "0337b5c9112b7f4862df3e384b133654"
+      "md5": "0337b5c9112b7f4862df3e384b133654",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2525_15.0.0.1603(EX01)",
@@ -39,7 +42,8 @@
       "first_seen": "2026-03-31",
       "last_checked": "2026-05-28",
       "status": "archived",
-      "md5": "1f6d57b4a491cfdc11ea8a67d480eebc"
+      "md5": "1f6d57b4a491cfdc11ea8a67d480eebc",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2525_15.0.0.1600(EX01)",
@@ -49,7 +53,8 @@
       "first_seen": "2026-03-10",
       "last_checked": "2026-03-30",
       "status": "archived",
-      "md5": "c1f95a3c9caae0d0a89c62e9d6589fea"
+      "md5": "c1f95a3c9caae0d0a89c62e9d6589fea",
+      "seed_status": "not_found"
     }
   ],
   "device": "Oppo Reno10 Pro",

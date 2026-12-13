@@ -9,7 +9,8 @@
       "last_checked": "2026-11-12",
       "status": "current",
       "md5": "a64fed2576347ece7c224a39eb675509",
-      "package_type": "full"
+      "package_type": "full",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2415_15.0.0.1901(EX01)",
@@ -20,7 +21,8 @@
       "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "67cefc60166e2fde946fb5aa4c0a0f6d",
-      "package_type": "full"
+      "package_type": "full",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2415_15.0.0.1800(EX01)",
@@ -30,7 +32,8 @@
       "first_seen": "2026-05-26",
       "last_checked": "2026-07-07",
       "status": "archived",
-      "md5": "7beadfae889b02cf844190b712dca966"
+      "md5": "7beadfae889b02cf844190b712dca966",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2415_15.0.0.1603(EX01)",
@@ -40,7 +43,8 @@
       "first_seen": "2026-02-11",
       "last_checked": "2026-05-25",
       "status": "archived",
-      "md5": "f13eab2d1a00aa9179e0e5e1e04b7d4c"
+      "md5": "f13eab2d1a00aa9179e0e5e1e04b7d4c",
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2415_15.0.0.1601(EX01)",
@@ -50,7 +54,8 @@
       "first_seen": "2026-02-04",
       "last_checked": "2026-02-08",
       "status": "archived",
-      "md5": "98462c7099333250b1ec2f168af822ce"
+      "md5": "98462c7099333250b1ec2f168af822ce",
+      "seed_status": "not_found"
     }
   ],
   "device": "OnePlus 10T",
