@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Check ARB through the OOS Downloader extract-partition API.
+"""Check ARB through our OOS Downloader API.
 
-Sends the firmware package URL to our oosdownloader service, which
-range-requests only the xbl_config partition out of the remote ZIP
-instead of downloading the whole package (several GB, very slow for
-CN builds from the China CDN). Used by the Springer backfill path,
-mirroring what check_arb.yml already does for the latest firmware.
+Primary path: POST /api/v2/arb on oosdownloader, which resolves the
+package itself (Springer/OU/OTA sources server-side), range-requests
+only xbl_config plus the OTA metadata seed, and returns the ARB
+result. Fallback: the extract-partition endpoint with a direct URL.
+Used by the historical backfill for every source.
 """
 
 import argparse
@@ -13,6 +13,7 @@ import hashlib
 import json
 import logging
 import sys
+import time
 
 import requests
 
@@ -65,6 +66,51 @@ def check_arb_via_api(url, version, md5=None, partition="xbl_config",
     }
 
 
+def check_arb_via_v2(device_short, variant, version, url=None, md5=None,
+                     ota_version=None, session=None, timeout=300):
+    """POST /api/v2/arb; oosdownloader resolves and checks server-side."""
+    session = session or requests.Session()
+    base = OOS_API_URL.rstrip("/")
+    if base.endswith("/api"):
+        base = base[:-4]
+    payload = {
+        "device": device_short,
+        "variant": variant,
+        "version": version,
+        "url": url or None,
+        "md5": md5 or None,
+        "ota_version": ota_version or None,
+    }
+    response = None
+    for attempt in range(4):
+        response = session.post(
+            f"{base}/api/v2/arb",
+            json=payload,
+            headers={"User-Agent": USER_AGENT},
+            timeout=timeout,
+        )
+        if response.status_code != 429:
+            break
+        wait = min(2 ** attempt * 5, 60)
+        logger.warning("OOS API 429, retry in %ss", wait)
+        time.sleep(wait)
+    response.raise_for_status()
+    data = response.json()
+    if data.get("error") or data.get("arb_index") is None:
+        raise ValueError(f"OOS v2 API error: {data}")
+    return {
+        "arb_index": str(data["arb_index"]),
+        "arb_detected": bool(data.get("arb_detected")),
+        "major": str(data.get("major")),
+        "minor": str(data.get("minor")),
+        "partition": data.get("partition") or "xbl_config",
+        "package_type": data.get("package_type") or "full",
+        "md5": data.get("md5") or md5,
+        "ota_version": data.get("ota_version") or ota_version,
+        "source": data.get("source"),
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(
         description="Check ARB via OOS Downloader extract-partition API"
@@ -79,10 +125,17 @@ def main():
     args = parser.parse_args()
 
     try:
-        result = check_arb_via_api(args.url, args.version, md5=args.md5)
-    except Exception as exc:  # noqa: BLE001 - workflow falls back on failure
-        logger.error("ARB check via API failed: %s", exc)
-        return 1
+        result = check_arb_via_v2(
+            args.device_short, args.variant, args.version,
+            url=args.url, md5=args.md5, ota_version=args.ota_version,
+        )
+    except Exception as exc:  # noqa: BLE001 - fall back to extract-partition
+        logger.warning("v2 ARB check failed (%s), trying extract-partition", exc)
+        try:
+            result = check_arb_via_api(args.url, args.version, md5=args.md5)
+        except Exception as exc2:  # noqa: BLE001 - workflow falls back
+            logger.error("ARB check via API failed: %s", exc2)
+            return 1
 
     result.update({
         "device_short": args.device_short,
@@ -90,7 +143,7 @@ def main():
         "version": args.version,
         "ota_metadata": {
             "url": args.url,
-            "ota_version": args.ota_version,
+            "ota_version": result.get("ota_version") or args.ota_version,
         },
     })
     if args.json:

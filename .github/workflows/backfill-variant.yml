@@ -1,4 +1,4 @@
-name: Backfill Variant
+name: Backfill Variant (OOS API)
 
 on:
   workflow_call:
@@ -25,7 +25,7 @@ jobs:
     env:
       BACKFILL_SOURCE: ${{ matrix.source || 'springer' }}
     strategy:
-      max-parallel: 20
+      max-parallel: 5  # our Fly API + OU relay rate-limit above this
       fail-fast: false
       matrix: ${{ fromJson(inputs.matrix) }}
 
@@ -80,13 +80,13 @@ jobs:
           path: firmware_data/
           key: arb-v9-${{ matrix.device }}-${{ matrix.variant }}-${{ steps.get_details.outputs.version }}-${{ steps.get_details.outputs.md5 }}
 
-      - name: Check ARB via OOS Downloader API (Springer)
+      - name: Check ARB via OOS API (all sources)
         id: api_arb
-        if: steps.cache-arb.outputs.cache-hit != 'true' && (matrix.source || 'springer') == 'springer'
+        if: steps.cache-arb.outputs.cache-hit != 'true'
         run: |
-          # Range-extract xbl_config through our oosdownloader API instead
-          # of downloading the whole package (CN builds are several GB
-          # from a slow China CDN). Full download below is the fallback.
+          # Our oosdownloader API resolves/checks server-side (Springer,
+          # OU and OTA sources) and range-extracts xbl_config + seed.
+          # Full download / direct OU range below are fallbacks only.
           if python3 check_arb_via_api.py \
               --device-short "${{ matrix.device_short }}" \
               --variant "${{ matrix.variant }}" \
@@ -162,8 +162,8 @@ jobs:
           # Pass 'firmware.zip' even if missing, analyze_firmware will skip it if cache hit
           python3 analyze_firmware.py firmware.zip --tools-dir tools --output-dir extracted --final-dir firmware_data --allow-unknown --json > result.json
 
-      - name: Check ARB via HTTP Range (OU)
-        if: startsWith(matrix.source || 'springer', 'ou_')
+      - name: Check ARB via HTTP Range (OU fallback)
+        if: startsWith(matrix.source || 'springer', 'ou_') && steps.api_arb.outputs.ok != 'true' 
         run: |
           URL="${{ steps.get_details.outputs.url }}"
           VERSION="${{ steps.get_details.outputs.version }}"
