@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "version": "CPH2769_17.0.0.106(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "26d67036e96c9e109c02bea7dc50210f"
+    },
+    {
       "version": "CPH2769_17.0.1.200(EX01)",
       "arb": 0,
       "major": 3,
@@ -98,9 +110,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-04-20",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "77e4748592f464726b8d72f6614d2875"
+      "md5": "77e4748592f464726b8d72f6614d2875",
+      "package_type": "full"
     }
   ],
   "device": "OnePlus 15R",

@@ -1,14 +1,27 @@
 {
   "history": [
     {
+      "version": "PJE110_17.0.1.200(CN01)",
+      "arb": 0,
+      "major": 2,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "79b6018bda18016377577a6af4269785"
+    },
+    {
       "version": "PJE110_16.0.5.1301(CN01)",
       "arb": 0,
       "major": 2,
       "minor": 0,
       "first_seen": "2026-10-28",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-13",
       "status": "current",
-      "md5": "e24f761bbadffeab86ecf56ce42b1434"
+      "md5": "e24f761bbadffeab86ecf56ce42b1434",
+      "package_type": "full"
     },
     {
       "version": "PJE110_16.0.5.1002(CN01)",

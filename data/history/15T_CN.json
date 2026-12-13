@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "version": "PLZ110_17.0.1.200(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "9c879889fc0cabba20982922b528c0e2"
+    },
+    {
       "version": "PLZ110_17.0.2.301(CN01)",
       "arb": 0,
       "major": 3,
@@ -58,9 +70,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-06-03",
-      "last_checked": "2026-11-08",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "cb6375da24d98d90048a13f9d6a67d5f"
+      "md5": "cb6375da24d98d90048a13f9d6a67d5f",
+      "package_type": "full"
     },
     {
       "version": "PLZ110_16.0.7.201(CN01)",

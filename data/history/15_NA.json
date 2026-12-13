@@ -49,10 +49,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-11-09",
-      "last_checked": "2026-11-12",
+      "last_checked": "2026-12-13",
       "status": "archived",
       "md5": "fc98eebf6117cba026af64e17707e86c",
-      "package_type": "full"
+      "package_type": "incremental"
     },
     {
       "version": "CPH2749_16.0.2.401(EX01)",

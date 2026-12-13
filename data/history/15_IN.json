@@ -148,9 +148,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-02-11",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "45404f2227169e79b328fde3c008aef6"
+      "md5": "45404f2227169e79b328fde3c008aef6",
+      "package_type": "full"
     }
   ],
   "device": "OnePlus 15",

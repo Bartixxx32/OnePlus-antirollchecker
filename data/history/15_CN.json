@@ -170,9 +170,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-02-13",
-      "last_checked": "2026-04-20",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "6866e32183304023149907b7899c1963"
+      "md5": "6866e32183304023149907b7899c1963",
+      "package_type": "full"
     },
     {
       "version": "PLK110_16.0.1.301(CN01)",

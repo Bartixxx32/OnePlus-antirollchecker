@@ -13,14 +13,27 @@
       "md5": "b885fe7c8471980db2387d60728d8e22"
     },
     {
+      "version": "CPH2551_16.0.5.1302(EX01)",
+      "arb": 0,
+      "major": 2,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "8685bf5e4ca07c22f6414bc99910079e"
+    },
+    {
       "version": "CPH2551_16.0.5.1301(EX01)",
       "arb": 0,
       "major": 2,
       "minor": 0,
       "first_seen": "2026-10-28",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "80718e6930fb290629f63dd3866c5d08"
+      "md5": "80718e6930fb290629f63dd3866c5d08",
+      "package_type": "full"
     },
     {
       "version": "CPH2551_16.0.5.1002(EX01)",

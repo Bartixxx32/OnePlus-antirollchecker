@@ -28,9 +28,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-08-24",
-      "last_checked": "2026-08-24",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "8704f6d3634aedb81bc88720a7f86e43"
+      "md5": "8704f6d3634aedb81bc88720a7f86e43",
+      "package_type": "full"
     },
     {
       "version": "CPH2709_16.0.5.1002(EX01)",

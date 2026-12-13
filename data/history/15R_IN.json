@@ -108,9 +108,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-04-20",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "310d2f5237de8789f0cb8f886b4c0bb4"
+      "md5": "310d2f5237de8789f0cb8f886b4c0bb4",
+      "package_type": "full"
     },
     {
       "version": "CPH2767_16.0.1.305(EX01)",
