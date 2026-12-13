@@ -188,6 +188,7 @@ const renderHTML = (devices) => {
                         ${renderPackageType(variant)}
                         <div class="firmware-oem">Major: ${variant.major != null ? variant.major : '?'}, Minor: ${variant.minor != null ? variant.minor : '?'}</div>
                         ${variant.md5 ? `<details class="md5-details"><summary>Show MD5</summary><code>${variant.md5}</code></details>` : ''}
+                        ${variant.ota_version ? `<details class="md5-details"><summary>Show OTA Seed</summary><code>${variant.ota_version}</code></details>` : ''}
                     </td>
                     <td>
                         ${renderBadge(variant)}
@@ -210,6 +211,7 @@ const renderHTML = (devices) => {
                                 ${renderPackageType(entry)}
                                 <div class="firmware-oem">Major: ${entry.major != null ? entry.major : '?'}, Minor: ${entry.minor != null ? entry.minor : '?'}</div>
                                 ${entry.md5 ? `<details class="md5-details"><summary>Show MD5</summary><code>${entry.md5}</code></details>` : ''}
+                                ${entry.ota_version ? `<details class="md5-details"><summary>Show OTA Seed</summary><code>${entry.ota_version}</code></details>` : ''}
                             </td>
                             <td>
                                 ${renderBadge(entry)}
@@ -357,6 +359,7 @@ async function loadData() {
                 if (vWithKey.status === 'current' || !vr.version) {
                     vr.version = vWithKey.version;
                     vr.arb = vWithKey.arb;
+                    vr.ota_version = vWithKey.ota_version;
                     vr.md5 = vWithKey.md5_by_region ? (vWithKey.md5_by_region[r] || '') : (vWithKey.md5 && typeof vWithKey.md5 === 'object' ? (vWithKey.md5[r] || '') : vWithKey.md5);
                     vr.major = vWithKey.major;
                     vr.minor = vWithKey.minor;
