@@ -35,12 +35,16 @@ def collect_missing(history_dir=HISTORY_DIR):
         device_short, _, variant = path.stem.rpartition("_")
         data = json.loads(path.read_text())
         for entry in data.get("history", []):
-            if not entry.get("ota_version"):
+            if not entry.get("ota_version") and entry.get("seed_status") != "not_found":
                 missing.append((path, device_short, variant, entry))
     return missing
 
 
 _OU_SEED_CACHE = {}
+
+
+class FirmwareNotFound(Exception):
+    """Version exists in no source (not a rate limit) - do not retry."""
 
 
 def fetch_via_our_api(device_short, variant, version, session=None):
@@ -61,6 +65,8 @@ def fetch_via_our_api(device_short, variant, version, session=None):
         wait = min(2 ** attempt * 5, 60)
         logger.warning("OOS API 429, retry in %ss", wait)
         time.sleep(wait)
+    if resp.status_code == 404:
+        raise FirmwareNotFound(version)
     resp.raise_for_status()
     data = resp.json()
     if not data.get("ota_version") and data.get("url"):
@@ -100,6 +106,10 @@ def fetch_one(task):
         if variant == "NA":
             try:
                 details = fetch_via_our_api(device_short, variant, version)
+            except FirmwareNotFound:
+                details = fetch_na_seed(device_short, version)
+                if not details:
+                    raise
             except Exception as exc:  # noqa: BLE001 - OU chain below
                 logger.warning("Our API failed %s NA %s: %s; OU chain",
                                device_short, version, exc)
@@ -107,11 +117,19 @@ def fetch_one(task):
         else:
             try:
                 details = fetch_via_our_api(device_short, variant, version)
+            except FirmwareNotFound:
+                # Our API already checked Springer + OU: firmware does
+                # not exist there. Mark it, never ask again.
+                raise
             except Exception as exc:  # noqa: BLE001 - fallback below
                 logger.warning("Our API failed %s %s %s: %s; Springer direct",
                                device_short, variant, version, exc)
                 details = fetch_springer_details(device_short, variant, version)
-    except Exception as exc:  # noqa: BLE001 - one bad version must not stop the run
+    except FirmwareNotFound:
+        logger.info("Not found anywhere, marking: %s %s %s",
+                    device_short, variant, version)
+        return task, {"seed_status": "not_found"}
+    except Exception as exc:  # noqa: BLE001 - rate limits etc: retry next run
         logger.warning("%s %s %s: %s", device_short, variant, version, exc)
         return task, None
     return task, details
@@ -140,6 +158,11 @@ def main():
         for (path, device_short, variant, entry), details in pool.map(fetch_one, missing):
             if args.delay:
                 time.sleep(args.delay)
+            if details and details.get("seed_status") == "not_found":
+                entry["seed_status"] = "not_found"
+                updated_files[path] = True
+                failed += 1
+                continue
             if not details or not details.get("ota_version"):
                 failed += 1
                 logger.info("No seed: %s %s %s", device_short, variant, entry["version"])
@@ -156,13 +179,16 @@ def main():
     # not process keep exactly what is on disk.
     by_file = {}
     for path, _, _, entry in missing:
-        if entry.get("ota_version"):
+        if entry.get("ota_version") or entry.get("seed_status") == "not_found":
             by_file.setdefault(path, {})[entry["version"]] = entry
     for path, entries in by_file.items():
         data = json.loads(path.read_text())
         for entry in data.get("history", []):
             fresh = entries.get(entry["version"])
             if fresh:
+                if fresh.get("seed_status") == "not_found":
+                    entry["seed_status"] = "not_found"
+                    continue
                 entry["ota_version"] = fresh["ota_version"]
                 if fresh.get("md5") and not entry.get("md5"):
                     entry["md5"] = fresh["md5"]
