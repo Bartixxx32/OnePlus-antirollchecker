@@ -1,13 +1,25 @@
 {
   "history": [
     {
+      "version": "OPD2415_17.0.0.103(EX01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "status": "current",
+      "package_type": "full",
+      "md5": "fde88e17629a02718ad9933503ee8c23"
+    },
+    {
       "version": "OPD2415_16.0.10.600(EX01)",
       "arb": 1,
       "major": 3,
       "minor": 0,
       "first_seen": "2026-09-25",
       "last_checked": "2026-09-25",
-      "status": "current",
+      "status": "archived",
       "md5": "b4c760ac5af28253d8bf5e46eee61ae7"
     },
     {

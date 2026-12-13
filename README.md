@@ -71,7 +71,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Global | CPH2747 | CPH2747_17.0.1.201(EX01)<br><details><summary>MD5</summary><code>02763003c271de5d526ad43af9bfe868</code></details> | **0** | Major: 3, Minor: 0 | 2026-11-16 | ✅ Safe |
 | Europe | CPH2747 | CPH2747_17.0.1.203(EX01)<br><details><summary>MD5</summary><code>a961d71af8960865d29b2c8e1000c98e</code></details> | **0** | Major: 3, Minor: 0 | 2026-11-25 | ✅ Safe |
 | India | CPH2745 | CPH2745_17.0.1.201(EX01)<br><details><summary>MD5</summary><code>51e2aa56649482ce9c6941430c333dbd</code></details> | **0** | Major: 3, Minor: 0 | 2026-11-12 | ✅ Safe |
-| North America | CPH2749 | CPH2749_17.0.0.102(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>3bbab46414e5c6e4711cce5e83e0d691</code></details> | **0** | Major: 3, Minor: 0 | 2026-11-09 | ✅ Safe |
+| North America | CPH2749 | CPH2749_17.0.1.203(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>aaa0347acbbbefe147ed3fb05cdbef3e</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-13 | ✅ Safe |
 | China | PLK110 | PLK110_17.0.2.301(CN01)<br><details><summary>MD5</summary><code>83b191b86d4e395ebbba8e01fa0a8d86</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-10 | ✅ Safe |
 
 <details>
@@ -187,7 +187,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Global | CPH2769 | CPH2769_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>e733849115b91c35b76f25e000f336f2</code></details> | **0** | Major: 3, Minor: 0 | 2026-11-26 | ✅ Safe |
 | Europe | CPH2769 | CPH2769_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>5ebd65fa2f75a2cf4e3c1d866ac15e49</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-02 | ✅ Safe |
 | India | CPH2767 | CPH2767_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>e632730641900aa4f8e4239d90d0e403</code></details> | **0** | Major: 3, Minor: 0 | 2026-11-16 | ✅ Safe |
-| North America | CPH2771 | CPH2771_16.0.10.600(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>7258cef4df4cdf2a03bd055be6311e94</code></details> | **0** | Major: 3, Minor: 0 | 2026-11-09 | ✅ Safe |
+| North America | CPH2771 | CPH2771_17.0.1.200(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>7e582b99e7cadf24fbb5bf379bc2dbdb</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
@@ -285,10 +285,10 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Global | CPH2653 | CPH2653_17.0.0.102(EX01)<br><details><summary>MD5</summary><code>04bb82938d782824efb252891dc2b806</code></details> | **1** | Major: 3, Minor: 0 | 2026-11-03 | ❌ Protected |
-| Europe | CPH2653 | CPH2653_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>d163fc51f9629c2f2ba6b6cc557a1f95</code></details> | **1** | Major: 3, Minor: 0 | 2026-10-13 | ❌ Protected |
-| India | CPH2649 | CPH2649_17.0.0.102(EX01)<br><details><summary>MD5</summary><code>c30c01967a0fef250a69608d7173592d</code></details> | **1** | Major: 3, Minor: 0 | 2026-10-28 | ❌ Protected |
-| North America | CPH2655 | CPH2655_16.0.8.301(EX01)<br><details><summary>MD5</summary><code>f509b51f6c8e34c7e18c05effc2e923e</code></details> | **1** | Major: 3, Minor: 0 | 2026-11-09 | ❌ Protected |
+| Global | CPH2653 | CPH2653_17.0.1.202(EX01)<br><details><summary>MD5</summary><code>56297fb07cd2b50a42c3b79723237972</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
+| Europe | CPH2653 | CPH2653_17.0.1.202(EX01)<br><details><summary>MD5</summary><code>d046f4e15477e949dab6d949f9f8272a</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
+| India | CPH2649 | CPH2649_17.0.1.202(EX01)<br><details><summary>MD5</summary><code>e7af302fb008dbf86589c593d5d8d7da</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
+| North America | CPH2655 | CPH2655_17.0.1.203(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>a96b4cf47bfa9e135fab09cbeaf9673a</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
 | China | PJZ110 | PJZ110_17.0.1.202(CN01)<br><details><summary>MD5</summary><code>ec8c5cee5e0fa04d89fd6ece03069216</code></details> | **1** | Major: 3, Minor: 0 | 2026-11-26 | ❌ Protected |
 
 <details>
@@ -296,6 +296,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2653_17.0.0.102(EX01)<br><details><summary>MD5</summary><code>04bb82938d782824efb252891dc2b806</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-03 | ❌ Protected |
 | CPH2653_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>d1ad561d34a539c2c5bf3005bc2bc0ef</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-12 | ❌ Protected |
 | CPH2653_16.0.10.501(EX01)<br><details><summary>MD5</summary><code>3531ddd50c5b229d68a690de1e0a4103</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
 | CPH2653_16.0.9.402(EX01)<br><details><summary>MD5</summary><code>e3f642ed721b645660403fdda8b842c6</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-29 | ❌ Protected |
@@ -317,6 +318,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2653_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>d163fc51f9629c2f2ba6b6cc557a1f95</code></details> | 1 | Major: 3, Minor: 0 | 2026-10-13 | ❌ Protected |
 | CPH2653_16.0.10.501(EX01)<br><details><summary>MD5</summary><code>430b63773eaeab3f03df9aeafcf72873</code></details> | 1 | Major: 3, Minor: 0 | 2026-09-16 | ❌ Protected |
 | CPH2653_16.0.9.401(EX01)<br><details><summary>MD5</summary><code>4e82c1e89828c614b644a9ea908d972a</code></details> | 1 | Major: 3, Minor: 0 | 2026-08-22 | ❌ Protected |
 | CPH2653_16.0.8.301(EX01)<br><details><summary>MD5</summary><code>bf13e97fa069c2b690e3a9997593baef</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-27 | ❌ Protected |
@@ -336,6 +338,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2649_17.0.0.102(EX01)<br><details><summary>MD5</summary><code>c30c01967a0fef250a69608d7173592d</code></details> | 1 | Major: 3, Minor: 0 | 2026-10-28 | ❌ Protected |
 | CPH2649_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>5e117f0e20529af43b280c82a6e88458</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-12 | ❌ Protected |
 | CPH2649_16.0.10.501(EX01)<br><details><summary>MD5</summary><code>32b8fa2cd3cc2d8e5ff1b7411211529a</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
 | CPH2649_16.0.9.402(EX01)<br><details><summary>MD5</summary><code>5f1e9815a8171f76d276fe160b26c8b7</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-28 | ❌ Protected |
@@ -402,16 +405,17 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Global | CPH2645 | CPH2645_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>4798301016a2e1bc344cda05afdfcedb</code></details> | **1** | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
-| Europe | CPH2645 | CPH2645_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>e14b0041b27009b22d236384ef0ddd81</code></details> | **1** | Major: 3, Minor: 0 | 2026-10-09 | ❌ Protected |
-| India | CPH2691 | CPH2691_17.0.0.105(EX01)<br><details><summary>MD5</summary><code>cdf9aad40830604d9df60100a1778ef7</code></details> | **1** | Major: 3, Minor: 0 | 2026-10-31 | ❌ Protected |
-| North America | CPH2647 | CPH2647_16.0.10.600(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>aefed95ff8c4cd09f1cf80e17ac1f9eb</code></details> | **1** | Major: 3, Minor: 0 | 2026-11-09 | ❌ Protected |
+| Global | CPH2645 | CPH2645_17.0.0.105(EX01)<br><details><summary>MD5</summary><code>d0cf140fd31c7f28ac93e79c605646e5</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
+| Europe | CPH2645 | CPH2645_17.0.0.105(EX01)<br><details><summary>MD5</summary><code>2ce5267bfbc2e407ec46fdab090111e9</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
+| India | CPH2691 | CPH2691_17.0.0.105(EX01)<br><details><summary>MD5</summary><code>cdf9aad40830604d9df60100a1778ef7</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
+| North America | CPH2647 | CPH2647_17.0.0.106(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>013a3c52a66d9fac8da69c35b759bedc</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2645_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>4798301016a2e1bc344cda05afdfcedb</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
 | CPH2645_16.0.10.500(EX01)<br><details><summary>MD5</summary><code>46514c530bfd2d7a3a860bff3b2a7a1d</code></details> | 1 | Major: 3, Minor: 0 | 2026-09-01 | ❌ Protected |
 | CPH2645_16.0.9.402(EX01)<br><details><summary>MD5</summary><code>f75de7b93425005bd77f01c2553e4ed2</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-30 | ❌ Protected |
 | CPH2645_16.0.8.300(EX01)<br><details><summary>MD5</summary><code>335cafe2bf5f48fabad742afce1ae9fe</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-28 | ❌ Protected |
@@ -430,6 +434,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2645_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>e14b0041b27009b22d236384ef0ddd81</code></details> | 1 | Major: 3, Minor: 0 | 2026-10-09 | ❌ Protected |
 | CPH2645_16.0.10.500(EX01)<br><details><summary>MD5</summary><code>6712affef7e15d5a299f9495b705ebfc</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
 | CPH2645_16.0.9.402(EX01)<br><details><summary>MD5</summary><code>62695bbacbf3641df51d90153dc54ca5</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
 | CPH2645_16.0.8.300(EX01)<br><details><summary>MD5</summary><code>a469b61ea31dfee26862bda588f080b9</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-27 | ❌ Protected |
@@ -539,15 +544,16 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Europe | CPH2551 | CPH2551_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>80718e6930fb290629f63dd3866c5d08</code></details> | **0** | Major: 2, Minor: 0 | 2026-10-28 | ✅ Safe |
-| India | CPH2551 | CPH2551_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>1cb275faf8b87bc4ef8448ad7cc99435</code></details> | **0** | Major: 2, Minor: 0 | 2026-11-08 | ✅ Safe |
-| North America | CPH2551 | CPH2551_16.0.5.1301(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>f2c448beb5c71d4c0f7397bc56cae288</code></details> | **0** | Major: 2, Minor: 0 | 2026-11-09 | ✅ Safe |
+| Europe | CPH2551 | CPH2551_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>b885fe7c8471980db2387d60728d8e22</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
+| India | CPH2551 | CPH2551_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>da124246183d150b66ee3bbe45bf59bf</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
+| North America | CPH2551 | CPH2551_16.0.5.1302(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>36c75b259cca2d2aeefa5b54e88deeda</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Europe History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2551_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>80718e6930fb290629f63dd3866c5d08</code></details> | 0 | Major: 2, Minor: 0 | 2026-10-28 | ✅ Safe |
 | CPH2551_16.0.5.1002(EX01)<br><details><summary>MD5</summary><code>363756ee2772eabb0fefdbc211f5519c</code></details> | 0 | Major: 2, Minor: 0 | 2026-09-09 | ✅ Safe |
 | CPH2551_16.0.5.701(EX01)<br><details><summary>MD5</summary><code>8500cbd44a0d7cfca581d03d293c1caf</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-27 | ✅ Safe |
 | CPH2551_16.0.3.505(EX01)<br><details><summary>MD5</summary><code>b0b7acd843ad2eb4e736fae0aa079e88</code></details> | 0 | Major: 2, Minor: 0 | 2026-05-29 | ✅ Safe |
@@ -566,6 +572,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2551_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>1cb275faf8b87bc4ef8448ad7cc99435</code></details> | 0 | Major: 2, Minor: 0 | 2026-11-08 | ✅ Safe |
 | CPH2551_16.0.5.1002(EX01)<br><details><summary>MD5</summary><code>be0d692d2a721243f48599214da8f4b1</code></details> | 0 | Major: 2, Minor: 0 | 2026-09-09 | ✅ Safe |
 | CPH2551_16.0.5.701(EX01)<br><details><summary>MD5</summary><code>7fe7cbb28df8c928de225a08eb0bec34</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-22 | ✅ Safe |
 | CPH2551_16.0.3.505(EX01)<br><details><summary>MD5</summary><code>992c3916a53a72e8e0b7449a60e5c83f</code></details> | 0 | Major: 2, Minor: 0 | 2026-05-25 | ✅ Safe |
@@ -582,6 +589,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2551_16.0.5.1301(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>f2c448beb5c71d4c0f7397bc56cae288</code></details> | 0 | Major: 2, Minor: 0 | 2026-11-09 | ✅ Safe |
 | CPH2551_15.0.0.822(EX01)<br><details><summary>MD5</summary><code>9ee66cf78b25acaee3681d138f04c04f</code></details> | 0 | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
 
 </details>
@@ -594,9 +602,9 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
 | Global | CPH2581 | CPH2581_16.0.10.601(EX01)<br><details><summary>MD5</summary><code>cb100dbc743a6dae1d69036352db7421</code></details> | **1** | Major: 3, Minor: 0 | 2026-10-27 | ❌ Protected |
-| Europe | CPH2581 | CPH2581_16.0.10.601(EX01)<br><details><summary>MD5</summary><code>54198f0ee0efc9b43851533bd8774349</code></details> | **1** | Major: 3, Minor: 0 | 2026-10-28 | ❌ Protected |
-| India | CPH2573 | CPH2573_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>ebd7b67af83b58bb785870896c1b2036</code></details> | **1** | Major: 3, Minor: 0 | 2026-11-11 | ❌ Protected |
-| North America | CPH2583 | CPH2583_16.0.9.400(EX01)<br><details><summary>MD5</summary><code>844b584e270d88cfe99ab058037b2f24</code></details> | **1** | Major: 3, Minor: 0 | 2026-11-09 | ❌ Protected |
+| Europe | CPH2581 | CPH2581_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>4376be9dd4f95595b47dcce26a432ce2</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
+| India | CPH2573 | CPH2573_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>ebd7b67af83b58bb785870896c1b2036</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
+| North America | CPH2583 | CPH2583_17.0.0.101(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>f04aa7fa4c0105716f923b266692924a</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
 | China | PJD110 | PJD110_16.0.10.501(CN01)<br><details><summary>MD5</summary><code>ec2001b7d8e6b945308f152aa773a26b</code></details> | **1** | Major: 3, Minor: 0 | 2026-08-25 | ❌ Protected |
 
 <details>
@@ -622,6 +630,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2581_16.0.10.601(EX01)<br><details><summary>MD5</summary><code>54198f0ee0efc9b43851533bd8774349</code></details> | 1 | Major: 3, Minor: 0 | 2026-10-28 | ❌ Protected |
 | CPH2581_16.0.10.501(EX01)<br><details><summary>MD5</summary><code>dd7a03a1ee9b1d3ca68f8b3afe068c13</code></details> | 1 | Major: 3, Minor: 0 | 2026-09-09 | ❌ Protected |
 | CPH2581_16.0.9.400(EX01)<br><details><summary>MD5</summary><code>9b2d3db3fe4e7d9fc37706f03c4129fc</code></details> | 1 | Major: 3, Minor: 0 | 2026-08-25 | ❌ Protected |
 | CPH2581_16.0.8.300(EX01)<br><details><summary>MD5</summary><code>19b88489bc1ef6b49dc2dc7916639fc3</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-27 | ❌ Protected |
@@ -702,8 +711,8 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 |:---|:---|:---|:---|:---|:---|:---|
 | Global | CPH2609 | CPH2609_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>0f806a60891223c1e25e2eedd35a2d09</code></details> | **0** | Major: 2, Minor: 0 | 2026-11-18 | ✅ Safe |
 | Europe | CPH2609 | CPH2609_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>b5a68b547e212d9faf2adb59261951b3</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-08 | ✅ Safe |
-| India | CPH2585 | CPH2585_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>4fb11289c02f84115ea6cc20f6454bff</code></details> | **0** | Major: 2, Minor: 0 | 2026-11-16 | ✅ Safe |
-| North America | CPH2611 | CPH2611_16.0.5.1301(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>f9a87d4ba34687bfdf8c66274a81edfc</code></details> | **0** | Major: 2, Minor: 0 | 2026-11-09 | ✅ Safe |
+| India | CPH2585 | CPH2585_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>44767ad134ce70516e4a345f79a44fd8</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
+| North America | CPH2611 | CPH2611_16.0.5.1302(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>12851da78eadc2a9efb874af80b8abb3</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
@@ -738,6 +747,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2585_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>4fb11289c02f84115ea6cc20f6454bff</code></details> | 0 | Major: 2, Minor: 0 | 2026-11-16 | ✅ Safe |
 | CPH2585_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>708b6d14f4bdbd695dac3300142fbf3a</code></details> | 0 | Major: 2, Minor: 0 | 2026-09-20 | ✅ Safe |
 | CPH2585_16.0.5.1002(EX01)<br><details><summary>MD5</summary><code>8b5e3bb7baea261107bce1f74df5651a</code></details> | 0 | Major: 2, Minor: 0 | 2026-09-09 | ✅ Safe |
 | CPH2585_16.0.5.1001(EX01)<br><details><summary>MD5</summary><code>2b599cf5d3fe8b2e3854da6aed5b6d15</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-24 | ✅ Safe |
@@ -763,16 +773,17 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Global | CPH2449 | CPH2449_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>324b3fb14f3969f38978739bae48fb57</code></details> | **0** | Major: 2, Minor: 0 | 2026-10-28 | ✅ Safe |
-| Europe | CPH2449 | CPH2449_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>773328d0982fd4576d00caf0efe17b40</code></details> | **0** | Major: 2, Minor: 0 | 2026-10-28 | ✅ Safe |
-| India | CPH2447 | CPH2447_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>a5d16a45776326084cb069ebe92082eb</code></details> | **0** | Major: 2, Minor: 0 | 2026-10-28 | ✅ Safe |
-| North America | CPH2451 | CPH2451_16.0.5.1301(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>a1a50104b53bcf788c5dab00ecf17343</code></details> | **0** | Major: 2, Minor: 0 | 2026-11-09 | ✅ Safe |
+| Global | CPH2449 | CPH2449_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>346a3349b4d31b5c8a14de6b0eb23b6d</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
+| Europe | CPH2449 | CPH2449_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>860d61d87b234ce72246ca7be7bf22f8</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
+| India | CPH2447 | CPH2447_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>fd73fe2e58cf53d90e853786c8a7b961</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
+| North America | CPH2451 | CPH2451_16.0.5.1302(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>fbe512155399ea642b2cfc3b84b46c0e</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2449_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>324b3fb14f3969f38978739bae48fb57</code></details> | 0 | Major: 2, Minor: 0 | 2026-10-28 | ✅ Safe |
 | CPH2449_16.0.5.1002(EX01)<br><details><summary>MD5</summary><code>2989f602832ec78246156589950fdf2d</code></details> | 0 | Major: 2, Minor: 0 | 2026-11-08 | ✅ Safe |
 | CPH2449_16.0.5.702(EX01)<br><details><summary>MD5</summary><code>5ec4120c2e67fb401b7d887988e8b9b0</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-27 | ✅ Safe |
 | CPH2449_16.0.5.701(EX01)<br><details><summary>MD5</summary><code>d7f049726ca288960f64cc2fe21a278b</code></details> | 0 | Major: 2, Minor: 0 | 2026-05-25 | ✅ Safe |
@@ -790,6 +801,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2449_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>773328d0982fd4576d00caf0efe17b40</code></details> | 0 | Major: 2, Minor: 0 | 2026-10-28 | ✅ Safe |
 | CPH2449_16.0.5.1002(EX01)<br><details><summary>MD5</summary><code>15e2d68a9e5324ee838a38b97052a105</code></details> | 0 | Major: 2, Minor: 0 | 2026-11-08 | ✅ Safe |
 | CPH2449_16.0.5.702(EX01)<br><details><summary>MD5</summary><code>c54333bf7dabad17649dbea39fb56fd6</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-27 | ✅ Safe |
 | CPH2449_16.0.5.701(EX01)<br><details><summary>MD5</summary><code>5d8b993a4940e0e315053b2c126c851e</code></details> | 0 | Major: 2, Minor: 0 | 2026-05-25 | ✅ Safe |
@@ -808,6 +820,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2447_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>a5d16a45776326084cb069ebe92082eb</code></details> | 0 | Major: 2, Minor: 0 | 2026-10-28 | ✅ Safe |
 | CPH2447_16.0.5.1002(EX01)<br><details><summary>MD5</summary><code>abd92f7936e783edf34499cf52c77857</code></details> | 0 | Major: 2, Minor: 0 | 2026-11-08 | ✅ Safe |
 | CPH2447_16.0.5.702(EX01)<br><details><summary>MD5</summary><code>d2c6f81214c200eb98e29e6918ecd136</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-22 | ✅ Safe |
 | CPH2447_16.0.5.701(EX01)<br><details><summary>MD5</summary><code>d8c3b0ea8b41f132e45951a5a586e4dc</code></details> | 0 | Major: 2, Minor: 0 | 2026-05-13 | ✅ Safe |
@@ -837,7 +850,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| India | CPH2487 | CPH2487_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>97b1d04b1aa5c7270e75a7a8b39ff893</code></details> | **0** | Major: 2, Minor: 0 | 2026-11-11 | ✅ Safe |
+| India | CPH2487 | CPH2487_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>97b1d04b1aa5c7270e75a7a8b39ff893</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>India History</b> (click to expand)</summary>
@@ -867,7 +880,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Global | NE2213 | NE2213_14.0.0.500(EX01)<br><details><summary>MD5</summary><code>0a219c952c05649ac12dc46934bfc697</code></details> | **0** | Major: 2, Minor: 0 | 2026-11-12 | ✅ Safe |
 | Europe | NE2213 | NE2213_14.0.0.402(EX01)<br><details><summary>MD5</summary><code>d8750ca653d212843cb40c8292e1eb70</code></details> | **0** | Major: 2, Minor: 0 | 2026-11-12 | ✅ Safe |
 | India | NE2211 | NE2211_13.1.0.597(EX01)<br><details><summary>MD5</summary><code>ca20a2980bb18361683843489f26c07a</code></details> | **0** | Major: 2, Minor: 0 | 2026-09-16 | ✅ Safe |
-| North America | NE2215 | NE2215_15.0.0.1302(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>d6c7913b2ae5dc9e4d7d9d619c0d5217</code></details> | **0** | Major: 2, Minor: 0 | 2026-11-09 | ✅ Safe |
+| North America | NE2215 | NE2215_15.0.0.1302(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>d6c7913b2ae5dc9e4d7d9d619c0d5217</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 | China | NE2210 | NE2210_16.0.3.530(CN01)<br><details><summary>MD5</summary><code>53e8751e9ce8ad0f1a1fafa289ee53ac</code></details> | **0** | Major: 2, Minor: 0 | 2026-11-08 | ✅ Safe |
 
 <details>
@@ -875,7 +888,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| NE2213_16.0.3.530(EX01)<br><details><summary>MD5</summary><code>63eaf2e1411c43a50b10bb95c2cbf5a6</code></details> | 0 | Major: 2, Minor: 0 | 2026-10-28 | ✅ Safe |
+| NE2213_16.0.3.530(EX01)<br><details><summary>MD5</summary><code>63eaf2e1411c43a50b10bb95c2cbf5a6</code></details> | 0 | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 | NE2213_16.0.3.520(EX01)<br><details><summary>MD5</summary><code>adb64bb0101e46c2428c0387ba49060d</code></details> | 0 | Major: 2, Minor: 0 | 2026-11-08 | ✅ Safe |
 | NE2213_16.0.3.500(EX01)<br><details><summary>MD5</summary><code>442a1ffc6ab53fdcafb05e4b555a7c31</code></details> | 0 | Major: 2, Minor: 0 | 2026-03-30 | ✅ Safe |
 | NE2213_15.0.0.1302(EX01)<br><details><summary>MD5</summary><code>4f4678dc3a6898a2c76745886fa79313</code></details> | 0 | Major: 2, Minor: 0 | 2026-03-18 | ✅ Safe |
@@ -891,7 +904,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| NE2213_16.0.3.530(EX01)<br><details><summary>MD5</summary><code>99740e725992488be490b2686c0bddc6</code></details> | 0 | Major: 2, Minor: 0 | 2026-11-08 | ✅ Safe |
+| NE2213_16.0.3.530(EX01)<br><details><summary>MD5</summary><code>99740e725992488be490b2686c0bddc6</code></details> | 0 | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 | NE2213_16.0.3.520(EX01)<br><details><summary>MD5</summary><code>6f11cb2e7b9ad8ca103927d558605da5</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-03 | ✅ Safe |
 | NE2213_16.0.3.500(EX01)<br><details><summary>MD5</summary><code>0602a2e727fc048cf73ad53577013a9a</code></details> | 0 | Major: 2, Minor: 0 | 2026-04-01 | ✅ Safe |
 | NE2213_15.0.0.1302(EX01)<br><details><summary>MD5</summary><code>5daffaee08f4eeb3062b09b887aaa8c9</code></details> | 0 | Major: 2, Minor: 0 | 2026-02-26 | ✅ Safe |
@@ -907,7 +920,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| NE2211_16.0.3.530(EX01)<br><details><summary>MD5</summary><code>88e0e6108203a30e4c5ad43319e67e37</code></details> | 0 | Major: 2, Minor: 0 | 2026-11-08 | ✅ Safe |
+| NE2211_16.0.3.530(EX01)<br><details><summary>MD5</summary><code>88e0e6108203a30e4c5ad43319e67e37</code></details> | 0 | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 | NE2211_16.0.3.520(EX01)<br><details><summary>MD5</summary><code>46f577fb0b2656d629b5993c3a7762e3</code></details> | 0 | Major: 2, Minor: 0 | 2026-11-08 | ✅ Safe |
 | NE2211_16.0.3.510(EX01)<br><details><summary>MD5</summary><code>6789b9fa5b12cea96885ed118c29cf7b</code></details> | 0 | Major: 2, Minor: 0 | 2026-03-17 | ✅ Safe |
 | NE2211_16.0.3.500(EX01)<br><details><summary>MD5</summary><code>c55ab503dde1551ecd950c06b01dae79</code></details> | 0 | Major: 2, Minor: 0 | 2026-04-20 | ✅ Safe |
@@ -943,14 +956,14 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Global | CPH2415 | CPH2415_15.0.0.700(EX01)<br><details><summary>MD5</summary><code>a64fed2576347ece7c224a39eb675509</code></details> | **0** | Major: 2, Minor: 0 | 2026-11-12 | ✅ Safe |
 | Europe | CPH2415 | CPH2415_15.0.0.700(EX01)<br><details><summary>MD5</summary><code>c3c01802a27eaebe69a76dc03066c0e4</code></details> | **0** | Major: 2, Minor: 0 | 2026-11-12 | ✅ Safe |
 | India | CPH2413 | CPH2413_13.1.0.587(EX01)<br><details><summary>MD5</summary><code>0832b5e46c144562813d25a14e757a7f</code></details> | **0** | Major: 2, Minor: 0 | 2026-09-04 | ✅ Safe |
-| North America | CPH2417 | CPH2417_15.0.0.1603(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>edfa7fa9d888399b2149617dbdcb9e70</code></details> | **0** | Major: 2, Minor: 0 | 2026-11-09 | ✅ Safe |
+| North America | CPH2417 | CPH2417_15.0.0.1603(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>edfa7fa9d888399b2149617dbdcb9e70</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| CPH2415_15.0.0.1901(EX01)<br><details><summary>MD5</summary><code>67cefc60166e2fde946fb5aa4c0a0f6d</code></details> | 0 | Major: 2, Minor: 0 | 2026-10-28 | ✅ Safe |
+| CPH2415_15.0.0.1901(EX01)<br><details><summary>MD5</summary><code>67cefc60166e2fde946fb5aa4c0a0f6d</code></details> | 0 | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 | CPH2415_15.0.0.1800(EX01)<br><details><summary>MD5</summary><code>7beadfae889b02cf844190b712dca966</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-07 | ✅ Safe |
 | CPH2415_15.0.0.1603(EX01)<br><details><summary>MD5</summary><code>f13eab2d1a00aa9179e0e5e1e04b7d4c</code></details> | 0 | Major: 2, Minor: 0 | 2026-05-25 | ✅ Safe |
 | CPH2415_15.0.0.1601(EX01)<br><details><summary>MD5</summary><code>98462c7099333250b1ec2f168af822ce</code></details> | 0 | Major: 2, Minor: 0 | 2026-02-08 | ✅ Safe |
@@ -962,7 +975,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| CPH2415_15.0.0.1901(EX01)<br><details><summary>MD5</summary><code>b16e12438669b9295e6ba023455e44ee</code></details> | 0 | Major: 2, Minor: 0 | 2026-10-28 | ✅ Safe |
+| CPH2415_15.0.0.1901(EX01)<br><details><summary>MD5</summary><code>b16e12438669b9295e6ba023455e44ee</code></details> | 0 | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 | CPH2415_15.0.0.1800(EX01)<br><details><summary>MD5</summary><code>8672b11cb8d08e1b827745957baeb9d3</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-07 | ✅ Safe |
 | CPH2415_15.0.0.1603(EX01)<br><details><summary>MD5</summary><code>7789c263157952e4b85a1dc505771a5a</code></details> | 0 | Major: 2, Minor: 0 | 2026-05-21 | ✅ Safe |
 | CPH2415_15.0.0.1601(EX01)<br><details><summary>MD5</summary><code>ae910e6219c0b40dfe8127768b1c9cdb</code></details> | 0 | Major: 2, Minor: 0 | 2026-02-08 | ✅ Safe |
@@ -974,7 +987,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| CPH2413_15.0.0.1901(EX01)<br><details><summary>MD5</summary><code>173a45209c63a1209099660c1cc22331</code></details> | 0 | Major: 2, Minor: 0 | 2026-10-28 | ✅ Safe |
+| CPH2413_15.0.0.1901(EX01)<br><details><summary>MD5</summary><code>173a45209c63a1209099660c1cc22331</code></details> | 0 | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 | CPH2413_15.0.0.1800(EX01)<br><details><summary>MD5</summary><code>1999fd17ccd05c608406d2b5da4706bb</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-01 | ✅ Safe |
 | CPH2413_15.0.0.1603(EX01)<br><details><summary>MD5</summary><code>f2f49f81fdec15884d9b6df3f8018d4b</code></details> | 0 | Major: 2, Minor: 0 | 2026-04-24 | ✅ Safe |
 | CPH2413_15.0.0.1601(EX01) | 0 | Major: 2, Minor: 0 | 2026-02-05 | ✅ Safe |
@@ -991,14 +1004,14 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 |:---|:---|:---|:---|:---|:---|:---|
 | Europe | LE2123 | LE2123_13.1.0.593(EX01)<br><details><summary>MD5</summary><code>835f34962cce411431a8b753c4e22958</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
 | India | LE2121 | LE2121_13.1.0.593(EX01)<br><details><summary>MD5</summary><code>d7cc6666973abb056d5f9937f026bd3c</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| North America | LE2125 | LE2125_14.0.0.1902(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>2cefb4bd8f1b39bcc313346ff35a2b92</code></details> | **?** | Major: -1, Minor: -1 | 2026-11-09 | ⚠️ Undetectable ARB |
+| North America | LE2125 | LE2125_14.0.0.1902(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>2cefb4bd8f1b39bcc313346ff35a2b92</code></details> | **?** | Major: -1, Minor: -1 | 2026-12-13 | ⚠️ Undetectable ARB |
 
 <details>
 <summary>📜 <b>Europe History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| LE2123_14.0.0.1902(EX01)<br><details><summary>MD5</summary><code>95f48596dd863486130da6b32b823036</code></details> | 0 | Major: 0, Minor: 120 | 2026-10-28 | ✅ Safe |
+| LE2123_14.0.0.1902(EX01)<br><details><summary>MD5</summary><code>95f48596dd863486130da6b32b823036</code></details> | 0 | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 
 </details>
 
@@ -1007,7 +1020,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| LE2121_14.0.0.1902(EX01)<br><details><summary>MD5</summary><code>5353f56dfa6db49482d1801ede7b4ca0</code></details> | 0 | Major: 0, Minor: 120 | 2026-10-28 | ✅ Safe |
+| LE2121_14.0.0.1902(EX01)<br><details><summary>MD5</summary><code>5353f56dfa6db49482d1801ede7b4ca0</code></details> | 0 | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 
 </details>
 
@@ -1029,14 +1042,14 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 |:---|:---|:---|:---|:---|:---|:---|
 | Europe | LE2113 | LE2113_13.1.0.593(EX01)<br><details><summary>MD5</summary><code>72470ed813bb1b2eb9a3a3f465196228</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
 | India | LE2111 | LE2111_13.1.0.593(EX01)<br><details><summary>MD5</summary><code>6b8d817bd4b9786a906af4981aa09dc7</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| North America | LE2115 | LE2115_14.0.0.1902(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>d4eae70a130e6e2d8eaaa1ec80ac0822</code></details> | **?** | Major: -1, Minor: -1 | 2026-11-09 | ⚠️ Undetectable ARB |
+| North America | LE2115 | LE2115_14.0.0.1902(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>d4eae70a130e6e2d8eaaa1ec80ac0822</code></details> | **?** | Major: -1, Minor: -1 | 2026-12-13 | ⚠️ Undetectable ARB |
 
 <details>
 <summary>📜 <b>Europe History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| LE2113_14.0.0.1902(EX01)<br><details><summary>MD5</summary><code>ef5915d51a38a0213a15a31102ad904a</code></details> | 0 | Major: 0, Minor: 120 | 2026-10-28 | ✅ Safe |
+| LE2113_14.0.0.1902(EX01)<br><details><summary>MD5</summary><code>ef5915d51a38a0213a15a31102ad904a</code></details> | 0 | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 
 </details>
 
@@ -1045,7 +1058,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| LE2111_14.0.0.1902(EX01)<br><details><summary>MD5</summary><code>25b0c8e1c6c1c3a9630644f08c02bf81</code></details> | 0 | Major: 0, Minor: 120 | 2026-10-28 | ✅ Safe |
+| LE2111_14.0.0.1902(EX01)<br><details><summary>MD5</summary><code>25b0c8e1c6c1c3a9630644f08c02bf81</code></details> | 0 | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 
 </details>
 
@@ -1056,7 +1069,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| India | MT2111 | MT2111_14.0.0.2702(EX01)<br><details><summary>MD5</summary><code>ce87f568d2c236229f628f95bb82a08a</code></details> | **?** | Major: 0, Minor: 120 | 2026-09-30 | ⚠️ Undetectable ARB |
+| India | MT2111 | MT2111_14.0.0.2702(EX01)<br><details><summary>MD5</summary><code>ce87f568d2c236229f628f95bb82a08a</code></details> | **?** | Major: 0, Minor: 120 | 2026-12-13 | ⚠️ Undetectable ARB |
 
 ---
 
@@ -1064,8 +1077,8 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Europe | KB2003 | KB2003_14.0.0.1311(EX01)<br><details><summary>MD5</summary><code>1c53e270fe049b1cdbd361f6a29900d0</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| North America | KB2005 | KB2005_11_F.67<br><details><summary>MD5</summary><code>68134307caa39d9f0f07cbb107619dee</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
+| Europe | KB2003 | KB2003_14.0.0.1311(EX01)<br><details><summary>MD5</summary><code>1c53e270fe049b1cdbd361f6a29900d0</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| North America | KB2005 | KB2005_11_F.67<br><details><summary>MD5</summary><code>68134307caa39d9f0f07cbb107619dee</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>North America History</b> (click to expand)</summary>
@@ -1083,9 +1096,9 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Europe | IN2023 | IN2023_13.1.0.591(EX01)<br><details><summary>MD5</summary><code>6cce909b7b011d59bdd04b0830e364c6</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
+| Europe | IN2023 | IN2023_13.1.0.591(EX01)<br><details><summary>MD5</summary><code>6cce909b7b011d59bdd04b0830e364c6</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 | India | IN2021 | IN2021_13.1.0.590(EX01)<br><details><summary>MD5</summary><code>309ff476170e0e5233214d3b271a2436</code></details> | **0** | Major: 0, Minor: 120 | 2026-07-27 | ✅ Safe |
-| North America | IN2025 | IN2025_11_F.67<br><details><summary>MD5</summary><code>9262c4d8d4591ac891d13bf2e3bc9c04</code></details> | **?** | Major: -1, Minor: -1 | 2026-11-09 | ⚠️ Undetectable ARB |
+| North America | IN2025 | IN2025_11_F.67<br><details><summary>MD5</summary><code>9262c4d8d4591ac891d13bf2e3bc9c04</code></details> | **?** | Major: -1, Minor: -1 | 2026-12-13 | ⚠️ Undetectable ARB |
 
 <details>
 <summary>📜 <b>Europe History</b> (click to expand)</summary>
@@ -1112,9 +1125,9 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Europe | IN2013 | IN2013_13.1.0.593(EX01)<br><details><summary>MD5</summary><code>918bda26536c88621a0210b64f887074</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
+| Europe | IN2013 | IN2013_13.1.0.593(EX01)<br><details><summary>MD5</summary><code>918bda26536c88621a0210b64f887074</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 | India | IN2011 | IN2011_13.1.0.590(EX01)<br><details><summary>MD5</summary><code>b9701ec83f0df32427606f56d14275ca</code></details> | **0** | Major: 0, Minor: 120 | 2026-07-27 | ✅ Safe |
-| North America | IN2015 | IN2015_13.1.0.593(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>490322d1aabe9feea3d68b88433ae61b</code></details> | **?** | Major: -1, Minor: -1 | 2026-11-09 | ⚠️ Undetectable ARB |
+| North America | IN2015 | IN2015_13.1.0.593(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>490322d1aabe9feea3d68b88433ae61b</code></details> | **?** | Major: -1, Minor: -1 | 2026-12-13 | ⚠️ Undetectable ARB |
 
 ---
 
@@ -1122,8 +1135,8 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Global | HD1913 | HD1917_11_F.22<br><details><summary>MD5</summary><code>3d15c9a772241e92cfb0c74acac2d739</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Europe | HD1913 | HD1913_11_F.22<br><details><summary>MD5</summary><code>e6681e6d8c0e0e903c514bd5f29b8c7a</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
+| Global | HD1913 | HD1917_11_F.22<br><details><summary>MD5</summary><code>3d15c9a772241e92cfb0c74acac2d739</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Europe | HD1913 | HD1913_11_F.22<br><details><summary>MD5</summary><code>e6681e6d8c0e0e903c514bd5f29b8c7a</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 | India | HD1911 | HD1911_11_F.22<br><details><summary>MD5</summary><code>4eb9c8bf005ad8b76ed0fc23ddc6f6e4</code></details> | **0** | Major: 0, Minor: 120 | 2026-07-27 | ✅ Safe |
 
 ---
@@ -1132,7 +1145,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Global | HD1903 | HD1905_11_F.22<br><details><summary>MD5</summary><code>87a2d003e867c131ff0d0b5829f9d91a</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
+| Global | HD1903 | HD1905_11_F.22<br><details><summary>MD5</summary><code>87a2d003e867c131ff0d0b5829f9d91a</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 | Europe | HD1903 | HD1903_11_F.22<br><details><summary>MD5</summary><code>03f0b0432ad0b1420fecdcbc5de9a6ed</code></details> | **0** | Major: 0, Minor: 120 | 2026-07-27 | ✅ Safe |
 | India | HD1901 | HD1901_11_F.22<br><details><summary>MD5</summary><code>b4e4a35d93399eca1543acb4fa126a36</code></details> | **0** | Major: 0, Minor: 120 | 2026-07-27 | ✅ Safe |
 
@@ -1142,7 +1155,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Global | GM1917 | GM1917_11_H.41<br><details><summary>MD5</summary><code>1ccb5dc4196b7979673ef1cf8338dd76</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
+| Global | GM1917 | GM1917_11_H.41<br><details><summary>MD5</summary><code>1ccb5dc4196b7979673ef1cf8338dd76</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 | Europe | GM1913 | GM1913_11_H.40<br><details><summary>MD5</summary><code>96591b6e18ef733a63f631077928f384</code></details> | **0** | Major: 0, Minor: 120 | 2026-07-27 | ✅ Safe |
 | India | GM1911 | GM1911_11_H.40<br><details><summary>MD5</summary><code>33dac37728530166116a3e354d16fda6</code></details> | **0** | Major: 0, Minor: 120 | 2026-07-27 | ✅ Safe |
 
@@ -1152,8 +1165,8 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Global | GM1905 | GM1905_11_H.41<br><details><summary>MD5</summary><code>49eb65dde1179f77ad92c5035a51c4ae</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Europe | GM1903 | GM1903_11_H.40<br><details><summary>MD5</summary><code>6bb15c264956576babcd5ded2eae55d0</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
+| Global | GM1905 | GM1905_11_H.41<br><details><summary>MD5</summary><code>49eb65dde1179f77ad92c5035a51c4ae</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Europe | GM1903 | GM1903_11_H.40<br><details><summary>MD5</summary><code>6bb15c264956576babcd5ded2eae55d0</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 | India | GM1901 | GM1901_11_H.40<br><details><summary>MD5</summary><code>ab3c412e906853535f21f2823d2358d7</code></details> | **0** | Major: 0, Minor: 120 | 2026-07-27 | ✅ Safe |
 
 ---
@@ -1162,14 +1175,15 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Global | CPH2795 | CPH2795_16.0.5.1300(EX01)<br><details><summary>MD5</summary><code>e782d2512ec86e9eb4009e8f2735318a</code></details> | **0** | Major: 3, Minor: 0 | 2026-10-27 | ✅ Safe |
-| India | CPH2793 | CPH2793_16.0.5.1300(EX01)<br><details><summary>MD5</summary><code>b418e789f745b84ee037ca44f4f32a15</code></details> | **0** | Major: 3, Minor: 0 | 2026-10-21 | ✅ Safe |
+| Global | CPH2795 | CPH2795_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>da9445814fa46bd143b9b928eb012a26</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-13 | ✅ Safe |
+| India | CPH2793 | CPH2793_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>c3b6cddb76c3fff5cf695c58d39fa752</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2795_16.0.5.1300(EX01)<br><details><summary>MD5</summary><code>e782d2512ec86e9eb4009e8f2735318a</code></details> | 0 | Major: 3, Minor: 0 | 2026-10-27 | ✅ Safe |
 | CPH2795_16.0.5.1200(EX01)<br><details><summary>MD5</summary><code>f8c056c2b3a30078cb075d34a4a7d27b</code></details> | 0 | Major: 3, Minor: 0 | 2026-11-08 | ✅ Safe |
 | CPH2795_16.0.5.1000(EX01)<br><details><summary>MD5</summary><code>f0e18b986114a272fe3997826793f0da</code></details> | 0 | Major: 3, Minor: 0 | 2026-07-28 | ✅ Safe |
 | CPH2795_16.0.5.901(EX01)<br><details><summary>MD5</summary><code>975298d2a1d4c43a8893b0909c9ff07d</code></details> | 0 | Major: 3, Minor: 0 | 2026-11-08 | ✅ Safe |
@@ -1183,6 +1197,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2793_16.0.5.1300(EX01)<br><details><summary>MD5</summary><code>b418e789f745b84ee037ca44f4f32a15</code></details> | 0 | Major: 3, Minor: 0 | 2026-10-21 | ✅ Safe |
 | CPH2793_16.0.5.1200(EX01)<br><details><summary>MD5</summary><code>aaea1aa12e925aedb5d0a97be21e9bf0</code></details> | 0 | Major: 3, Minor: 0 | 2026-09-09 | ✅ Safe |
 | CPH2793_16.0.5.1000(EX01)<br><details><summary>MD5</summary><code>5b4905ed21df9b065f5a18a275d1fc83</code></details> | 0 | Major: 3, Minor: 0 | 2026-11-08 | ✅ Safe |
 | CPH2793_16.0.5.901(EX01)<br><details><summary>MD5</summary><code>0a03056a6010d1bbfc876f8e0590e46d</code></details> | 0 | Major: 3, Minor: 0 | 2026-06-23 | ✅ Safe |
@@ -1200,7 +1215,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 |:---|:---|:---|:---|:---|:---|:---|
 | Global | CPH2709 | CPH2709_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>694c78803d8f73a2047f0255924fef82</code></details> | **0** | Major: 3, Minor: 0 | 2026-11-27 | ✅ Safe |
 | Europe | CPH2709 | CPH2709_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>d8a3f5dc538dc2c26e144a731e6f676b</code></details> | **0** | Major: 3, Minor: 0 | 2026-11-27 | ✅ Safe |
-| India | CPH2707 | CPH2707_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>0a08fd5834434729c9fab6143d585947</code></details> | **0** | Major: 3, Minor: 0 | 2026-11-27 | ✅ Safe |
+| India | CPH2707 | CPH2707_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>6561a3c4059d4d784580e2e41c9c9aaf</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
@@ -1239,6 +1254,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2707_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>0a08fd5834434729c9fab6143d585947</code></details> | 0 | Major: 3, Minor: 0 | 2026-11-27 | ✅ Safe |
 | CPH2707_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>5a7aece47ade5074e45b3b1c067883d7</code></details> | 0 | Major: 3, Minor: 0 | 2026-10-24 | ✅ Safe |
 | CPH2707_16.0.5.1201(EX01)<br><details><summary>MD5</summary><code>53fc8f372873c69fdf9b40dc14452586</code></details> | 0 | Major: 3, Minor: 0 | 2026-09-09 | ✅ Safe |
 | CPH2707_16.0.5.1002(EX01)<br><details><summary>MD5</summary><code>feb0d9f702a59a262fbd288b1289db4b</code></details> | 0 | Major: 3, Minor: 0 | 2026-11-08 | ✅ Safe |
@@ -1460,9 +1476,9 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Global | CPH2409 | CPH2409_14.0.0.3000(EX01)<br><details><summary>MD5</summary><code>832d14fdae57427c336532de40191a30</code></details> | **?** | Major: 0, Minor: 120 | 2026-09-30 | ⚠️ Undetectable ARB |
-| Europe | CPH2409EEA | CPH2409_14.0.0.3000(EX01)<br><details><summary>MD5</summary><code>ced5590504fe54d3672d3ba6bf061e63</code></details> | **?** | Major: 0, Minor: 120 | 2026-10-28 | ⚠️ Undetectable ARB |
-| India | CPH2381 | CPH2381_14.0.0.3000(EX01)<br><details><summary>MD5</summary><code>67130cd50f5b870b193d00bea8594851</code></details> | **?** | Major: 0, Minor: 120 | 2026-09-30 | ⚠️ Undetectable ARB |
+| Global | CPH2409 | CPH2409_14.0.0.3000(EX01)<br><details><summary>MD5</summary><code>832d14fdae57427c336532de40191a30</code></details> | **?** | Major: 0, Minor: 120 | 2026-12-13 | ⚠️ Undetectable ARB |
+| Europe | CPH2409EEA | CPH2409_14.0.0.3000(EX01)<br><details><summary>MD5</summary><code>ced5590504fe54d3672d3ba6bf061e63</code></details> | **?** | Major: 0, Minor: 120 | 2026-12-13 | ⚠️ Undetectable ARB |
+| India | CPH2381 | CPH2381_14.0.0.3100(EX01)<br><details><summary>MD5</summary><code>e7f176ad6ea52cf5865751c2fb3d876d</code></details> | **?** | Major: -1, Minor: -1 | 2026-12-13 | ⚠️ Undetectable ARB |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
@@ -1489,6 +1505,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2381_14.0.0.3000(EX01)<br><details><summary>MD5</summary><code>67130cd50f5b870b193d00bea8594851</code></details> | ? | Major: 0, Minor: 120 | 2026-09-30 | ⚠️ Undetectable ARB |
 | CPH2381_14.0.0.2900(EX01)<br><details><summary>MD5</summary><code>d3d404aee89bd994b3c751eb6e416844</code></details> | ? | Major: 0, Minor: 120 | 2026-07-28 | ⚠️ Undetectable ARB |
 | CPH2381_14.0.0.2700(EX01)<br><details><summary>MD5</summary><code>99fec841bb7c8abb22a11dd88b8bd73e</code></details> | 0 | Major: 0, Minor: 120 | 2026-05-25 | ✅ Safe |
 
@@ -1501,7 +1518,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| North America | CPH2513 | CPH2513_14.0.0.3220(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>21e30f2aa88d457aef59d1b30ddb8b24</code></details> | **?** | Major: -1, Minor: -1 | 2026-11-09 | ⚠️ Undetectable ARB |
+| North America | CPH2513 | CPH2513_14.0.0.3220(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>21e30f2aa88d457aef59d1b30ddb8b24</code></details> | **?** | Major: -1, Minor: -1 | 2026-12-13 | ⚠️ Undetectable ARB |
 
 <details>
 <summary>📜 <b>North America History</b> (click to expand)</summary>
@@ -1519,7 +1536,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| North America | CPH2459 | CPH2459_11_C.24<br><details><summary>MD5</summary><code>b2dac2cc86b0f5315ce9f5ff861ac6cb</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
+| North America | CPH2459 | CPH2459_11_C.24<br><details><summary>MD5</summary><code>b2dac2cc86b0f5315ce9f5ff861ac6cb</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>North America History</b> (click to expand)</summary>
@@ -1537,8 +1554,8 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Europe | AC2003 | AC2003_11_F.24<br><details><summary>MD5</summary><code>c704f8b99a545a5a53b3bbe141bfb0ec</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| India | AC2001 | AC2001_11_F.23<br><details><summary>MD5</summary><code>f1ddf020e1f2fdf73dc3af5e2c80f4fb</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
+| Europe | AC2003 | AC2003_11_F.24<br><details><summary>MD5</summary><code>c704f8b99a545a5a53b3bbe141bfb0ec</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| India | AC2001 | AC2001_11_F.23<br><details><summary>MD5</summary><code>f1ddf020e1f2fdf73dc3af5e2c80f4fb</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>India History</b> (click to expand)</summary>
@@ -1556,7 +1573,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| North America | DE2117 | DE2117_11_C.34<br><details><summary>MD5</summary><code>29ba37ef58d043e6f1d6088946844fae</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
+| North America | DE2117 | DE2117_11_C.34<br><details><summary>MD5</summary><code>29ba37ef58d043e6f1d6088946844fae</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>North America History</b> (click to expand)</summary>
@@ -1766,16 +1783,17 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Global | OPD2415 | OPD2415_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>15ec42387ec4224a61abe2af8cf832fb</code></details> | **1** | Major: 3, Minor: 0 | 2026-09-25 | ❌ Protected |
-| Europe | OPD2415 | OPD2415_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>b4c760ac5af28253d8bf5e46eee61ae7</code></details> | **1** | Major: 3, Minor: 0 | 2026-09-25 | ❌ Protected |
-| India | OPD2415 | OPD2415_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>c57b6e0e0476998f4f35775297c48bb4</code></details> | **1** | Major: 3, Minor: 0 | 2026-09-22 | ❌ Protected |
-| North America | OPD2415 | OPD2415_16.0.10.600(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>994f7ce06597aad6910d41794abda1a1</code></details> | **1** | Major: 3, Minor: 0 | 2026-11-09 | ❌ Protected |
+| Global | OPD2415 | OPD2415_17.0.0.103(EX01)<br><details><summary>MD5</summary><code>66e5d6c21f45c5db17b8bb81d4e6c799</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
+| Europe | OPD2415 | OPD2415_17.0.0.103(EX01)<br><details><summary>MD5</summary><code>fde88e17629a02718ad9933503ee8c23</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
+| India | OPD2415 | OPD2415_17.0.0.103(EX01)<br><details><summary>MD5</summary><code>62990b12041be63144727539fe86b94e</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
+| North America | OPD2415 | OPD2415_16.0.10.600(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>994f7ce06597aad6910d41794abda1a1</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| OPD2415_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>15ec42387ec4224a61abe2af8cf832fb</code></details> | 1 | Major: 3, Minor: 0 | 2026-09-25 | ❌ Protected |
 | OPD2415_16.0.9.400(EX01)<br><details><summary>MD5</summary><code>b902215b77048e5d2f28d8166a4f7257</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-28 | ❌ Protected |
 | OPD2415_16.0.7.200(EX01)<br><details><summary>MD5</summary><code>b51854906b227c5ce7cda13d52cdbda4</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-24 | ❌ Protected |
 | OPD2415_16.0.5.700(EX01)<br><details><summary>MD5</summary><code>c245716d418c3a6417df4662dfae9efb</code></details> | 1 | Major: 3, Minor: 0 | 2026-05-25 | ❌ Protected |
@@ -1790,6 +1808,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| OPD2415_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>b4c760ac5af28253d8bf5e46eee61ae7</code></details> | 1 | Major: 3, Minor: 0 | 2026-09-25 | ❌ Protected |
 | OPD2415_16.0.9.400(EX01)<br><details><summary>MD5</summary><code>ff553091027315b3409c3e434cfad4bd</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
 | OPD2415_16.0.7.200(EX01)<br><details><summary>MD5</summary><code>6cb0ddd39d3488f1cb35f0cda85bfdbf</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
 | OPD2415_16.0.5.700(EX01)<br><details><summary>MD5</summary><code>efad8cb2b8e9024919366bd0699c934f</code></details> | 1 | Major: 3, Minor: 0 | 2026-05-25 | ❌ Protected |
@@ -1804,6 +1823,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| OPD2415_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>c57b6e0e0476998f4f35775297c48bb4</code></details> | 1 | Major: 3, Minor: 0 | 2026-09-22 | ❌ Protected |
 | OPD2415_16.0.9.400(EX01)<br><details><summary>MD5</summary><code>de27a12f3d0894175dbe17a417c292ad</code></details> | 1 | Major: 3, Minor: 0 | 2026-09-09 | ❌ Protected |
 | OPD2415_16.0.7.200(EX01)<br><details><summary>MD5</summary><code>c57a11ff5570b3f26687d9babc3193b7</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
 | OPD2415_16.0.5.700(EX01)<br><details><summary>MD5</summary><code>8f4c4c2d5cc38455bf74e3f20c0884b2</code></details> | 1 | Major: 3, Minor: 0 | 2026-05-18 | ❌ Protected |
@@ -1857,8 +1877,8 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 |:---|:---|:---|:---|:---|:---|:---|
 | Global | OPD2403 | OPD2403_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>f7d10f5a3f0de4e509f8d8b369bdd79a</code></details> | **1** | Major: 3, Minor: 0 | 2026-11-26 | ❌ Protected |
 | Europe | OPD2403 | OPD2403_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>f5d02ceab982344a728b201550566d9a</code></details> | **1** | Major: 3, Minor: 0 | 2026-11-26 | ❌ Protected |
-| India | OPD2403 | OPD2403_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>7d01c195e08f4650ce0c635a39978d97</code></details> | **1** | Major: 3, Minor: 0 | 2026-11-25 | ❌ Protected |
-| North America | OPD2403 | OPD2403_16.0.5.1301(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>7960b7ad33e046dab083d252971fec40</code></details> | **1** | Major: 3, Minor: 0 | 2026-11-09 | ❌ Protected |
+| India | OPD2403 | OPD2403_17.0.0.101(EX01)<br><details><summary>MD5</summary><code>127695bcd96d7a30783a4f3dfac4ef98</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
+| North America | OPD2403 | OPD2403_16.0.5.1302(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>b68bfee3ddfaec6473e60f3a21ac105a</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
@@ -1892,6 +1912,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| OPD2403_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>7d01c195e08f4650ce0c635a39978d97</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-25 | ❌ Protected |
 | OPD2403_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>7a4fa50bc05cab42eb3a252a173fc263</code></details> | 1 | Major: 3, Minor: 0 | 2026-09-22 | ❌ Protected |
 | OPD2403_16.0.5.1002(EX01)<br><details><summary>MD5</summary><code>e24794214f2487fd0b792ac5fae98825</code></details> | 1 | Major: 3, Minor: 0 | 2026-09-09 | ❌ Protected |
 | OPD2403_16.0.5.702(EX01)<br><details><summary>MD5</summary><code>2656de07da8debe1664be8d63cca8492</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
@@ -1902,6 +1923,15 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 </details>
 
+<details>
+<summary>📜 <b>North America History</b> (click to expand)</summary>
+
+| Firmware Version | ARB | OEM Version | Last Seen | Safe |
+|:---|:---|:---|:---|:---|
+| OPD2403_16.0.5.1301(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>7960b7ad33e046dab083d252971fec40</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-09 | ❌ Protected |
+
+</details>
+
 
 ---
 
@@ -1909,18 +1939,18 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Singapore | CPH2525SG | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>67dc1420fa40c3b4ed75aeb2dd76b658</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Taiwan | CPH2525TW | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>0cf29ffe8886441dea124c35e143d3dd</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Malaysia | CPH2525MY | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>b9242981b008c2cf434b7a228543a9c5</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Indonesia | CPH2525ID | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>1bb4aebb053ea59fbe141e9f3f236b63</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Thailand | CPH2525TH | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>5b38df087cac1fb09478101402695c8a</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Vietnam | CPH2525VN | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>eedae27e381d8ccaa8cb1ab8c893af6b</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Asia Pacific | CPH2525 | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>c113501f1bbd9ad9e8099728aab000c0</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Oceania | CPH2525OCA | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>6032a687aed2e8eda721bb58f13ac626</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Saudi Arabia | CPH2525SA | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>ebac589ae3ea435b59eaf336293bc633</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Middle East | CPH2525MEA | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>71c1c22334536ad3e63d20d7ffece5a8</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| India | CPH2525IN | CPH2525_13.1.1.147(EX01)<br><details><summary>MD5</summary><code>abb2a1ef3450621de3073f48d5215b19</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Philippines | CPH2525PH | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>48649307f9012448b291dd003ed2b0b2</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
+| Singapore | CPH2525SG | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>67dc1420fa40c3b4ed75aeb2dd76b658</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Taiwan | CPH2525TW | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>0cf29ffe8886441dea124c35e143d3dd</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Malaysia | CPH2525MY | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>b9242981b008c2cf434b7a228543a9c5</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Indonesia | CPH2525ID | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>1bb4aebb053ea59fbe141e9f3f236b63</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Thailand | CPH2525TH | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>5b38df087cac1fb09478101402695c8a</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Vietnam | CPH2525VN | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>eedae27e381d8ccaa8cb1ab8c893af6b</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Asia Pacific | CPH2525 | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>c113501f1bbd9ad9e8099728aab000c0</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Oceania | CPH2525OCA | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>6032a687aed2e8eda721bb58f13ac626</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Saudi Arabia | CPH2525SA | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>ebac589ae3ea435b59eaf336293bc633</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Middle East | CPH2525MEA | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>71c1c22334536ad3e63d20d7ffece5a8</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| India | CPH2525IN | CPH2525_13.1.1.147(EX01)<br><details><summary>MD5</summary><code>abb2a1ef3450621de3073f48d5215b19</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Philippines | CPH2525PH | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>48649307f9012448b291dd003ed2b0b2</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Singapore History</b> (click to expand)</summary>
@@ -2097,11 +2127,11 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Singapore | CPH2671 | CPH2671_17.0.0.100(EX01) | **0** | Major: 3, Minor: 0 | 2026-11-24 | ✅ Safe |
+| Singapore | CPH2671 | CPH2671_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>80ca91ea0b71072a7cdf80c239577866</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-13 | ✅ Safe |
 | Malaysia | CPH2671 | CPH2671_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>c14f4e48a64f04b1d6cf5b13a11f993b</code></details> | **0** | Major: 3, Minor: 0 | 2026-10-28 | ✅ Safe |
-| Indonesia | CPH2671 | CPH2671_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>486f471d5064d2915f1fc9c74892d802</code></details> | **0** | Major: 3, Minor: 0 | 2026-10-28 | ✅ Safe |
-| Thailand | CPH2671 | CPH2671_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>b617dfd534064d6ec663f01ae6682278</code></details> | **0** | Major: 3, Minor: 0 | 2026-10-28 | ✅ Safe |
-| Asia Pacific | CPH2671 | CPH2671_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>54eb1a28e1f5cd228b03f9cff3eeaab7</code></details> | **0** | Major: 3, Minor: 0 | 2026-10-31 | ✅ Safe |
+| Indonesia | CPH2671 | CPH2671_17.0.1.201(EX01)<br><details><summary>MD5</summary><code>58491fd54188e47f7f02b81059ec8da7</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-13 | ✅ Safe |
+| Thailand | CPH2671 | CPH2671_17.0.1.201(EX01)<br><details><summary>MD5</summary><code>d8661b4b9bf1be27f812e7b2be0f2bc3</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-13 | ✅ Safe |
+| Asia Pacific | CPH2671 | CPH2671_17.0.1.201(EX01)<br><details><summary>MD5</summary><code>527a4a75b2a65a44b7df4d4ec8f1c2a8</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-13 | ✅ Safe |
 | Mexico | CPH2671 | CPH2671_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>58b39b2d7b872905736e81568e20b015</code></details> | **0** | Major: 3, Minor: 0 | 2026-09-30 | ✅ Safe |
 | China | PKV110 | PKH120_17.0.0.103(CN01)<br><details><summary>MD5</summary><code>340001b159e7cd2df87ed2d2e0908bd2</code></details> | **0** | Major: 3, Minor: 0 | 2026-11-08 | ✅ Safe |
 
@@ -2140,6 +2170,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2671_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>486f471d5064d2915f1fc9c74892d802</code></details> | 0 | Major: 3, Minor: 0 | 2026-10-28 | ✅ Safe |
 | CPH2671_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>e6df68c1aacf76a0291ea5caae2c61ed</code></details> | 0 | Major: 3, Minor: 0 | 2026-09-30 | ✅ Safe |
 | CPH2671_16.0.10.500(EX01)<br><details><summary>MD5</summary><code>4024c5acf2f9edb392e0ed68362ca884</code></details> | 0 | Major: 3, Minor: 0 | 2026-09-09 | ✅ Safe |
 | CPH2671_16.0.9.400(EX01)<br><details><summary>MD5</summary><code>0d2ba73fcc91ea3ed1a6a81e25d7462f</code></details> | 0 | Major: 3, Minor: 0 | 2026-07-28 | ✅ Safe |
@@ -2155,6 +2186,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2671_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>b617dfd534064d6ec663f01ae6682278</code></details> | 0 | Major: 3, Minor: 0 | 2026-10-28 | ✅ Safe |
 | CPH2671_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>a9a22e490aef24b01585aa3e821f175e</code></details> | 0 | Major: 3, Minor: 0 | 2026-09-30 | ✅ Safe |
 | CPH2671_16.0.10.500(EX01)<br><details><summary>MD5</summary><code>e33296552aaefd89bc9fca83d25a1891</code></details> | 0 | Major: 3, Minor: 0 | 2026-09-09 | ✅ Safe |
 | CPH2671_16.0.9.400(EX01)<br><details><summary>MD5</summary><code>1c2ffcff1fef5508ae5671af55b390c1</code></details> | 0 | Major: 3, Minor: 0 | 2026-07-28 | ✅ Safe |
@@ -2170,6 +2202,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2671_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>54eb1a28e1f5cd228b03f9cff3eeaab7</code></details> | 0 | Major: 3, Minor: 0 | 2026-10-31 | ✅ Safe |
 | CPH2671_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>b52c480248f94cbcb96d839da9c5e525</code></details> | 0 | Major: 3, Minor: 0 | 2026-09-30 | ✅ Safe |
 | CPH2671_16.0.10.500(EX01)<br><details><summary>MD5</summary><code>1e1c9fd33374d2a62ee6e1a3e47a3fc1</code></details> | 0 | Major: 3, Minor: 0 | 2026-09-09 | ✅ Safe |
 | CPH2671_16.0.9.400(EX01)<br><details><summary>MD5</summary><code>46f6c34df964402edb2ca6fac66b59cf</code></details> | 0 | Major: 3, Minor: 0 | 2026-07-28 | ✅ Safe |
@@ -2228,11 +2261,11 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
 | Singapore | CPH2499 | CPH2499_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>05d72640f2f168b15eadf3db868c4386</code></details> | **0** | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
-| Taiwan | CPH2499 | CPH2499_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>08cc253f73edcbef57f921eb3a6df02a</code></details> | **0** | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
-| Malaysia | CPH2499 | CPH2499_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>e3724b6c13cda35afbb688e1d48200bd</code></details> | **0** | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
+| Taiwan | CPH2499 | CPH2499_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>11f861228a8f272bfecfcfeb607d3e59</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
+| Malaysia | CPH2499 | CPH2499_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>b9c37f6aa60ece2c17e042f26d62daf4</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 | Indonesia | CPH2499 | CPH2499_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>27236769e06df5c2c09d6b2953177b0e</code></details> | **0** | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
-| Thailand | CPH2499 | CPH2499_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>53f1723df2fb0fc0806fe860d4df9713</code></details> | **0** | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
-| Vietnam | CPH2499 | CPH2499_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>7c6c4b1ef76b0d84a3682e4f38018b0e</code></details> | **0** | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
+| Thailand | CPH2499 | CPH2499_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>ded6ed47a59c1347cd36c4e28a433831</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
+| Vietnam | CPH2499 | CPH2499_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>47f0cf66733c1c7de4f4f649d22293c7</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 | Oceania | CPH2499 | CPH2499_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>411796f003e891558ef27887d11c847a</code></details> | **0** | Major: 2, Minor: 0 | 2026-10-10 | ✅ Safe |
 
 <details>
@@ -2252,6 +2285,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2499_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>08cc253f73edcbef57f921eb3a6df02a</code></details> | 0 | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
 | CPH2499_16.0.5.1002(EX01)<br><details><summary>MD5</summary><code>9161dcb8b8674ff6a9dd0d2d23411aeb</code></details> | 0 | Major: 2, Minor: 0 | 2026-09-09 | ✅ Safe |
 | CPH2499_16.0.5.701(EX01)<br><details><summary>MD5</summary><code>1d4fe18caac4bb9765ea20ce8cf61ed7</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-27 | ✅ Safe |
 | CPH2499_16.0.3.505(EX01)<br><details><summary>MD5</summary><code>9bfc00e1335a3f6dab6ccdeacf242d65</code></details> | 0 | Major: 2, Minor: 0 | 2026-05-29 | ✅ Safe |
@@ -2264,6 +2298,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2499_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>e3724b6c13cda35afbb688e1d48200bd</code></details> | 0 | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
 | CPH2499_16.0.5.1002(EX01)<br><details><summary>MD5</summary><code>2f21937ce7c57b4c4723c4e738ea1b7f</code></details> | 0 | Major: 2, Minor: 0 | 2026-09-09 | ✅ Safe |
 | CPH2499_16.0.5.701(EX01)<br><details><summary>MD5</summary><code>0c6a6e3fec7272d22e52ec8bae493b85</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-24 | ✅ Safe |
 | CPH2499_16.0.3.505(EX01)<br><details><summary>MD5</summary><code>19cc7654da5c2e342268ab804c8fb464</code></details> | 0 | Major: 2, Minor: 0 | 2026-05-29 | ✅ Safe |
@@ -2288,6 +2323,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2499_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>53f1723df2fb0fc0806fe860d4df9713</code></details> | 0 | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
 | CPH2499_16.0.5.1002(EX01)<br><details><summary>MD5</summary><code>7e4bdd74c76e6964d1a1bed5f33fa3fb</code></details> | 0 | Major: 2, Minor: 0 | 2026-09-09 | ✅ Safe |
 | CPH2499_16.0.5.701(EX01)<br><details><summary>MD5</summary><code>4725bd55759c2c2c287292fa965333ec</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-24 | ✅ Safe |
 | CPH2499_16.0.3.505(EX01)<br><details><summary>MD5</summary><code>7be67cb2c369073250877959ca0ca104</code></details> | 0 | Major: 2, Minor: 0 | 2026-05-29 | ✅ Safe |
@@ -2300,6 +2336,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
+| CPH2499_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>7c6c4b1ef76b0d84a3682e4f38018b0e</code></details> | 0 | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
 | CPH2499_16.0.5.1002(EX01)<br><details><summary>MD5</summary><code>51981794f4adc9f9ad78d7604233ff17</code></details> | 0 | Major: 2, Minor: 0 | 2026-09-09 | ✅ Safe |
 | CPH2499_16.0.5.701(EX01)<br><details><summary>MD5</summary><code>13128119a7102eee679bd6215dcedc0a</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-24 | ✅ Safe |
 | CPH2499_16.0.3.505(EX01)<br><details><summary>MD5</summary><code>08baa3b9dc0fbf4f56897da909dddb18</code></details> | 0 | Major: 2, Minor: 0 | 2026-05-29 | ✅ Safe |
@@ -2326,11 +2363,11 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Europe | CPH2305 | CPH2305_16.0.3.540(EX01)<br><details><summary>MD5</summary><code>8825b9931592d5f68b86a9baf7fe0837</code></details> | **0** | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
-| Singapore | CPH2305 | CPH2305_16.0.3.540(EX01)<br><details><summary>MD5</summary><code>71fd05842c877ec49e3b0e41c14cea25</code></details> | **0** | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
-| Taiwan | CPH2305 | CPH2305_16.0.3.540(EX01)<br><details><summary>MD5</summary><code>e176ca4a48fccb9325fc7f1f005cabe7</code></details> | **0** | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
-| Oceania | CPH2305 | CPH2305_15.0.0.1301(EX01)<br><details><summary>MD5</summary><code>3f6ea5e51cd36086013baf858c5a2f76</code></details> | **0** | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
-| Egypt | CPH2305 | CPH2305_11_A.19<br><details><summary>MD5</summary><code>f61010fa1d6349cc6e8000f62c70b670</code></details> | **0** | Major: 2, Minor: 0 | 2026-09-30 | ✅ Safe |
+| Europe | CPH2305 | CPH2305_16.0.3.540(EX01)<br><details><summary>MD5</summary><code>8825b9931592d5f68b86a9baf7fe0837</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
+| Singapore | CPH2305 | CPH2305_16.0.3.540(EX01)<br><details><summary>MD5</summary><code>71fd05842c877ec49e3b0e41c14cea25</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
+| Taiwan | CPH2305 | CPH2305_16.0.3.540(EX01)<br><details><summary>MD5</summary><code>e176ca4a48fccb9325fc7f1f005cabe7</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
+| Oceania | CPH2305 | CPH2305_15.0.0.1301(EX01)<br><details><summary>MD5</summary><code>3f6ea5e51cd36086013baf858c5a2f76</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
+| Egypt | CPH2305 | CPH2305_11_A.19<br><details><summary>MD5</summary><code>f61010fa1d6349cc6e8000f62c70b670</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Europe History</b> (click to expand)</summary>
@@ -2379,10 +2416,10 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Europe | CPH2307 | CPH2307_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>2e4983e349bea6c8122a4cb7122fce2e</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Oceania | CPH2307 | CPH2307_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>459ce1072fbd5f00c30b7c69cae5fb1f</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Egypt | CPH2307 | CPH2307_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>fe06415c8aa4aad526cb40e776ba9b36</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Saudi Arabia | CPH2307 | CPH2307_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>e08d24c25c9ca0b7187849047b819e76</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
+| Europe | CPH2307 | CPH2307_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>2e4983e349bea6c8122a4cb7122fce2e</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Oceania | CPH2307 | CPH2307_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>459ce1072fbd5f00c30b7c69cae5fb1f</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Egypt | CPH2307 | CPH2307_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>fe06415c8aa4aad526cb40e776ba9b36</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Saudi Arabia | CPH2307 | CPH2307_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>e08d24c25c9ca0b7187849047b819e76</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Europe History</b> (click to expand)</summary>
@@ -2427,9 +2464,9 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Europe | CPH2173 | CPH2173_14.0.0.2102(EX01)<br><details><summary>MD5</summary><code>81bc0356f4e9dee62a305db9be52c3a8</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Singapore | CPH2173 | CPH2173_14.0.0.2102(EX01)<br><details><summary>MD5</summary><code>0d2005b4b7818ccdc3590096b88d8d09</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
-| Taiwan | CPH2173 | CPH2173_14.0.0.2102(EX01)<br><details><summary>MD5</summary><code>4de6a395dea47703937b9786949868a5</code></details> | **0** | Major: 0, Minor: 120 | 2026-09-30 | ✅ Safe |
+| Europe | CPH2173 | CPH2173_14.0.0.2102(EX01)<br><details><summary>MD5</summary><code>81bc0356f4e9dee62a305db9be52c3a8</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Singapore | CPH2173 | CPH2173_14.0.0.2102(EX01)<br><details><summary>MD5</summary><code>0d2005b4b7818ccdc3590096b88d8d09</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Taiwan | CPH2173 | CPH2173_14.0.0.2102(EX01)<br><details><summary>MD5</summary><code>4de6a395dea47703937b9786949868a5</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 
 ---
 
@@ -2483,4 +2520,4 @@ Prefer a native mobile experience? We have an official Android app on F-Droid! C
 > **Important:** The bot **only** works within this group to prevent spam and ensure availability. DM checks are disabled.
 
 ---
-*Last updated: 2026-12-12 14:23 UTC*
+*Last updated: 2026-12-13 00:21 UTC*

@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "version": "CPH2771_17.0.1.200(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "status": "current",
+      "package_type": "incremental",
+      "md5": "7e582b99e7cadf24fbb5bf379bc2dbdb"
+    },
+    {
       "version": "CPH2771_16.0.10.600(EX01)",
       "arb": 0,
       "major": 3,

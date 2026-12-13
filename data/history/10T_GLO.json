@@ -17,9 +17,10 @@
       "major": 2,
       "minor": 0,
       "first_seen": "2026-07-08",
-      "last_checked": "2026-10-28",
+      "last_checked": "2026-12-13",
       "status": "archived",
-      "md5": "67cefc60166e2fde946fb5aa4c0a0f6d"
+      "md5": "67cefc60166e2fde946fb5aa4c0a0f6d",
+      "package_type": "full"
     },
     {
       "version": "CPH2415_15.0.0.1800(EX01)",

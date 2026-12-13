@@ -7,9 +7,10 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-11-24",
-      "last_checked": "2026-11-24",
+      "last_checked": "2026-12-13",
       "status": "current",
-      "package_type": "full"
+      "package_type": "full",
+      "md5": "80ca91ea0b71072a7cdf80c239577866"
     },
     {
       "version": "CPH2671_16.0.10.600(EX01)",

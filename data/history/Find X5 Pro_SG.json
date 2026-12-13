@@ -6,9 +6,10 @@
       "major": 2,
       "minor": 0,
       "first_seen": "2026-07-07",
-      "last_checked": "2026-09-30",
+      "last_checked": "2026-12-13",
       "status": "current",
-      "md5": "71fd05842c877ec49e3b0e41c14cea25"
+      "md5": "71fd05842c877ec49e3b0e41c14cea25",
+      "package_type": "full"
     },
     {
       "version": "CPH2305_16.0.3.501(EX01)",

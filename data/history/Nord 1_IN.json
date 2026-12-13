@@ -6,9 +6,10 @@
       "major": 0,
       "minor": 120,
       "first_seen": "2026-09-30",
-      "last_checked": "2026-09-30",
+      "last_checked": "2026-12-13",
       "status": "current",
-      "md5": "f1ddf020e1f2fdf73dc3af5e2c80f4fb"
+      "md5": "f1ddf020e1f2fdf73dc3af5e2c80f4fb",
+      "package_type": "full"
     },
     {
       "version": "AC2001_11_F.24",
