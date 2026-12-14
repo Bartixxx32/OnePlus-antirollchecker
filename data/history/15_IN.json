@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "version": "CPH2745_17.0.2.301(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-14",
+      "last_checked": "2026-12-14",
+      "status": "current",
+      "package_type": "full",
+      "md5": "72e9776e63233d3cd4c5f047da0f52e0"
+    },
+    {
       "version": "CPH2745_17.0.1.201(EX01)",
       "arb": 0,
       "major": 3,
@@ -8,7 +20,7 @@
       "arb_detected": true,
       "first_seen": "2026-11-12",
       "last_checked": "2026-11-12",
-      "status": "current",
+      "status": "archived",
       "package_type": "full",
       "md5": "51e2aa56649482ce9c6941430c333dbd",
       "ota_version": "CPH2745_11.C.80_1800_202610290517"

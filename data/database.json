@@ -87,13 +87,13 @@
         "is_hardcoded": false,
         "regions": [
           "EU",
-          "SG",
-          "TW"
+          "TW",
+          "SG"
         ],
         "md5_by_region": {
           "EU": "81bc0356f4e9dee62a305db9be52c3a8",
-          "SG": "0d2005b4b7818ccdc3590096b88d8d09",
-          "TW": "4de6a395dea47703937b9786949868a5"
+          "TW": "4de6a395dea47703937b9786949868a5",
+          "SG": "0d2005b4b7818ccdc3590096b88d8d09"
         }
       }
     }
@@ -272,24 +272,24 @@
         "arb_detected": true,
         "major": 0,
         "minor": 120,
-        "md5": "e08d24c25c9ca0b7187849047b819e76",
+        "md5": "2e4983e349bea6c8122a4cb7122fce2e",
         "ota_version": null,
         "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-02-28",
+        "first_seen": "2026-02-26",
         "last_checked": "2026-12-13",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
+          "EU",
           "SA",
           "EG",
-          "EU",
           "OCA"
         ],
         "md5_by_region": {
+          "EU": "2e4983e349bea6c8122a4cb7122fce2e",
           "SA": "e08d24c25c9ca0b7187849047b819e76",
           "EG": "fe06415c8aa4aad526cb40e776ba9b36",
-          "EU": "2e4983e349bea6c8122a4cb7122fce2e",
           "OCA": "459ce1072fbd5f00c30b7c69cae5fb1f"
         }
       },
@@ -651,7 +651,7 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "b16e12438669b9295e6ba023455e44ee",
+        "md5": "67cefc60166e2fde946fb5aa4c0a0f6d",
         "ota_version": null,
         "package_type": "full",
         "is_incremental": false,
@@ -660,12 +660,12 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "b16e12438669b9295e6ba023455e44ee",
-          "GLO": "67cefc60166e2fde946fb5aa4c0a0f6d"
+          "GLO": "67cefc60166e2fde946fb5aa4c0a0f6d",
+          "EU": "b16e12438669b9295e6ba023455e44ee"
         }
       },
       "CPH2415_15.0.0.1800(EX01)": {
@@ -673,21 +673,21 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "8672b11cb8d08e1b827745957baeb9d3",
+        "md5": "7beadfae889b02cf844190b712dca966",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-05-22",
+        "first_seen": "2026-05-26",
         "last_checked": "2026-07-07",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "8672b11cb8d08e1b827745957baeb9d3",
-          "GLO": "7beadfae889b02cf844190b712dca966"
+          "GLO": "7beadfae889b02cf844190b712dca966",
+          "EU": "8672b11cb8d08e1b827745957baeb9d3"
         }
       },
       "CPH2415_15.0.0.1603(EX01)": {
@@ -695,21 +695,21 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "7789c263157952e4b85a1dc505771a5a",
+        "md5": "f13eab2d1a00aa9179e0e5e1e04b7d4c",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-11",
-        "last_checked": "2026-05-21",
+        "last_checked": "2026-05-25",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "7789c263157952e4b85a1dc505771a5a",
-          "GLO": "f13eab2d1a00aa9179e0e5e1e04b7d4c"
+          "GLO": "f13eab2d1a00aa9179e0e5e1e04b7d4c",
+          "EU": "7789c263157952e4b85a1dc505771a5a"
         }
       },
       "CPH2415_15.0.0.1601(EX01)": {
@@ -717,7 +717,7 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "ae910e6219c0b40dfe8127768b1c9cdb",
+        "md5": "98462c7099333250b1ec2f168af822ce",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
@@ -726,12 +726,12 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "ae910e6219c0b40dfe8127768b1c9cdb",
-          "GLO": "98462c7099333250b1ec2f168af822ce"
+          "GLO": "98462c7099333250b1ec2f168af822ce",
+          "EU": "ae910e6219c0b40dfe8127768b1c9cdb"
         }
       },
       "CPH2415_15.0.0.700(EX01)": {
@@ -739,21 +739,21 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "c3c01802a27eaebe69a76dc03066c0e4",
+        "md5": "a64fed2576347ece7c224a39eb675509",
         "ota_version": null,
         "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-09-16",
+        "first_seen": "2026-07-29",
         "last_checked": "2026-11-12",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "c3c01802a27eaebe69a76dc03066c0e4",
-          "GLO": "a64fed2576347ece7c224a39eb675509"
+          "GLO": "a64fed2576347ece7c224a39eb675509",
+          "EU": "c3c01802a27eaebe69a76dc03066c0e4"
         }
       }
     }
@@ -1006,7 +1006,7 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "860d61d87b234ce72246ca7be7bf22f8",
+        "md5": "346a3349b4d31b5c8a14de6b0eb23b6d",
         "ota_version": "CPH2449_11.H.17_3170_202611170008",
         "package_type": "full",
         "is_incremental": false,
@@ -1015,12 +1015,12 @@
         "status": "current",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "860d61d87b234ce72246ca7be7bf22f8",
-          "GLO": "346a3349b4d31b5c8a14de6b0eb23b6d"
+          "GLO": "346a3349b4d31b5c8a14de6b0eb23b6d",
+          "EU": "860d61d87b234ce72246ca7be7bf22f8"
         }
       },
       "CPH2449_16.0.5.1301(EX01)": {
@@ -1028,7 +1028,7 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "773328d0982fd4576d00caf0efe17b40",
+        "md5": "324b3fb14f3969f38978739bae48fb57",
         "ota_version": "CPH2449_11.H.16_3160_202609101959",
         "package_type": null,
         "is_incremental": false,
@@ -1037,12 +1037,12 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "773328d0982fd4576d00caf0efe17b40",
-          "GLO": "324b3fb14f3969f38978739bae48fb57"
+          "GLO": "324b3fb14f3969f38978739bae48fb57",
+          "EU": "773328d0982fd4576d00caf0efe17b40"
         }
       },
       "CPH2449_16.0.5.1002(EX01)": {
@@ -1050,21 +1050,21 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "15e2d68a9e5324ee838a38b97052a105",
+        "md5": "2989f602832ec78246156589950fdf2d",
         "ota_version": "CPH2449_11.H.15_3150_202607172114",
         "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-07-29",
-        "last_checked": "2026-11-08",
+        "first_seen": "2026-11-08",
+        "last_checked": "2026-12-13",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "15e2d68a9e5324ee838a38b97052a105",
-          "GLO": "2989f602832ec78246156589950fdf2d"
+          "GLO": "2989f602832ec78246156589950fdf2d",
+          "EU": "15e2d68a9e5324ee838a38b97052a105"
         }
       },
       "CPH2449_16.0.5.702(EX01)": {
@@ -1072,21 +1072,21 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "c54333bf7dabad17649dbea39fb56fd6",
+        "md5": "5ec4120c2e67fb401b7d887988e8b9b0",
         "ota_version": "CPH2449_11.H.13_3130_202605081226",
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-05-27",
+        "first_seen": "2026-05-26",
         "last_checked": "2026-07-27",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "c54333bf7dabad17649dbea39fb56fd6",
-          "GLO": "5ec4120c2e67fb401b7d887988e8b9b0"
+          "GLO": "5ec4120c2e67fb401b7d887988e8b9b0",
+          "EU": "c54333bf7dabad17649dbea39fb56fd6"
         }
       },
       "CPH2449_16.0.5.701(EX01)": {
@@ -1094,7 +1094,7 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "5d8b993a4940e0e315053b2c126c851e",
+        "md5": "d7f049726ca288960f64cc2fe21a278b",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
@@ -1103,12 +1103,12 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "5d8b993a4940e0e315053b2c126c851e",
-          "GLO": "d7f049726ca288960f64cc2fe21a278b"
+          "GLO": "d7f049726ca288960f64cc2fe21a278b",
+          "EU": "5d8b993a4940e0e315053b2c126c851e"
         }
       },
       "CPH2449_16.0.3.500(EX01)": {
@@ -1116,21 +1116,21 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "9db981106445969885335a2d35cfda5f",
+        "md5": "8744bb0bfc9b3bc5e02bf0c3ad0d8352",
         "ota_version": "CPH2449_11.H.11_3110_202601281935",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-25",
-        "last_checked": "2026-11-08",
+        "last_checked": "2026-04-28",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "9db981106445969885335a2d35cfda5f",
-          "GLO": "8744bb0bfc9b3bc5e02bf0c3ad0d8352"
+          "GLO": "8744bb0bfc9b3bc5e02bf0c3ad0d8352",
+          "EU": "9db981106445969885335a2d35cfda5f"
         }
       },
       "CPH2449_16.0.2.401(EX01)": {
@@ -1155,21 +1155,21 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "3a0e1f9b1288270b6a9339d36e91012b",
+        "md5": "b5745266807941dfbd1740eb4d81b26c",
         "ota_version": "CPH2449_11.H.09_3090_202512180027",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-02-04",
-        "last_checked": "2026-12-13",
+        "last_checked": "2026-11-08",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "3a0e1f9b1288270b6a9339d36e91012b",
-          "GLO": "b5745266807941dfbd1740eb4d81b26c"
+          "GLO": "b5745266807941dfbd1740eb4d81b26c",
+          "EU": "3a0e1f9b1288270b6a9339d36e91012b"
         }
       },
       "CPH2449_15.0.0.862(EX01)": {
@@ -1177,7 +1177,7 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "005720cd3a7ed022c504ea46aa08b108",
+        "md5": "54cc417e44e221c6960e4a6446c56cd0",
         "ota_version": "CPH2449_11.F.75_2750_202510060041",
         "package_type": "full",
         "is_incremental": false,
@@ -1186,12 +1186,12 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "005720cd3a7ed022c504ea46aa08b108",
-          "GLO": "54cc417e44e221c6960e4a6446c56cd0"
+          "GLO": "54cc417e44e221c6960e4a6446c56cd0",
+          "EU": "005720cd3a7ed022c504ea46aa08b108"
         }
       },
       "CPH2449_15.0.0.600(EX01)": {
@@ -1199,21 +1199,21 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "34bbda6b42e72c2e9e536087355df1ae",
+        "md5": "419b9c2222c3db98dd3dab2092b071ea",
         "ota_version": "CPH2449_11.F.27_2270_202502182233",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-04",
-        "last_checked": "2026-04-20",
+        "last_checked": "2026-02-04",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "34bbda6b42e72c2e9e536087355df1ae",
-          "GLO": "419b9c2222c3db98dd3dab2092b071ea"
+          "GLO": "419b9c2222c3db98dd3dab2092b071ea",
+          "EU": "34bbda6b42e72c2e9e536087355df1ae"
         }
       },
       "CPH2449_14.0.0.833(EX01)": {
@@ -1221,30 +1221,8 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "c3e9d3216214792f7106adf6f72d5f4c",
+        "md5": "b9d025ed11a63e79b8a27120f528bcd5",
         "ota_version": "CPH2449_11.C.60_1600_202410241807",
-        "package_type": null,
-        "is_incremental": false,
-        "first_seen": "2026-02-13",
-        "last_checked": "2026-03-18",
-        "status": "archived",
-        "is_hardcoded": false,
-        "regions": [
-          "EU",
-          "GLO"
-        ],
-        "md5_by_region": {
-          "EU": "c3e9d3216214792f7106adf6f72d5f4c",
-          "GLO": "b9d025ed11a63e79b8a27120f528bcd5"
-        }
-      },
-      "CPH2449_14.0.0.304(EX01)": {
-        "arb": 0,
-        "arb_detected": true,
-        "major": 2,
-        "minor": 0,
-        "md5": "c1f0435152c274076284d579f94b3427",
-        "ota_version": "CPH2449_11.C.48_1480_202312122101",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-13",
@@ -1252,12 +1230,34 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "c1f0435152c274076284d579f94b3427",
-          "GLO": "e698b0fa87d61c1b081abe119c52fb86"
+          "GLO": "b9d025ed11a63e79b8a27120f528bcd5",
+          "EU": "c3e9d3216214792f7106adf6f72d5f4c"
+        }
+      },
+      "CPH2449_14.0.0.304(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": "e698b0fa87d61c1b081abe119c52fb86",
+        "ota_version": "CPH2449_11.C.48_1480_202312122101",
+        "package_type": null,
+        "is_incremental": false,
+        "first_seen": "2026-02-13",
+        "last_checked": "2026-02-25",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "GLO",
+          "EU"
+        ],
+        "md5_by_region": {
+          "GLO": "e698b0fa87d61c1b081abe119c52fb86",
+          "EU": "c1f0435152c274076284d579f94b3427"
         }
       }
     }
@@ -1352,6 +1352,23 @@
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
+      "CPH2465_15.0.0.2200(EX01)": {
+        "arb": -1,
+        "arb_detected": false,
+        "major": -1,
+        "minor": -1,
+        "md5": "801b299b1322afbf0ae754414c05c2fd",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-14",
+        "last_checked": "2026-12-14",
+        "status": "current",
+        "is_hardcoded": true,
+        "regions": [
+          "GLO"
+        ]
+      },
       "CPH2465_15.0.0.2000(EX01)": {
         "arb": 0,
         "arb_detected": true,
@@ -1363,7 +1380,7 @@
         "is_incremental": false,
         "first_seen": "2026-10-20",
         "last_checked": "2026-10-20",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": true,
         "regions": [
           "GLO"
@@ -1882,7 +1899,7 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "ded6ed47a59c1347cd36c4e28a433831",
+        "md5": "47f0cf66733c1c7de4f4f649d22293c7",
         "ota_version": null,
         "package_type": "full",
         "is_incremental": false,
@@ -1891,13 +1908,13 @@
         "status": "current",
         "is_hardcoded": false,
         "regions": [
-          "TH",
           "VN",
+          "TH",
           "MY"
         ],
         "md5_by_region": {
-          "TH": "ded6ed47a59c1347cd36c4e28a433831",
           "VN": "47f0cf66733c1c7de4f4f649d22293c7",
+          "TH": "ded6ed47a59c1347cd36c4e28a433831",
           "MY": "b9c37f6aa60ece2c17e042f26d62daf4"
         }
       },
@@ -1923,30 +1940,30 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "27236769e06df5c2c09d6b2953177b0e",
+        "md5": "7c6c4b1ef76b0d84a3682e4f38018b0e",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-09-30",
         "last_checked": "2026-09-30",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "ID",
-          "SG",
-          "TW",
-          "TH",
-          "OCA",
           "VN",
+          "TH",
+          "ID",
+          "TW",
+          "OCA",
+          "SG",
           "MY"
         ],
         "md5_by_region": {
-          "ID": "27236769e06df5c2c09d6b2953177b0e",
-          "SG": "05d72640f2f168b15eadf3db868c4386",
-          "TW": "08cc253f73edcbef57f921eb3a6df02a",
-          "TH": "53f1723df2fb0fc0806fe860d4df9713",
-          "OCA": "411796f003e891558ef27887d11c847a",
           "VN": "7c6c4b1ef76b0d84a3682e4f38018b0e",
+          "TH": "53f1723df2fb0fc0806fe860d4df9713",
+          "ID": "27236769e06df5c2c09d6b2953177b0e",
+          "TW": "08cc253f73edcbef57f921eb3a6df02a",
+          "OCA": "411796f003e891558ef27887d11c847a",
+          "SG": "05d72640f2f168b15eadf3db868c4386",
           "MY": "e3724b6c13cda35afbb688e1d48200bd"
         }
       },
@@ -1955,30 +1972,30 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "48b00ad3baf9688eb505d41ac8cf77a3",
+        "md5": "51981794f4adc9f9ad78d7604233ff17",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-07-22",
+        "first_seen": "2026-07-25",
         "last_checked": "2026-09-09",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "ID",
-          "SG",
-          "TW",
-          "TH",
-          "OCA",
           "VN",
+          "TH",
+          "ID",
+          "TW",
+          "OCA",
+          "SG",
           "MY"
         ],
         "md5_by_region": {
-          "ID": "48b00ad3baf9688eb505d41ac8cf77a3",
-          "SG": "96a7c2a09a54bacd80c5487e5463d022",
-          "TW": "9161dcb8b8674ff6a9dd0d2d23411aeb",
-          "TH": "7e4bdd74c76e6964d1a1bed5f33fa3fb",
-          "OCA": "85bc2a1a28da96b6b0e24f73a477f671",
           "VN": "51981794f4adc9f9ad78d7604233ff17",
+          "TH": "7e4bdd74c76e6964d1a1bed5f33fa3fb",
+          "ID": "48b00ad3baf9688eb505d41ac8cf77a3",
+          "TW": "9161dcb8b8674ff6a9dd0d2d23411aeb",
+          "OCA": "85bc2a1a28da96b6b0e24f73a477f671",
+          "SG": "96a7c2a09a54bacd80c5487e5463d022",
           "MY": "2f21937ce7c57b4c4723c4e738ea1b7f"
         }
       },
@@ -1987,28 +2004,28 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "f591f86724bc3a090e2ba75412c5dd0f",
+        "md5": "13128119a7102eee679bd6215dcedc0a",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-05-27",
-        "last_checked": "2026-07-21",
+        "first_seen": "2026-05-30",
+        "last_checked": "2026-07-24",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "ID",
-          "SG",
-          "TW",
-          "TH",
           "VN",
+          "TH",
+          "ID",
+          "TW",
+          "SG",
           "MY"
         ],
         "md5_by_region": {
-          "ID": "f591f86724bc3a090e2ba75412c5dd0f",
-          "SG": "a5b87ecebdb06a2023b9487c6a1d71aa",
-          "TW": "1d4fe18caac4bb9765ea20ce8cf61ed7",
-          "TH": "4725bd55759c2c2c287292fa965333ec",
           "VN": "13128119a7102eee679bd6215dcedc0a",
+          "TH": "4725bd55759c2c2c287292fa965333ec",
+          "ID": "f591f86724bc3a090e2ba75412c5dd0f",
+          "TW": "1d4fe18caac4bb9765ea20ce8cf61ed7",
+          "SG": "a5b87ecebdb06a2023b9487c6a1d71aa",
           "MY": "0c6a6e3fec7272d22e52ec8bae493b85"
         }
       },
@@ -2017,30 +2034,30 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "c7978bb9b21f5ab05179ce1957e1e7fa",
+        "md5": "08baa3b9dc0fbf4f56897da909dddb18",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-03-18",
-        "last_checked": "2026-05-26",
+        "first_seen": "2026-03-21",
+        "last_checked": "2026-05-29",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "ID",
-          "SG",
-          "TW",
-          "TH",
-          "OCA",
           "VN",
+          "TH",
+          "ID",
+          "TW",
+          "OCA",
+          "SG",
           "MY"
         ],
         "md5_by_region": {
-          "ID": "c7978bb9b21f5ab05179ce1957e1e7fa",
-          "SG": "b7b3a230dfe513127dbb292ed6b045b0",
-          "TW": "9bfc00e1335a3f6dab6ccdeacf242d65",
-          "TH": "7be67cb2c369073250877959ca0ca104",
-          "OCA": "d16a29224fce0f371833e7077dd6e389",
           "VN": "08baa3b9dc0fbf4f56897da909dddb18",
+          "TH": "7be67cb2c369073250877959ca0ca104",
+          "ID": "c7978bb9b21f5ab05179ce1957e1e7fa",
+          "TW": "9bfc00e1335a3f6dab6ccdeacf242d65",
+          "OCA": "d16a29224fce0f371833e7077dd6e389",
+          "SG": "b7b3a230dfe513127dbb292ed6b045b0",
           "MY": "19cc7654da5c2e342268ab804c8fb464"
         }
       },
@@ -2049,30 +2066,30 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "fe33546e7733610b7b0e39a49d0f923f",
+        "md5": "fa577cadcd61718f70d11d12bce8f3ee",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-04",
-        "last_checked": "2026-03-17",
+        "last_checked": "2026-03-21",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "ID",
-          "SG",
-          "TW",
-          "TH",
-          "OCA",
           "VN",
+          "TH",
+          "ID",
+          "TW",
+          "OCA",
+          "SG",
           "MY"
         ],
         "md5_by_region": {
-          "ID": "fe33546e7733610b7b0e39a49d0f923f",
-          "SG": "0d6ec3447fd78d448810857cdb0b2d5b",
-          "TW": "202302d926d361279622913314cf2c6c",
-          "TH": "b7cfb500593a0367872fbf860d1d31f5",
-          "OCA": "c5977aa2232a230e43012cc872dd9109",
           "VN": "fa577cadcd61718f70d11d12bce8f3ee",
+          "TH": "b7cfb500593a0367872fbf860d1d31f5",
+          "ID": "fe33546e7733610b7b0e39a49d0f923f",
+          "TW": "202302d926d361279622913314cf2c6c",
+          "OCA": "c5977aa2232a230e43012cc872dd9109",
+          "SG": "0d6ec3447fd78d448810857cdb0b2d5b",
           "MY": "f9cbe5cdb1cda3f8a1fa46e7a60c3bfe"
         }
       },
@@ -3468,6 +3485,23 @@
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
+      "CPH2569_15.0.0.2201(EX01)": {
+        "arb": -1,
+        "arb_detected": false,
+        "major": -1,
+        "minor": -1,
+        "md5": "06e297bb6243d48c196cb9dfda5752ee",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-14",
+        "last_checked": "2026-12-14",
+        "status": "current",
+        "is_hardcoded": true,
+        "regions": [
+          "IN"
+        ]
+      },
       "CPH2569_15.0.0.2001(EX01)": {
         "arb": 0,
         "arb_detected": true,
@@ -3479,7 +3513,7 @@
         "is_incremental": false,
         "first_seen": "2026-10-21",
         "last_checked": "2026-10-21",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": true,
         "regions": [
           "IN"
@@ -3795,21 +3829,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "4376be9dd4f95595b47dcce26a432ce2",
+        "md5": "c522d4c4bd3c1c53fc4ee4306a3d150f",
         "ota_version": "CPH2581_11.F.11_3110_202610302141",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-12-13",
         "last_checked": "2026-12-13",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "4376be9dd4f95595b47dcce26a432ce2",
-          "GLO": "c522d4c4bd3c1c53fc4ee4306a3d150f"
+          "GLO": "c522d4c4bd3c1c53fc4ee4306a3d150f",
+          "EU": "4376be9dd4f95595b47dcce26a432ce2"
         }
       },
       "CPH2581_16.0.10.601(EX01)": {
@@ -3817,21 +3851,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "54198f0ee0efc9b43851533bd8774349",
+        "md5": "cb100dbc743a6dae1d69036352db7421",
         "ota_version": "CPH2581_11.F.58_2580_202610081611",
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-10-28",
-        "last_checked": "2026-10-28",
-        "status": "archived",
+        "first_seen": "2026-10-27",
+        "last_checked": "2026-10-27",
+        "status": "current",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "54198f0ee0efc9b43851533bd8774349",
-          "GLO": "cb100dbc743a6dae1d69036352db7421"
+          "GLO": "cb100dbc743a6dae1d69036352db7421",
+          "EU": "54198f0ee0efc9b43851533bd8774349"
         }
       },
       "CPH2581_16.0.10.501(EX01)": {
@@ -3839,21 +3873,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "dd7a03a1ee9b1d3ca68f8b3afe068c13",
+        "md5": "d35c3f5a81cc8b763f83269c556a21de",
         "ota_version": "CPH2581_11.F.57_2570_202608111407",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-09-02",
-        "last_checked": "2026-09-09",
+        "last_checked": "2026-09-02",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "dd7a03a1ee9b1d3ca68f8b3afe068c13",
-          "GLO": "d35c3f5a81cc8b763f83269c556a21de"
+          "GLO": "d35c3f5a81cc8b763f83269c556a21de",
+          "EU": "dd7a03a1ee9b1d3ca68f8b3afe068c13"
         }
       },
       "CPH2581_16.0.9.400(EX01)": {
@@ -3861,21 +3895,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "9b2d3db3fe4e7d9fc37706f03c4129fc",
+        "md5": "cc9ec023252734bf485e7c56c016884a",
         "ota_version": "CPH2581_11.F.56_2560_202607110204",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-07-29",
-        "last_checked": "2026-08-25",
+        "last_checked": "2026-07-29",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "9b2d3db3fe4e7d9fc37706f03c4129fc",
-          "GLO": "cc9ec023252734bf485e7c56c016884a"
+          "GLO": "cc9ec023252734bf485e7c56c016884a",
+          "EU": "9b2d3db3fe4e7d9fc37706f03c4129fc"
         }
       },
       "CPH2581_16.0.8.300(EX01)": {
@@ -3883,21 +3917,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "19b88489bc1ef6b49dc2dc7916639fc3",
+        "md5": "e8cb484c5244a14546ebee3470cf6ec6",
         "ota_version": "CPH2581_11.F.54_2540_202606112019",
         "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-07-02",
-        "last_checked": "2026-12-13",
+        "first_seen": "2026-06-30",
+        "last_checked": "2026-11-08",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "19b88489bc1ef6b49dc2dc7916639fc3",
-          "GLO": "e8cb484c5244a14546ebee3470cf6ec6"
+          "GLO": "e8cb484c5244a14546ebee3470cf6ec6",
+          "EU": "19b88489bc1ef6b49dc2dc7916639fc3"
         }
       },
       "CPH2581_16.0.7.200(EX01)": {
@@ -3905,21 +3939,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "1acebe6ba4c893fd8007c0ba8ebfa75d",
+        "md5": "abb18c3a33d3a1e9695e09c11cf8b2ba",
         "ota_version": "CPH2581_11.F.50_2500_202605162118",
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-05-28",
-        "last_checked": "2026-11-08",
+        "first_seen": "2026-05-27",
+        "last_checked": "2026-06-29",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "1acebe6ba4c893fd8007c0ba8ebfa75d",
-          "GLO": "abb18c3a33d3a1e9695e09c11cf8b2ba"
+          "GLO": "abb18c3a33d3a1e9695e09c11cf8b2ba",
+          "EU": "1acebe6ba4c893fd8007c0ba8ebfa75d"
         }
       },
       "CPH2581_16.0.5.702(EX01)": {
@@ -3927,21 +3961,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "a67c5530baf67def45927cd7bd67104f",
+        "md5": "7d46f0c9123feec1c4d06e9e61133c52",
         "ota_version": "CPH2581_11.F.43_2430_202603192143",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-03-25",
-        "last_checked": "2026-05-27",
+        "last_checked": "2026-05-26",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "a67c5530baf67def45927cd7bd67104f",
-          "GLO": "7d46f0c9123feec1c4d06e9e61133c52"
+          "GLO": "7d46f0c9123feec1c4d06e9e61133c52",
+          "EU": "a67c5530baf67def45927cd7bd67104f"
         }
       },
       "CPH2581_16.0.3.500(EX01)": {
@@ -3949,21 +3983,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "3770e5ac2f6e8750d8172ca2788bd36b",
+        "md5": "3386a9f7548f18e9cda8558ca851a059",
         "ota_version": "CPH2581_11.F.39_2390_202601121819",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-04",
-        "last_checked": "2026-04-20",
+        "last_checked": "2026-11-08",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "3770e5ac2f6e8750d8172ca2788bd36b",
-          "GLO": "3386a9f7548f18e9cda8558ca851a059"
+          "GLO": "3386a9f7548f18e9cda8558ca851a059",
+          "EU": "3770e5ac2f6e8750d8172ca2788bd36b"
         }
       },
       "CPH2581_16.0.0.201(EX01)": {
@@ -3971,21 +4005,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "a83aafae40f24e43e41b2c7c1be2f6ec",
+        "md5": "15ba498ef524eea6e173a53e390054ec",
         "ota_version": "CPH2581_11.F.33_2330_202510311807",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-04",
-        "last_checked": "2026-03-10",
+        "last_checked": "2026-02-26",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "a83aafae40f24e43e41b2c7c1be2f6ec",
-          "GLO": "15ba498ef524eea6e173a53e390054ec"
+          "GLO": "15ba498ef524eea6e173a53e390054ec",
+          "EU": "a83aafae40f24e43e41b2c7c1be2f6ec"
         }
       },
       "CPH2581_15.0.0.863(EX01)": {
@@ -3993,21 +4027,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "ab9462ac5766c96daff20b425ef1df78",
+        "md5": "e4e38d8a69fec1e73ee3b897027597f0",
         "ota_version": "CPH2581_11.C.24_2240_202510060045",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-04",
-        "last_checked": "2026-02-04",
+        "last_checked": "2026-04-20",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "ab9462ac5766c96daff20b425ef1df78",
-          "GLO": "e4e38d8a69fec1e73ee3b897027597f0"
+          "GLO": "e4e38d8a69fec1e73ee3b897027597f0",
+          "EU": "ab9462ac5766c96daff20b425ef1df78"
         }
       },
       "CPH2581_15.0.0.204(EX01)": {
@@ -4015,7 +4049,7 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "d9da31c8e681b27598b220b196901ab5",
+        "md5": "f9034c616e472c4e4e097da203fede90",
         "ota_version": "CPH2581_11.C.53_1530_202410190426",
         "package_type": null,
         "is_incremental": false,
@@ -4024,12 +4058,12 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "d9da31c8e681b27598b220b196901ab5",
-          "GLO": "f9034c616e472c4e4e097da203fede90"
+          "GLO": "f9034c616e472c4e4e097da203fede90",
+          "EU": "d9da31c8e681b27598b220b196901ab5"
         }
       },
       "CPH2581_14.0.0.850(EX01)": {
@@ -4037,21 +4071,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "51f474db6c5d3e1e426dd293248f2402",
+        "md5": "4922bd352fbc39f51d01af5284662327",
         "ota_version": "CPH2581_11.A.78_0780_202409181844",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-13",
-        "last_checked": "2026-02-25",
+        "last_checked": "2026-03-10",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "51f474db6c5d3e1e426dd293248f2402",
-          "GLO": "4922bd352fbc39f51d01af5284662327"
+          "GLO": "4922bd352fbc39f51d01af5284662327",
+          "EU": "51f474db6c5d3e1e426dd293248f2402"
         }
       }
     }
@@ -4474,21 +4508,21 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "b5a68b547e212d9faf2adb59261951b3",
+        "md5": "0f806a60891223c1e25e2eedd35a2d09",
         "ota_version": null,
         "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-12-08",
-        "last_checked": "2026-12-08",
+        "first_seen": "2026-11-18",
+        "last_checked": "2026-11-18",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "b5a68b547e212d9faf2adb59261951b3",
-          "GLO": "0f806a60891223c1e25e2eedd35a2d09"
+          "GLO": "0f806a60891223c1e25e2eedd35a2d09",
+          "EU": "b5a68b547e212d9faf2adb59261951b3"
         }
       },
       "CPH2609_16.0.5.1301(EX01)": {
@@ -4496,21 +4530,21 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "dca33e27ebb50bc2a6f57e1b80196e59",
+        "md5": "c5b0894201de900fb8f72741a7c6ccd5",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-09-29",
-        "last_checked": "2026-09-29",
+        "first_seen": "2026-09-22",
+        "last_checked": "2026-09-22",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "dca33e27ebb50bc2a6f57e1b80196e59",
-          "GLO": "c5b0894201de900fb8f72741a7c6ccd5"
+          "GLO": "c5b0894201de900fb8f72741a7c6ccd5",
+          "EU": "dca33e27ebb50bc2a6f57e1b80196e59"
         }
       },
       "CPH2609_16.0.5.1002(EX01)": {
@@ -4518,21 +4552,21 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "07581354c672796a8b4bcdc1e6d18855",
+        "md5": "b9c03939ee9dc63d0c8ca1306a11897d",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-07-30",
-        "last_checked": "2026-09-09",
+        "first_seen": "2026-07-29",
+        "last_checked": "2026-07-29",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "07581354c672796a8b4bcdc1e6d18855",
-          "GLO": "b9c03939ee9dc63d0c8ca1306a11897d"
+          "GLO": "b9c03939ee9dc63d0c8ca1306a11897d",
+          "EU": "07581354c672796a8b4bcdc1e6d18855"
         }
       },
       "CPH2609_16.0.5.702(EX01)": {
@@ -4540,21 +4574,21 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "87ad2458dc4ac3e281c841844dca3125",
+        "md5": "970ad6b730d407802c015afbb1ab5b16",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-05-26",
-        "last_checked": "2026-09-16",
+        "last_checked": "2026-07-28",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "87ad2458dc4ac3e281c841844dca3125",
-          "GLO": "970ad6b730d407802c015afbb1ab5b16"
+          "GLO": "970ad6b730d407802c015afbb1ab5b16",
+          "EU": "87ad2458dc4ac3e281c841844dca3125"
         }
       },
       "CPH2609_16.0.5.701(EX01)": {
@@ -4562,7 +4596,7 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "0266e6140064061e0596996a7a56ea70",
+        "md5": "21b571911450b6b291bf4be623a0973b",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
@@ -4571,12 +4605,12 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "0266e6140064061e0596996a7a56ea70",
-          "GLO": "21b571911450b6b291bf4be623a0973b"
+          "GLO": "21b571911450b6b291bf4be623a0973b",
+          "EU": "0266e6140064061e0596996a7a56ea70"
         }
       },
       "CPH2609_16.0.3.500(EX01)": {
@@ -4584,21 +4618,21 @@
         "arb_detected": true,
         "major": 2,
         "minor": 0,
-        "md5": "3bf4f77014c7ecc56da8c34b8e2da4a8",
+        "md5": "3d8966b0addcc72059f43c75c910eeac",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-02-11",
+        "first_seen": "2026-02-23",
         "last_checked": "2026-04-24",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "3bf4f77014c7ecc56da8c34b8e2da4a8",
-          "GLO": "3d8966b0addcc72059f43c75c910eeac"
+          "GLO": "3d8966b0addcc72059f43c75c910eeac",
+          "EU": "3bf4f77014c7ecc56da8c34b8e2da4a8"
         }
       },
       "CPH2609_16.0.2.401(EX01)": {
@@ -5042,7 +5076,7 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "2ce5267bfbc2e407ec46fdab090111e9",
+        "md5": "d0cf140fd31c7f28ac93e79c605646e5",
         "ota_version": "CPH2645_11.F.31_3310_202610211519",
         "package_type": "full",
         "is_incremental": false,
@@ -5051,12 +5085,12 @@
         "status": "current",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "2ce5267bfbc2e407ec46fdab090111e9",
-          "GLO": "d0cf140fd31c7f28ac93e79c605646e5"
+          "GLO": "d0cf140fd31c7f28ac93e79c605646e5",
+          "EU": "2ce5267bfbc2e407ec46fdab090111e9"
         }
       },
       "CPH2645_16.0.10.600(EX01)": {
@@ -5064,21 +5098,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "e14b0041b27009b22d236384ef0ddd81",
+        "md5": "4798301016a2e1bc344cda05afdfcedb",
         "ota_version": "CPH2645_11.F.57_2570_202609141925",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-10-09",
-        "last_checked": "2026-12-13",
+        "last_checked": "2026-11-08",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "e14b0041b27009b22d236384ef0ddd81",
-          "GLO": "4798301016a2e1bc344cda05afdfcedb"
+          "GLO": "4798301016a2e1bc344cda05afdfcedb",
+          "EU": "e14b0041b27009b22d236384ef0ddd81"
         }
       },
       "CPH2645_16.0.10.500(EX01)": {
@@ -5086,21 +5120,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "6712affef7e15d5a299f9495b705ebfc",
+        "md5": "46514c530bfd2d7a3a860bff3b2a7a1d",
         "ota_version": "CPH2645_11.F.56_2560_202608122321",
         "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-09-09",
-        "last_checked": "2026-11-08",
+        "first_seen": "2026-09-01",
+        "last_checked": "2026-12-13",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "6712affef7e15d5a299f9495b705ebfc",
-          "GLO": "46514c530bfd2d7a3a860bff3b2a7a1d"
+          "GLO": "46514c530bfd2d7a3a860bff3b2a7a1d",
+          "EU": "6712affef7e15d5a299f9495b705ebfc"
         }
       },
       "CPH2645_16.0.9.402(EX01)": {
@@ -5108,21 +5142,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "62695bbacbf3641df51d90153dc54ca5",
+        "md5": "f75de7b93425005bd77f01c2553e4ed2",
         "ota_version": "CPH2645_11.F.55_2550_202607141127",
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-07-29",
-        "last_checked": "2026-11-08",
+        "first_seen": "2026-07-30",
+        "last_checked": "2026-07-30",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "62695bbacbf3641df51d90153dc54ca5",
-          "GLO": "f75de7b93425005bd77f01c2553e4ed2"
+          "GLO": "f75de7b93425005bd77f01c2553e4ed2",
+          "EU": "62695bbacbf3641df51d90153dc54ca5"
         }
       },
       "CPH2645_16.0.8.300(EX01)": {
@@ -5130,21 +5164,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "a469b61ea31dfee26862bda588f080b9",
+        "md5": "335cafe2bf5f48fabad742afce1ae9fe",
         "ota_version": "CPH2645_11.F.53_2530_202606082349",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-06-27",
-        "last_checked": "2026-07-27",
+        "last_checked": "2026-07-28",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "a469b61ea31dfee26862bda588f080b9",
-          "GLO": "335cafe2bf5f48fabad742afce1ae9fe"
+          "GLO": "335cafe2bf5f48fabad742afce1ae9fe",
+          "EU": "a469b61ea31dfee26862bda588f080b9"
         }
       },
       "CPH2645_16.0.7.200(EX01)": {
@@ -5152,21 +5186,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "d349dd131a05357bb753dd8dbb459144",
+        "md5": "e7e9aacbd19bbc8e2318f8df505cc6c0",
         "ota_version": "CPH2645_11.F.52_2520_202605102103",
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-05-29",
+        "first_seen": "2026-05-31",
         "last_checked": "2026-06-26",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "d349dd131a05357bb753dd8dbb459144",
-          "GLO": "e7e9aacbd19bbc8e2318f8df505cc6c0"
+          "GLO": "e7e9aacbd19bbc8e2318f8df505cc6c0",
+          "EU": "d349dd131a05357bb753dd8dbb459144"
         }
       },
       "CPH2645_16.0.5.701(EX01)": {
@@ -5174,21 +5208,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "3ba2218f9e855815653d54839f50fa66",
+        "md5": "9d947f896823878e3a32a809ec76fd71",
         "ota_version": "CPH2645_11.F.34_2340_202603191959",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-03-25",
-        "last_checked": "2026-05-28",
+        "last_checked": "2026-11-08",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "3ba2218f9e855815653d54839f50fa66",
-          "GLO": "9d947f896823878e3a32a809ec76fd71"
+          "GLO": "9d947f896823878e3a32a809ec76fd71",
+          "EU": "3ba2218f9e855815653d54839f50fa66"
         }
       },
       "CPH2645_16.0.3.500(EX01)": {
@@ -5196,30 +5230,8 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "fc83d78ebf942ee641d6a70bea3c2646",
+        "md5": "9fd992eaf16b4c0b2212d8675d2f57a7",
         "ota_version": "CPH2645_11.F.32_2320_202601100059",
-        "package_type": null,
-        "is_incremental": false,
-        "first_seen": "2026-02-11",
-        "last_checked": "2026-03-25",
-        "status": "archived",
-        "is_hardcoded": false,
-        "regions": [
-          "EU",
-          "GLO"
-        ],
-        "md5_by_region": {
-          "EU": "fc83d78ebf942ee641d6a70bea3c2646",
-          "GLO": "9fd992eaf16b4c0b2212d8675d2f57a7"
-        }
-      },
-      "CPH2645_16.0.0.205(EX01)": {
-        "arb": 0,
-        "arb_detected": true,
-        "major": 3,
-        "minor": 0,
-        "md5": "2af9f3eea8081a1d027d97cb62a4c686",
-        "ota_version": "CCPH2645_11.F.23_2230_202510311834",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-11",
@@ -5227,12 +5239,34 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "2af9f3eea8081a1d027d97cb62a4c686",
-          "GLO": "72c1aa34316c7ee6ba23b39be0edb5ea"
+          "GLO": "9fd992eaf16b4c0b2212d8675d2f57a7",
+          "EU": "fc83d78ebf942ee641d6a70bea3c2646"
+        }
+      },
+      "CPH2645_16.0.0.205(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "72c1aa34316c7ee6ba23b39be0edb5ea",
+        "ota_version": "CPH2645_11.F.23_2230_202510311834",
+        "package_type": null,
+        "is_incremental": false,
+        "first_seen": "2026-02-11",
+        "last_checked": "2026-03-18",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "GLO",
+          "EU"
+        ],
+        "md5_by_region": {
+          "GLO": "72c1aa34316c7ee6ba23b39be0edb5ea",
+          "EU": "2af9f3eea8081a1d027d97cb62a4c686"
         }
       },
       "CPH2645_15.0.0.871(EX01)": {
@@ -5240,21 +5274,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "72c84c0f77618a85dd483d7eb3561530",
+        "md5": "dec1cc4c7c37f67bcbc0d0921a99a4b5",
         "ota_version": "CPH2645_11.C.66_1660_202510060015",
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-02-13",
-        "last_checked": "2026-02-13",
+        "first_seen": "2026-02-11",
+        "last_checked": "2026-03-10",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "72c84c0f77618a85dd483d7eb3561530",
-          "GLO": "dec1cc4c7c37f67bcbc0d0921a99a4b5"
+          "GLO": "dec1cc4c7c37f67bcbc0d0921a99a4b5",
+          "EU": "72c84c0f77618a85dd483d7eb3561530"
         }
       },
       "CPH2645_15.0.0.860(EX01)": {
@@ -5262,21 +5296,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "901792cb15c4e43d6e5a1eeabe3ba91d",
+        "md5": "a090f7c9ef5d4bb789c729dd8376bf89",
         "ota_version": "CPH2645_11.C.62_1620_202509031819",
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-02-11",
-        "last_checked": "2026-02-25",
+        "first_seen": "2026-02-13",
+        "last_checked": "2026-02-13",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "901792cb15c4e43d6e5a1eeabe3ba91d",
-          "GLO": "a090f7c9ef5d4bb789c729dd8376bf89"
+          "GLO": "a090f7c9ef5d4bb789c729dd8376bf89",
+          "EU": "901792cb15c4e43d6e5a1eeabe3ba91d"
         }
       },
       "CPH2645_15.0.0.850(EX01)": {
@@ -5284,21 +5318,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "c03cfe25321e8451076f4322708b5458",
-        "ota_version": "CPH2645_11.C.61_1610_202508072357",
+        "md5": "7a4ecdcdb8ec576fc3960ee4c4af26e2",
+        "ota_version": "CCPH2645_11.C.61_1610_202508072357",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-13",
-        "last_checked": "2026-03-10",
+        "last_checked": "2026-02-25",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "c03cfe25321e8451076f4322708b5458",
-          "GLO": "7a4ecdcdb8ec576fc3960ee4c4af26e2"
+          "GLO": "7a4ecdcdb8ec576fc3960ee4c4af26e2",
+          "EU": "c03cfe25321e8451076f4322708b5458"
         }
       },
       "CPH2645_15.0.0.840(EX01)": {
@@ -5636,7 +5670,7 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "d046f4e15477e949dab6d949f9f8272a",
+        "md5": "56297fb07cd2b50a42c3b79723237972",
         "ota_version": "CPH2653_11.H.08_3080_202611130254",
         "package_type": "full",
         "is_incremental": false,
@@ -5645,12 +5679,12 @@
         "status": "current",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "d046f4e15477e949dab6d949f9f8272a",
-          "GLO": "56297fb07cd2b50a42c3b79723237972"
+          "GLO": "56297fb07cd2b50a42c3b79723237972",
+          "EU": "d046f4e15477e949dab6d949f9f8272a"
         }
       },
       "CPH2653_17.0.0.102(EX01)": {
@@ -5658,21 +5692,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "a5c990650585cb4733365ae6171b8a68",
+        "md5": "04bb82938d782824efb252891dc2b806",
         "ota_version": "CPH2653_11.F.05_3050_202610210134",
         "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-12-13",
-        "last_checked": "2026-12-13",
+        "first_seen": "2026-11-03",
+        "last_checked": "2026-11-03",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "a5c990650585cb4733365ae6171b8a68",
-          "GLO": "04bb82938d782824efb252891dc2b806"
+          "GLO": "04bb82938d782824efb252891dc2b806",
+          "EU": "a5c990650585cb4733365ae6171b8a68"
         }
       },
       "CPH2653_16.0.10.600(EX01)": {
@@ -5680,21 +5714,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "d163fc51f9629c2f2ba6b6cc557a1f95",
+        "md5": "d1ad561d34a539c2c5bf3005bc2bc0ef",
         "ota_version": "CPH2653_11.F.94_2940_202609141259",
         "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-10-13",
-        "last_checked": "2026-12-13",
+        "first_seen": "2026-10-09",
+        "last_checked": "2026-11-12",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "d163fc51f9629c2f2ba6b6cc557a1f95",
-          "GLO": "d1ad561d34a539c2c5bf3005bc2bc0ef"
+          "GLO": "d1ad561d34a539c2c5bf3005bc2bc0ef",
+          "EU": "d163fc51f9629c2f2ba6b6cc557a1f95"
         }
       },
       "CPH2653_16.0.10.501(EX01)": {
@@ -5702,21 +5736,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "430b63773eaeab3f03df9aeafcf72873",
+        "md5": "3531ddd50c5b229d68a690de1e0a4103",
         "ota_version": "CPH2653_11.F.93_2930_202608071055",
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-09-09",
-        "last_checked": "2026-09-16",
+        "first_seen": "2026-08-21",
+        "last_checked": "2026-11-08",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "430b63773eaeab3f03df9aeafcf72873",
-          "GLO": "3531ddd50c5b229d68a690de1e0a4103"
+          "GLO": "3531ddd50c5b229d68a690de1e0a4103",
+          "EU": "430b63773eaeab3f03df9aeafcf72873"
         }
       },
       "CPH2653_16.0.9.402(EX01)": {
@@ -5741,21 +5775,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "4e82c1e89828c614b644a9ea908d972a",
+        "md5": "c2efa338e688545a0b568ea6bb381dc7",
         "ota_version": "CPH2653_11.F.91_2910_202607050051",
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-07-29",
-        "last_checked": "2026-08-22",
+        "first_seen": "2026-07-18",
+        "last_checked": "2026-07-28",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "4e82c1e89828c614b644a9ea908d972a",
-          "GLO": "c2efa338e688545a0b568ea6bb381dc7"
+          "GLO": "c2efa338e688545a0b568ea6bb381dc7",
+          "EU": "4e82c1e89828c614b644a9ea908d972a"
         }
       },
       "CPH2653_16.0.8.301(EX01)": {
@@ -5763,21 +5797,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "bf13e97fa069c2b690e3a9997593baef",
+        "md5": "fd6b67496242dce6b2201add3ddddced",
         "ota_version": "CPH2653_11.F.90_2900_202606032317",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-06-25",
-        "last_checked": "2026-07-27",
+        "last_checked": "2026-07-17",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "bf13e97fa069c2b690e3a9997593baef",
-          "GLO": "fd6b67496242dce6b2201add3ddddced"
+          "GLO": "fd6b67496242dce6b2201add3ddddced",
+          "EU": "bf13e97fa069c2b690e3a9997593baef"
         }
       },
       "CPH2653_16.0.7.201(EX01)": {
@@ -5785,21 +5819,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "bb0f615b0156ac9a9ab2df48d9530b3b",
+        "md5": "677bceae8e8b2ebd370d5c06e0ae2ce8",
         "ota_version": "CPH2653_11.F.89_2890_202605091219",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-05-26",
-        "last_checked": "2026-11-08",
+        "last_checked": "2026-06-24",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "bb0f615b0156ac9a9ab2df48d9530b3b",
-          "GLO": "677bceae8e8b2ebd370d5c06e0ae2ce8"
+          "GLO": "677bceae8e8b2ebd370d5c06e0ae2ce8",
+          "EU": "bb0f615b0156ac9a9ab2df48d9530b3b"
         }
       },
       "CPH2653_16.0.5.703(EX01)": {
@@ -5807,21 +5841,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "5eb404fefe6c48fd4996f25bda682034",
+        "md5": "bd7bffda1812ac8732704fb38a0fc1c8",
         "ota_version": "CPH2653_11.F.88_2880_202604012206",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-04-21",
-        "last_checked": "2026-11-08",
+        "last_checked": "2026-05-25",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "5eb404fefe6c48fd4996f25bda682034",
-          "GLO": "bd7bffda1812ac8732704fb38a0fc1c8"
+          "GLO": "bd7bffda1812ac8732704fb38a0fc1c8",
+          "EU": "5eb404fefe6c48fd4996f25bda682034"
         }
       },
       "CPH2653_16.0.5.701(EX01)": {
@@ -5829,7 +5863,7 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "23318bec5be6849803c95d47c0e7d8f8",
+        "md5": "385877a9463d7b5de2f5a2ffea4a12d6",
         "ota_version": "CPH2653_11.F.86_2860_202603061817",
         "package_type": null,
         "is_incremental": false,
@@ -5838,12 +5872,12 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "23318bec5be6849803c95d47c0e7d8f8",
-          "GLO": "385877a9463d7b5de2f5a2ffea4a12d6"
+          "GLO": "385877a9463d7b5de2f5a2ffea4a12d6",
+          "EU": "23318bec5be6849803c95d47c0e7d8f8"
         }
       },
       "CPH2653_16.0.3.501(EX01)": {
@@ -5851,7 +5885,7 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "4a5640ac2917ad8baeb334b286572b46",
+        "md5": "55382e1f872388d09a539d64ce09d65e",
         "ota_version": "CPH2653_11.F.85_2850_202601060236",
         "package_type": null,
         "is_incremental": false,
@@ -5860,12 +5894,12 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "4a5640ac2917ad8baeb334b286572b46",
-          "GLO": "55382e1f872388d09a539d64ce09d65e"
+          "GLO": "55382e1f872388d09a539d64ce09d65e",
+          "EU": "4a5640ac2917ad8baeb334b286572b46"
         }
       },
       "CPH2653_16.0.2.402(EX01)": {
@@ -5873,21 +5907,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "8a63e3f165b7ed13be5bb2bf6517e365",
+        "md5": "515f5110ca780fda710ef1ff1ad9f100",
         "ota_version": "CPH2653_11.F.83_2830_202512070006",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-04",
-        "last_checked": "2026-04-20",
+        "last_checked": "2026-11-08",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "8a63e3f165b7ed13be5bb2bf6517e365",
-          "GLO": "515f5110ca780fda710ef1ff1ad9f100"
+          "GLO": "515f5110ca780fda710ef1ff1ad9f100",
+          "EU": "8a63e3f165b7ed13be5bb2bf6517e365"
         }
       },
       "CPH2653_16.0.1.304(EX01)": {
@@ -5895,21 +5929,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "1c8603874051bc2dd5e5d001ffaf3fe2",
+        "md5": "e854bde9b2f472d1cfb499c886b1cbe9",
         "ota_version": "CPH2653_11.F.80_2800_202511110338",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-04",
-        "last_checked": "2026-03-18",
+        "last_checked": "2026-02-06",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "1c8603874051bc2dd5e5d001ffaf3fe2",
-          "GLO": "e854bde9b2f472d1cfb499c886b1cbe9"
+          "GLO": "e854bde9b2f472d1cfb499c886b1cbe9",
+          "EU": "1c8603874051bc2dd5e5d001ffaf3fe2"
         }
       },
       "CPH2653_16.0.0.210(EX01)": {
@@ -5934,21 +5968,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "eee24307e73dd6ec6d2abbef660e1b42",
+        "md5": "fdde59c8fb76a88491b44d44b8d2797d",
         "ota_version": "CPH2653_11.C.70_1700_202510060039",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-13",
-        "last_checked": "2026-03-10",
+        "last_checked": "2026-03-18",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "eee24307e73dd6ec6d2abbef660e1b42",
-          "GLO": "fdde59c8fb76a88491b44d44b8d2797d"
+          "GLO": "fdde59c8fb76a88491b44d44b8d2797d",
+          "EU": "eee24307e73dd6ec6d2abbef660e1b42"
         }
       },
       "CPH2653_15.0.0.860(EX01)": {
@@ -6405,7 +6439,7 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "44c5539eb7898facff28e2c39222f8cb",
+        "md5": "c6d26b41c3ca75f64372d253042b455e",
         "ota_version": "CPH2663_11.F.18_2180_202611132025",
         "package_type": "full",
         "is_incremental": false,
@@ -6414,12 +6448,12 @@
         "status": "current",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "44c5539eb7898facff28e2c39222f8cb",
-          "GLO": "c6d26b41c3ca75f64372d253042b455e"
+          "GLO": "c6d26b41c3ca75f64372d253042b455e",
+          "EU": "44c5539eb7898facff28e2c39222f8cb"
         }
       },
       "CPH2663_16.0.5.1301(EX01)": {
@@ -6427,21 +6461,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "28dbf8796782675ee232ab6a3dfb9424",
+        "md5": "7cfbc7c657d3f4a85cb133defdb89b3d",
         "ota_version": "CPH2663_11.F.17_2170_202609082205",
         "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-09-25",
-        "last_checked": "2026-09-25",
+        "first_seen": "2026-09-20",
+        "last_checked": "2026-12-13",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "28dbf8796782675ee232ab6a3dfb9424",
-          "GLO": "7cfbc7c657d3f4a85cb133defdb89b3d"
+          "GLO": "7cfbc7c657d3f4a85cb133defdb89b3d",
+          "EU": "28dbf8796782675ee232ab6a3dfb9424"
         }
       },
       "CPH2663_16.0.5.1001(EX01)": {
@@ -6449,21 +6483,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "4f65299c05bcf4e9c1201d85877db742",
+        "md5": "5ed1213da153417ef05aaedc851345dd",
         "ota_version": "CPH2663_11.F.16_2160_202607011204",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-07-12",
-        "last_checked": "2026-09-09",
+        "last_checked": "2026-11-08",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "4f65299c05bcf4e9c1201d85877db742",
-          "GLO": "5ed1213da153417ef05aaedc851345dd"
+          "GLO": "5ed1213da153417ef05aaedc851345dd",
+          "EU": "4f65299c05bcf4e9c1201d85877db742"
         }
       },
       "CPH2663_16.0.5.702(EX01)": {
@@ -6471,21 +6505,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "16accee17408f6ce7989bba97b0f5c27",
+        "md5": "719bf704a10e3894ce2a5f95a124ab0e",
         "ota_version": "CPH2663_11.F.15_2150_202605071353",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-05-20",
-        "last_checked": "2026-10-08",
+        "last_checked": "2026-07-11",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "16accee17408f6ce7989bba97b0f5c27",
-          "GLO": "719bf704a10e3894ce2a5f95a124ab0e"
+          "GLO": "719bf704a10e3894ce2a5f95a124ab0e",
+          "EU": "16accee17408f6ce7989bba97b0f5c27"
         }
       },
       "CPH2663_16.0.5.701(EX01)": {
@@ -6493,21 +6527,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "75cb2c75c9f1c1c2c34515a6462b871a",
+        "md5": "e64b6607ccb5361937039a6e10f34483",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-03-28",
+        "first_seen": "2026-03-25",
         "last_checked": "2026-05-19",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "75cb2c75c9f1c1c2c34515a6462b871a",
-          "GLO": "e64b6607ccb5361937039a6e10f34483"
+          "GLO": "e64b6607ccb5361937039a6e10f34483",
+          "EU": "75cb2c75c9f1c1c2c34515a6462b871a"
         }
       },
       "CPH2663_16.0.2.401(EX01)": {
@@ -6515,21 +6549,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "0fabc357b219c3f26b48c8a688f5f2eb",
+        "md5": "94c3d509d75d2cf2ef7ff546a19d12d2",
         "ota_version": "CPH2663_11.F.12_2120_202601052124",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-04",
-        "last_checked": "2026-03-27",
+        "last_checked": "2026-03-25",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "0fabc357b219c3f26b48c8a688f5f2eb",
-          "GLO": "94c3d509d75d2cf2ef7ff546a19d12d2"
+          "GLO": "94c3d509d75d2cf2ef7ff546a19d12d2",
+          "EU": "0fabc357b219c3f26b48c8a688f5f2eb"
         }
       },
       "CPH2663_16.0.1.301(EX01)": {
@@ -6537,21 +6571,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "57c99d530f04ff66f78acbfce67fb509",
+        "md5": "48c0cb97cbfe448d50b8f730236c8019",
         "ota_version": "CPH2663_11.F.10_2100_202511161402",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-02-04",
-        "last_checked": "2026-12-13",
+        "last_checked": "2026-11-08",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "57c99d530f04ff66f78acbfce67fb509",
-          "GLO": "48c0cb97cbfe448d50b8f730236c8019"
+          "GLO": "48c0cb97cbfe448d50b8f730236c8019",
+          "EU": "57c99d530f04ff66f78acbfce67fb509"
         }
       },
       "CPH2663_15.0.0.1301(EX01)": {
@@ -6576,21 +6610,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "a2a5e83b73bc395eac686d6c6516ace8",
+        "md5": "f35c38d521127a1cfb5be683711fa5db",
         "ota_version": "CPH2663_11.C.23_1230_202412261251",
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-02-13",
-        "last_checked": "2026-11-08",
+        "first_seen": "2026-02-04",
+        "last_checked": "2026-04-20",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "a2a5e83b73bc395eac686d6c6516ace8",
-          "GLO": "f35c38d521127a1cfb5be683711fa5db"
+          "GLO": "f35c38d521127a1cfb5be683711fa5db",
+          "EU": "a2a5e83b73bc395eac686d6c6516ace8"
         }
       },
       "CPH2663_14.1.0.605(EX01)": {
@@ -6598,21 +6632,21 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "ec7efaa59e89c06a1e4f433f955235ac",
+        "md5": "89d7e0f18fe0b145fc3ab2e3430a5fea",
         "ota_version": "CPH2663_11.A.20_0200_202411122352",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-13",
-        "last_checked": "2026-03-10",
+        "last_checked": "2026-02-13",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU",
-          "GLO"
+          "GLO",
+          "EU"
         ],
         "md5_by_region": {
-          "EU": "ec7efaa59e89c06a1e4f433f955235ac",
-          "GLO": "89d7e0f18fe0b145fc3ab2e3430a5fea"
+          "GLO": "89d7e0f18fe0b145fc3ab2e3430a5fea",
+          "EU": "ec7efaa59e89c06a1e4f433f955235ac"
         }
       }
     }
@@ -6628,7 +6662,7 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "58491fd54188e47f7f02b81059ec8da7",
+        "md5": "527a4a75b2a65a44b7df4d4ec8f1c2a8",
         "ota_version": null,
         "package_type": "full",
         "is_incremental": false,
@@ -6637,14 +6671,14 @@
         "status": "current",
         "is_hardcoded": false,
         "regions": [
-          "ID",
           "APC",
-          "TH"
+          "TH",
+          "ID"
         ],
         "md5_by_region": {
-          "ID": "58491fd54188e47f7f02b81059ec8da7",
           "APC": "527a4a75b2a65a44b7df4d4ec8f1c2a8",
-          "TH": "d8661b4b9bf1be27f812e7b2be0f2bc3"
+          "TH": "d8661b4b9bf1be27f812e7b2be0f2bc3",
+          "ID": "58491fd54188e47f7f02b81059ec8da7"
         }
       },
       "CPH2671_17.0.0.100(EX01)": {
@@ -6652,27 +6686,27 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "c14f4e48a64f04b1d6cf5b13a11f993b",
+        "md5": "54eb1a28e1f5cd228b03f9cff3eeaab7",
         "ota_version": "CPH2671_11.C.10_2100_202610210137",
         "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-10-28",
-        "last_checked": "2026-10-28",
-        "status": "current",
+        "first_seen": "2026-10-31",
+        "last_checked": "2026-10-31",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "MY",
-          "SG",
-          "ID",
           "APC",
-          "TH"
+          "TH",
+          "MY",
+          "ID",
+          "SG"
         ],
         "md5_by_region": {
-          "MY": "c14f4e48a64f04b1d6cf5b13a11f993b",
-          "SG": "80ca91ea0b71072a7cdf80c239577866",
-          "ID": "486f471d5064d2915f1fc9c74892d802",
           "APC": "54eb1a28e1f5cd228b03f9cff3eeaab7",
-          "TH": "b617dfd534064d6ec663f01ae6682278"
+          "TH": "b617dfd534064d6ec663f01ae6682278",
+          "MY": "c14f4e48a64f04b1d6cf5b13a11f993b",
+          "ID": "486f471d5064d2915f1fc9c74892d802",
+          "SG": "80ca91ea0b71072a7cdf80c239577866"
         }
       },
       "CPH2671_16.0.10.600(EX01)": {
@@ -6680,7 +6714,7 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "1edf2774274923868a2f6b8c2b86776c",
+        "md5": "b52c480248f94cbcb96d839da9c5e525",
         "ota_version": "CPH2671_11.C.93_1930_202609102128",
         "package_type": "full",
         "is_incremental": false,
@@ -6689,20 +6723,20 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "MY",
-          "MX",
-          "SG",
-          "ID",
           "APC",
-          "TH"
+          "TH",
+          "MY",
+          "ID",
+          "MX",
+          "SG"
         ],
         "md5_by_region": {
-          "MY": "1edf2774274923868a2f6b8c2b86776c",
-          "MX": "58b39b2d7b872905736e81568e20b015",
-          "SG": "bde467205fde43f7df5ac1a025184d7a",
-          "ID": "e6df68c1aacf76a0291ea5caae2c61ed",
           "APC": "b52c480248f94cbcb96d839da9c5e525",
-          "TH": "a9a22e490aef24b01585aa3e821f175e"
+          "TH": "a9a22e490aef24b01585aa3e821f175e",
+          "MY": "1edf2774274923868a2f6b8c2b86776c",
+          "ID": "e6df68c1aacf76a0291ea5caae2c61ed",
+          "MX": "58b39b2d7b872905736e81568e20b015",
+          "SG": "bde467205fde43f7df5ac1a025184d7a"
         }
       },
       "CPH2671_16.0.10.500(EX01)": {
@@ -6710,7 +6744,7 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "733a968e3de215a9d7dd563ee8ce4028",
+        "md5": "1e1c9fd33374d2a62ee6e1a3e47a3fc1",
         "ota_version": "CPH2671_11.C.92_1920_202608062206",
         "package_type": null,
         "is_incremental": false,
@@ -6719,20 +6753,20 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "MY",
-          "MX",
-          "SG",
-          "ID",
           "APC",
-          "TH"
+          "TH",
+          "MY",
+          "ID",
+          "MX",
+          "SG"
         ],
         "md5_by_region": {
-          "MY": "733a968e3de215a9d7dd563ee8ce4028",
-          "MX": "2f766372dfe8bab7634900521c5149f7",
-          "SG": "d6bbf5b42e24ed89966a7f0fcf23f7e8",
-          "ID": "4024c5acf2f9edb392e0ed68362ca884",
           "APC": "1e1c9fd33374d2a62ee6e1a3e47a3fc1",
-          "TH": "e33296552aaefd89bc9fca83d25a1891"
+          "TH": "e33296552aaefd89bc9fca83d25a1891",
+          "MY": "733a968e3de215a9d7dd563ee8ce4028",
+          "ID": "4024c5acf2f9edb392e0ed68362ca884",
+          "MX": "2f766372dfe8bab7634900521c5149f7",
+          "SG": "d6bbf5b42e24ed89966a7f0fcf23f7e8"
         }
       },
       "CPH2671_16.0.9.400(EX01)": {
@@ -6740,29 +6774,29 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "1f606836d260f514816df6c4c87807a2",
+        "md5": "46f6c34df964402edb2ca6fac66b59cf",
         "ota_version": "CPH2671_11.C.91_1910_202607050044",
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-07-16",
+        "first_seen": "2026-07-22",
         "last_checked": "2026-07-28",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "MY",
-          "MX",
-          "SG",
-          "ID",
           "APC",
-          "TH"
+          "TH",
+          "MY",
+          "ID",
+          "MX",
+          "SG"
         ],
         "md5_by_region": {
-          "MY": "1f606836d260f514816df6c4c87807a2",
-          "MX": "2696c70a51e83c0d4d5b49ec9c6790dc",
-          "SG": "98d7af91dde5fdab7fd4f257496abef4",
-          "ID": "0d2ba73fcc91ea3ed1a6a81e25d7462f",
           "APC": "46f6c34df964402edb2ca6fac66b59cf",
-          "TH": "1c2ffcff1fef5508ae5671af55b390c1"
+          "TH": "1c2ffcff1fef5508ae5671af55b390c1",
+          "MY": "1f606836d260f514816df6c4c87807a2",
+          "ID": "0d2ba73fcc91ea3ed1a6a81e25d7462f",
+          "MX": "2696c70a51e83c0d4d5b49ec9c6790dc",
+          "SG": "98d7af91dde5fdab7fd4f257496abef4"
         }
       },
       "CPH2671_16.0.8.300(EX01)": {
@@ -6770,29 +6804,29 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "0edcea298dc20df9d38ead82513b8ea9",
+        "md5": "0f5755ced8a65af32736b95c92870beb",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-06-18",
-        "last_checked": "2026-07-15",
+        "first_seen": "2026-06-24",
+        "last_checked": "2026-07-21",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "MY",
-          "MX",
-          "SG",
-          "ID",
           "APC",
-          "TH"
+          "TH",
+          "MY",
+          "ID",
+          "MX",
+          "SG"
         ],
         "md5_by_region": {
-          "MY": "0edcea298dc20df9d38ead82513b8ea9",
-          "MX": "819c6644f79107bd3c363f5e36c603c7",
-          "SG": "77b399cfe5dea020c6716b762e918e8d",
-          "ID": "5ce70a466c48a317f2dab22530fb0ccc",
           "APC": "0f5755ced8a65af32736b95c92870beb",
-          "TH": "ff0f693dcd7adffbe45521538c3b53c1"
+          "TH": "ff0f693dcd7adffbe45521538c3b53c1",
+          "MY": "0edcea298dc20df9d38ead82513b8ea9",
+          "ID": "5ce70a466c48a317f2dab22530fb0ccc",
+          "MX": "819c6644f79107bd3c363f5e36c603c7",
+          "SG": "77b399cfe5dea020c6716b762e918e8d"
         }
       },
       "CPH2671_16.0.7.200(EX01)": {
@@ -6800,29 +6834,29 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "c8a5443551dceb21de9c27369a6dbae9",
+        "md5": "8d955f18c1e510ef9262453d042ed2f8",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-05-21",
-        "last_checked": "2026-06-17",
+        "first_seen": "2026-05-27",
+        "last_checked": "2026-06-23",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "MY",
-          "MX",
-          "SG",
-          "ID",
           "APC",
-          "TH"
+          "TH",
+          "MY",
+          "ID",
+          "MX",
+          "SG"
         ],
         "md5_by_region": {
-          "MY": "c8a5443551dceb21de9c27369a6dbae9",
-          "MX": "e7dc9a2123ac33f9ae1e810c85547291",
-          "SG": "34c72aaa251dc629a48c24620357c49d",
-          "ID": "faccb1cc26ed509850fced49bd2dcc0d",
           "APC": "8d955f18c1e510ef9262453d042ed2f8",
-          "TH": "d0aa59cedacd7a5a8e87573fa23405a3"
+          "TH": "d0aa59cedacd7a5a8e87573fa23405a3",
+          "MY": "c8a5443551dceb21de9c27369a6dbae9",
+          "ID": "faccb1cc26ed509850fced49bd2dcc0d",
+          "MX": "e7dc9a2123ac33f9ae1e810c85547291",
+          "SG": "34c72aaa251dc629a48c24620357c49d"
         }
       },
       "CPH2671_16.0.5.700(EX01)": {
@@ -6830,29 +6864,29 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "228e24d61a2a79d5e6702aac2296e288",
+        "md5": "86da73ef6fcfeca76e6c4ea80f543481",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-03-25",
-        "last_checked": "2026-05-20",
+        "last_checked": "2026-05-26",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "MY",
-          "MX",
-          "SG",
-          "ID",
           "APC",
-          "TH"
+          "TH",
+          "MY",
+          "ID",
+          "MX",
+          "SG"
         ],
         "md5_by_region": {
-          "MY": "228e24d61a2a79d5e6702aac2296e288",
-          "MX": "1dc9bb44e6e64ce0397434b2330f528d",
-          "SG": "84b434d3337990b381cb6de3898f7c8e",
-          "ID": "11fc5bc7dad9dd4b15d1166f0d42034f",
           "APC": "86da73ef6fcfeca76e6c4ea80f543481",
-          "TH": "00a4eb590b6d5ef63a39d4424855cf3a"
+          "TH": "00a4eb590b6d5ef63a39d4424855cf3a",
+          "MY": "228e24d61a2a79d5e6702aac2296e288",
+          "ID": "11fc5bc7dad9dd4b15d1166f0d42034f",
+          "MX": "1dc9bb44e6e64ce0397434b2330f528d",
+          "SG": "84b434d3337990b381cb6de3898f7c8e"
         }
       },
       "CPH2671_16.0.3.500(EX01)": {
@@ -6877,7 +6911,7 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "01a344e7df285c3cc131bb2726620b73",
+        "md5": "8092cdb0dcf5a44e27ff8b863bbcde89",
         "ota_version": null,
         "package_type": null,
         "is_incremental": false,
@@ -6886,16 +6920,16 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "MY",
-          "SG",
           "APC",
-          "TH"
+          "TH",
+          "MY",
+          "SG"
         ],
         "md5_by_region": {
-          "MY": "01a344e7df285c3cc131bb2726620b73",
-          "SG": "de7a9e13bbc55161b557883f77edb1ca",
           "APC": "8092cdb0dcf5a44e27ff8b863bbcde89",
-          "TH": "d7aa0bf5f0f86e68711f68f2ff8bc7c1"
+          "TH": "d7aa0bf5f0f86e68711f68f2ff8bc7c1",
+          "MY": "01a344e7df285c3cc131bb2726620b73",
+          "SG": "de7a9e13bbc55161b557883f77edb1ca"
         }
       },
       "CPH2671_16.0.1.302(EX01)": {
@@ -6923,6 +6957,23 @@
     "expect_esim": true,
     "expect_barometer": false,
     "versions": {
+      "CPH2691_17.0.1.200(EX01)": {
+        "arb": 1,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "7bb920129447df62cc86cd1086e88193",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-14",
+        "last_checked": "2026-12-14",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
       "CPH2691_17.0.0.105(EX01)": {
         "arb": 1,
         "arb_detected": true,
@@ -6934,7 +6985,7 @@
         "is_incremental": false,
         "first_seen": "2026-10-31",
         "last_checked": "2026-12-13",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "IN"
@@ -7731,6 +7782,23 @@
     "expect_esim": true,
     "expect_barometer": false,
     "versions": {
+      "CPH2745_17.0.2.301(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "72e9776e63233d3cd4c5f047da0f52e0",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-14",
+        "last_checked": "2026-12-14",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
       "CPH2745_17.0.1.201(EX01)": {
         "arb": 0,
         "arb_detected": true,
@@ -7742,7 +7810,7 @@
         "is_incremental": false,
         "first_seen": "2026-11-12",
         "last_checked": "2026-11-12",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "IN"
@@ -10782,6 +10850,23 @@
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
+      "OPD2413_17.0.1.200(CN01)": {
+        "arb": 1,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "d1c2ed230a16111e29a806d722ec370e",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-14",
+        "last_checked": "2026-12-14",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
       "OPD2413_17.0.0.103(CN01)": {
         "arb": 1,
         "arb_detected": true,
@@ -10793,7 +10878,7 @@
         "is_incremental": false,
         "first_seen": "2026-11-13",
         "last_checked": "2026-11-13",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "CN"
@@ -10948,8 +11033,8 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "62990b12041be63144727539fe86b94e",
-        "ota_version": "OPD2415_11.C.33_2330_202611050109",
+        "md5": "fde88e17629a02718ad9933503ee8c23",
+        "ota_version": "OPD2415_11.C.33_2330_202611050110",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-12-13",
@@ -10957,14 +11042,14 @@
         "status": "current",
         "is_hardcoded": false,
         "regions": [
-          "IN",
           "EU",
-          "GLO"
+          "GLO",
+          "IN"
         ],
         "md5_by_region": {
-          "IN": "62990b12041be63144727539fe86b94e",
           "EU": "fde88e17629a02718ad9933503ee8c23",
-          "GLO": "66e5d6c21f45c5db17b8bb81d4e6c799"
+          "GLO": "66e5d6c21f45c5db17b8bb81d4e6c799",
+          "IN": "62990b12041be63144727539fe86b94e"
         }
       },
       "OPD2415_16.0.10.600(EX01)": {
@@ -10972,25 +11057,25 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "c57b6e0e0476998f4f35775297c48bb4",
-        "ota_version": "OPD2415_11.C.28_1280_202609120013",
+        "md5": "b4c760ac5af28253d8bf5e46eee61ae7",
+        "ota_version": "OPD2415_11.C.28_1280_202609120012",
         "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-09-22",
-        "last_checked": "2026-12-13",
+        "first_seen": "2026-09-25",
+        "last_checked": "2026-09-25",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "IN",
-          "NA",
           "EU",
-          "GLO"
+          "GLO",
+          "IN",
+          "NA"
         ],
         "md5_by_region": {
-          "IN": "c57b6e0e0476998f4f35775297c48bb4",
-          "NA": "994f7ce06597aad6910d41794abda1a1",
           "EU": "b4c760ac5af28253d8bf5e46eee61ae7",
-          "GLO": "15ec42387ec4224a61abe2af8cf832fb"
+          "GLO": "15ec42387ec4224a61abe2af8cf832fb",
+          "IN": "c57b6e0e0476998f4f35775297c48bb4",
+          "NA": "994f7ce06597aad6910d41794abda1a1"
         }
       },
       "OPD2415_16.0.9.400(EX01)": {
@@ -10998,25 +11083,25 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "de27a12f3d0894175dbe17a417c292ad",
-        "ota_version": "OPD2415_11.C.27_1270_202607101143",
+        "md5": "ff553091027315b3409c3e434cfad4bd",
+        "ota_version": "OPD2415_11.C.27_1270_202607101144",
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-07-20",
-        "last_checked": "2026-09-09",
+        "first_seen": "2026-07-25",
+        "last_checked": "2026-11-08",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "IN",
-          "NA",
           "EU",
-          "GLO"
+          "GLO",
+          "IN",
+          "NA"
         ],
         "md5_by_region": {
-          "IN": "de27a12f3d0894175dbe17a417c292ad",
-          "NA": "bcbfbef48945cdf2037e45639deba973",
           "EU": "ff553091027315b3409c3e434cfad4bd",
-          "GLO": "b902215b77048e5d2f28d8166a4f7257"
+          "GLO": "b902215b77048e5d2f28d8166a4f7257",
+          "IN": "de27a12f3d0894175dbe17a417c292ad",
+          "NA": "bcbfbef48945cdf2037e45639deba973"
         }
       },
       "OPD2415_16.0.7.200(EX01)": {
@@ -11024,23 +11109,23 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "c57a11ff5570b3f26687d9babc3193b7",
-        "ota_version": "OPD2415_11.C.26_1260_202605071542",
+        "md5": "6cb0ddd39d3488f1cb35f0cda85bfdbf",
+        "ota_version": "OPD2415_11.C.26_1260_202605071540",
         "package_type": null,
         "is_incremental": false,
-        "first_seen": "2026-05-19",
+        "first_seen": "2026-05-26",
         "last_checked": "2026-11-08",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "IN",
           "EU",
-          "GLO"
+          "GLO",
+          "IN"
         ],
         "md5_by_region": {
-          "IN": "c57a11ff5570b3f26687d9babc3193b7",
           "EU": "6cb0ddd39d3488f1cb35f0cda85bfdbf",
-          "GLO": "b51854906b227c5ce7cda13d52cdbda4"
+          "GLO": "b51854906b227c5ce7cda13d52cdbda4",
+          "IN": "c57a11ff5570b3f26687d9babc3193b7"
         }
       },
       "OPD2415_16.0.5.700(EX01)": {
@@ -11048,23 +11133,23 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "8f4c4c2d5cc38455bf74e3f20c0884b2",
+        "md5": "efad8cb2b8e9024919366bd0699c934f",
         "ota_version": "OPD2415_11.C.23_1230_202603191949",
         "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-03-25",
-        "last_checked": "2026-05-18",
+        "first_seen": "2026-03-26",
+        "last_checked": "2026-05-25",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "IN",
           "EU",
-          "GLO"
+          "GLO",
+          "IN"
         ],
         "md5_by_region": {
-          "IN": "8f4c4c2d5cc38455bf74e3f20c0884b2",
           "EU": "efad8cb2b8e9024919366bd0699c934f",
-          "GLO": "c245716d418c3a6417df4662dfae9efb"
+          "GLO": "c245716d418c3a6417df4662dfae9efb",
+          "IN": "8f4c4c2d5cc38455bf74e3f20c0884b2"
         }
       },
       "OPD2415_16.0.3.500(EX01)": {
@@ -11072,23 +11157,23 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "f04541e8fba46fe4b066b7f7deaa0334",
+        "md5": "2a9096260fd856ede66700ddf207b49b",
         "ota_version": "OPD2415_11.C.22_1220_202601222325",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-04",
-        "last_checked": "2026-11-08",
+        "last_checked": "2026-03-26",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "IN",
           "EU",
-          "GLO"
+          "GLO",
+          "IN"
         ],
         "md5_by_region": {
-          "IN": "f04541e8fba46fe4b066b7f7deaa0334",
           "EU": "2a9096260fd856ede66700ddf207b49b",
-          "GLO": "64101499d86baf3ef11eb91384f782fe"
+          "GLO": "64101499d86baf3ef11eb91384f782fe",
+          "IN": "f04541e8fba46fe4b066b7f7deaa0334"
         }
       },
       "OPD2415_16.0.1.302(EX01)": {
@@ -11096,23 +11181,23 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "ed72adfd06e1f9684e051be6fc797d02",
-        "ota_version": "OPD2415_11.C.20_1200_202512011522",
+        "md5": "9dbeb1decd4e820a95dd6c8ecf68b87e",
+        "ota_version": "OPD2415_11.C.20_1200_202512011521",
         "package_type": null,
         "is_incremental": false,
         "first_seen": "2026-02-04",
-        "last_checked": "2026-03-18",
+        "last_checked": "2026-03-10",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "IN",
           "EU",
-          "GLO"
+          "GLO",
+          "IN"
         ],
         "md5_by_region": {
-          "IN": "ed72adfd06e1f9684e051be6fc797d02",
           "EU": "9dbeb1decd4e820a95dd6c8ecf68b87e",
-          "GLO": "29a03855c25e72197c24d5c603ace45a"
+          "GLO": "29a03855c25e72197c24d5c603ace45a",
+          "IN": "ed72adfd06e1f9684e051be6fc797d02"
         }
       },
       "OPD2415_16.0.0.211(EX01)": {
@@ -11120,23 +11205,23 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "31422d40cca779e619e20aec05910e61",
-        "ota_version": "OPD2415_11.C.16_1160_202510310219",
+        "md5": "6070fbd5daf4d3ea7ae7e5e5af4d67cc",
+        "ota_version": "OPD2415_11.C.16_1160_202510310220",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-02-04",
-        "last_checked": "2026-04-20",
+        "last_checked": "2026-12-13",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "IN",
           "EU",
-          "GLO"
+          "GLO",
+          "IN"
         ],
         "md5_by_region": {
-          "IN": "31422d40cca779e619e20aec05910e61",
           "EU": "6070fbd5daf4d3ea7ae7e5e5af4d67cc",
-          "GLO": "6be9e071c6c3284866ddd02c06e52fb0"
+          "GLO": "6be9e071c6c3284866ddd02c06e52fb0",
+          "IN": "31422d40cca779e619e20aec05910e61"
         }
       },
       "OPD2415_15.0.1.500(EX01)": {
