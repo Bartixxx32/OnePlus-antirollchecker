@@ -8478,6 +8478,23 @@
     "expect_esim": true,
     "expect_barometer": false,
     "versions": {
+      "CPH2767_17.0.2.300(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "b4e00530e5cae59832438163a1184700",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-15",
+        "last_checked": "2026-12-15",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
       "CPH2767_17.0.1.200(EX01)": {
         "arb": 0,
         "arb_detected": true,
@@ -8489,7 +8506,7 @@
         "is_incremental": false,
         "first_seen": "2026-11-16",
         "last_checked": "2026-11-16",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "IN"
@@ -13361,6 +13378,23 @@
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
+      "PKX110_17.0.2.300(CN01)": {
+        "arb": 1,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "fba5f43fc8d5323f6bb1d3a42d867986",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-15",
+        "last_checked": "2026-12-15",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
       "PKX110_17.0.1.201(CN01)": {
         "arb": 1,
         "arb_detected": true,
@@ -13372,7 +13406,7 @@
         "is_incremental": false,
         "first_seen": "2026-11-19",
         "last_checked": "2026-11-19",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "CN"
@@ -13972,6 +14006,23 @@
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
+      "PLQ110_17.0.2.300(CN01)": {
+        "arb": 1,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "eece28121d44f4d8e26db93fabd20d81",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-15",
+        "last_checked": "2026-12-15",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
       "PLQ110_17.0.1.200(CN01)": {
         "arb": 1,
         "arb_detected": true,
@@ -13983,7 +14034,7 @@
         "is_incremental": false,
         "first_seen": "2026-11-13",
         "last_checked": "2026-11-20",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "CN"
