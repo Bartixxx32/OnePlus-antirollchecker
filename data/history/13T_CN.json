@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "version": "PKX110_17.0.2.300(CN01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-15",
+      "last_checked": "2026-12-15",
+      "status": "current",
+      "package_type": "full",
+      "md5": "fba5f43fc8d5323f6bb1d3a42d867986"
+    },
+    {
       "version": "PKX110_17.0.1.201(CN01)",
       "arb": 1,
       "major": 3,
@@ -8,7 +20,7 @@
       "arb_detected": true,
       "first_seen": "2026-11-19",
       "last_checked": "2026-11-19",
-      "status": "current",
+      "status": "archived",
       "package_type": "full",
       "md5": "13fb8b11b71d8c68e22bdc77562782c8",
       "ota_version": "PKX110_11.F.18_2180_202611110041"
