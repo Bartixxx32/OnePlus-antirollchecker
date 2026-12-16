@@ -418,6 +418,23 @@
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
+      "CPH2409_14.0.0.3100(EX01)": {
+        "arb": -1,
+        "arb_detected": false,
+        "major": -1,
+        "minor": -1,
+        "md5": "db2394e23f9b3deb27c5e0ea1c3d742c",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-16",
+        "last_checked": "2026-12-16",
+        "status": "current",
+        "is_hardcoded": true,
+        "regions": [
+          "GLO"
+        ]
+      },
       "CPH2409_14.0.0.3000(EX01)": {
         "arb": 0,
         "arb_detected": true,
@@ -429,7 +446,7 @@
         "is_incremental": false,
         "first_seen": "2026-09-10",
         "last_checked": "2026-12-13",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": true,
         "regions": [
           "GLO"
@@ -8707,6 +8724,23 @@
     "expect_esim": true,
     "expect_barometer": false,
     "versions": {
+      "CPH2769_17.0.2.300(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "c87aa399f283f74836283c856701a739",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-16",
+        "last_checked": "2026-12-16",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "GLO"
+        ]
+      },
       "CPH2769_17.0.1.200(EX01)": {
         "arb": 0,
         "arb_detected": true,
@@ -11045,6 +11079,23 @@
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
+      "OPD2415_17.0.1.200(EX01)": {
+        "arb": 1,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "dcd71ffce0f9a8b5269e7a760c1fcab3",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-16",
+        "last_checked": "2026-12-16",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
       "OPD2415_17.0.0.103(EX01)": {
         "arb": 1,
         "arb_detected": true,
@@ -11876,6 +11927,23 @@
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
+      "PJZ110_17.0.2.300(CN01)": {
+        "arb": 1,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "4f38212d4878d254bc9fe1cc0fb55db4",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-16",
+        "last_checked": "2026-12-16",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
       "PJZ110_17.0.1.202(CN01)": {
         "arb": 1,
         "arb_detected": true,
@@ -11887,7 +11955,7 @@
         "is_incremental": false,
         "first_seen": "2026-11-26",
         "last_checked": "2026-11-26",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "CN"
