@@ -6730,7 +6730,7 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "0eaddb02dda389f5d803a1332ff441c2",
+        "md5": "7a6a6f9a57b63605e4a5ce50f2edb661",
         "ota_version": null,
         "package_type": "full",
         "is_incremental": false,
@@ -6739,8 +6739,19 @@
         "status": "current",
         "is_hardcoded": false,
         "regions": [
-          "ID"
-        ]
+          "TH",
+          "SG",
+          "ID",
+          "MY",
+          "APC"
+        ],
+        "md5_by_region": {
+          "TH": "7a6a6f9a57b63605e4a5ce50f2edb661",
+          "SG": "257c98d11891a15326405af2e73c8fd0",
+          "ID": "0eaddb02dda389f5d803a1332ff441c2",
+          "MY": "84bf48db3f3fd55f07032d67f6298fc8",
+          "APC": "ce2843d558fbe4f082a043d933862eb2"
+        }
       },
       "CPH2671_17.0.1.201(EX01)": {
         "arb": 0,
@@ -6753,7 +6764,7 @@
         "is_incremental": false,
         "first_seen": "2026-12-13",
         "last_checked": "2026-12-13",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "TH",
@@ -8181,6 +8192,28 @@
     "expect_esim": true,
     "expect_barometer": false,
     "versions": {
+      "CPH2747_17.0.2.301(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "ffb9ad1c98ba20dbdcd5ffc89470cf60",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-18",
+        "last_checked": "2026-12-18",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "EU",
+          "GLO"
+        ],
+        "md5_by_region": {
+          "EU": "ffb9ad1c98ba20dbdcd5ffc89470cf60",
+          "GLO": "8f49e93c6b43b629fab77b2ff8ba6852"
+        }
+      },
       "CPH2747_17.0.1.203(EX01)": {
         "arb": 0,
         "arb_detected": true,
@@ -8192,7 +8225,7 @@
         "is_incremental": false,
         "first_seen": "2026-11-25",
         "last_checked": "2026-11-25",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "EU"
@@ -8209,7 +8242,7 @@
         "is_incremental": false,
         "first_seen": "2026-11-16",
         "last_checked": "2026-11-16",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "GLO"
