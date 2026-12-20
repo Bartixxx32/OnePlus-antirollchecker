@@ -43,7 +43,7 @@ def generate_device_section(device_id: str, device_name: str, history_data: Dict
     # Determine region order based on device type
     if device_name.startswith("Oppo"):
         # Oppo devices use different regional codes
-        preferred_order = ['EU', 'SG', 'TW', 'MY', 'ID', 'TH', 'VN', 'APC', 'OCA', 'EG', 'SA', 'MX', 'CN']
+        preferred_order = ['EU', 'IN', 'SG', 'TW', 'MY', 'ID', 'TH', 'VN', 'JP', 'APC', 'OCA', 'EG', 'SA', 'MX', 'CN']
     else:
         # OnePlus devices use standard regions
         preferred_order = ['GLO', 'EU', 'IN', 'NA', 'VISIBLE', 'CN']
