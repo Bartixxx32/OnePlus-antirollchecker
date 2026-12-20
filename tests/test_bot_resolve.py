@@ -57,3 +57,23 @@ class TestResolveDevice:
         assert did == "Find N3"
         assert name == "Oppo Find N3"
         assert region in DEVICE_METADATA["Find N3"]["models"]
+
+    def test_unsupported_explicit_region_returns_none(self):
+        did, name, region = resolve_device("OnePlus 15 JP", DEVICE_METADATA)
+        assert (did, name, region) == ("15", "OnePlus 15", None)
+
+    def test_unsupported_explicit_region_with_model_number_returns_none(self):
+        did, name, region = resolve_device("PMA120 JP", DEVICE_METADATA)
+        assert (did, name, region) == (
+            "Find X9 Ultra Satellite",
+            "Oppo Find X9 Ultra Satellite",
+            None,
+        )
+
+    def test_partial_query_prefers_name_containing_query(self):
+        did, name, region = resolve_device("oppo find x9 ultra sat", DEVICE_METADATA)
+        assert (did, name, region) == (
+            "Find X9 Ultra Satellite",
+            "Oppo Find X9 Ultra Satellite",
+            "CN",
+        )

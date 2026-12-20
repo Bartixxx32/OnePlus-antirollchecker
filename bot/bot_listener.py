@@ -553,8 +553,12 @@ def resolve_device(query: str, device_metadata: dict):
         region_hint = parts[-1].upper()
         search_query = parts[0].strip()
 
-    def _default_region(meta: dict):
+    def _resolve_region(meta: dict, fallback: str = None):
         models = meta.get("models", {})
+        if region_hint:
+            return region_hint if region_hint in models else None
+        if fallback is not None:
+            return fallback
         return next(
             (r for r in ["GLO", "EU", "IN", "NA", "CN"] if r in models),
             next(iter(models), None),
@@ -563,28 +567,29 @@ def resolve_device(query: str, device_metadata: dict):
     # 1. Try direct device_id match (e.g., "15", "13R", "Nord 4")
     for did, meta in device_metadata.items():
         if search_query == did.lower():
-            region = region_hint or _default_region(meta)
-            return did, meta["name"], region
+            return did, meta["name"], _resolve_region(meta)
     
     # 2a. Try exact device name match before substring match
     # (e.g., "oppo find x9 ultra satellite" vs "oppo find x9 ultra")
     for did, meta in device_metadata.items():
         if search_query == meta["name"].lower():
-            region = region_hint or _default_region(meta)
-            return did, meta["name"], region
+            return did, meta["name"], _resolve_region(meta)
 
-    # 2b. Try substring device name match (e.g., "oneplus 15", "oneplus nord 4")
+    # 2b. Try names containing the query (e.g., "oppo find x9 ultra sat" -> Satellite)
     for did, meta in device_metadata.items():
-        if search_query in meta["name"].lower() or meta["name"].lower() in search_query:
-            region = region_hint or _default_region(meta)
-            return did, meta["name"], region
+        if search_query in meta["name"].lower():
+            return did, meta["name"], _resolve_region(meta)
+
+    # 2c. Fallback to reverse-substring match (e.g., longer query containing device name)
+    for did, meta in device_metadata.items():
+        if meta["name"].lower() in search_query:
+            return did, meta["name"], _resolve_region(meta)
     
     # 3. Try model number match (e.g., "CPH2747")
     for did, meta in device_metadata.items():
         for reg, model in meta["models"].items():
             if search_query == model.lower():
-                region = region_hint or reg
-                return did, meta["name"], region
+                return did, meta["name"], _resolve_region(meta, fallback=reg)
     
     return None, None, None
 
