@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "version": "PYB110_17.0.2.302(CN01)",
+      "arb": 0,
+      "major": 4,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "status": "current",
+      "package_type": "full",
+      "md5": "1b344c1a13d36be8841e1303909b2c57"
+    },
+    {
       "version": "PYB110_17.0.2.301(CN01)",
       "arb": 0,
       "major": 4,
@@ -8,7 +20,7 @@
       "arb_detected": true,
       "first_seen": "2026-12-02",
       "last_checked": "2026-12-02",
-      "status": "current",
+      "status": "archived",
       "package_type": "full",
       "md5": "3144191e9be47421397335bc010ddcfb",
       "ota_version": "PYB110_11.A.48_0480_202611262122"
