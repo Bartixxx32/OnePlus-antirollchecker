@@ -9180,6 +9180,23 @@
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
+      "CPH2793_17.0.0.110(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "d9e30d9a6ffc784ef5aa19a719566cc0",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-21",
+        "last_checked": "2026-12-21",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
       "CPH2793_17.0.0.100(EX01)": {
         "arb": 0,
         "arb_detected": true,
@@ -9191,7 +9208,7 @@
         "is_incremental": false,
         "first_seen": "2026-12-13",
         "last_checked": "2026-12-13",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "IN"
@@ -14981,6 +14998,23 @@
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
+      "PYB110_17.0.2.302(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 4,
+        "minor": 0,
+        "md5": "1b344c1a13d36be8841e1303909b2c57",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-21",
+        "last_checked": "2026-12-21",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
       "PYB110_17.0.2.301(CN01)": {
         "arb": 0,
         "arb_detected": true,
@@ -14992,7 +15026,7 @@
         "is_incremental": false,
         "first_seen": "2026-12-02",
         "last_checked": "2026-12-02",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "CN"
