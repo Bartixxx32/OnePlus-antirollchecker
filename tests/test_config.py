@@ -47,6 +47,10 @@ class TestGetDisplayName:
     def test_find_x8_ultra(self):
         assert get_display_name("Find X8 Ultra") == "Oppo Find X8 Ultra"
 
+    def test_find_x9_ultra(self):
+        assert get_display_name("Find X9 Ultra") == "Oppo Find X9 Ultra"
+        assert get_display_name("Find X9 Ultra Satellite") == "Oppo Find X9 Ultra Satellite"
+
     def test_empty_string(self):
         assert get_display_name("") == "OnePlus "
 
@@ -72,6 +76,14 @@ class TestGetModelNumber:
 
     def test_find_n5_cn(self):
         assert get_model_number("Find N5", "CN") == "PKV110"
+
+    def test_find_x9_ultra_models(self):
+        assert get_model_number("Find X9 Ultra", "EU") == "CPH2841"
+        assert get_model_number("Find X9 Ultra", "MY") == "CPH2841"
+        assert get_model_number("Find X9 Ultra", "IN") == "CPH2841"
+        assert get_model_number("Find X9 Ultra", "JP") == "CPH2841"
+        assert get_model_number("Find X9 Ultra", "CN") == "PMA110"
+        assert get_model_number("Find X9 Ultra Satellite", "CN") == "PMA120"
 
     def test_new_devices(self):
         assert get_model_number("16", "CN") == "PYB110"
@@ -162,6 +174,7 @@ class TestRegionMapping:
         assert REGION_MAPPING["APC"] == "Asia Pacific"
         assert REGION_MAPPING["OCA"] == "Oceania"
         assert REGION_MAPPING["VISIBLE"] == "Visible USA"
+        assert REGION_MAPPING["JP"] == "Japan"
 
 
 class TestDeviceOrder:
@@ -216,6 +229,8 @@ class TestMappings:
         assert OOS_MAPPING["Find N5"] == "oppo_find_n5"
         assert OOS_MAPPING["Find X5 Pro"] == "oppo_find_x5_pro"
         assert OOS_MAPPING["Find X8 Ultra"] == "oppo_find_x8_ultra"
+        assert OOS_MAPPING["Find X9 Ultra"] == "oppo_find_x9_ultra"
+        assert OOS_MAPPING["Find X9 Ultra Satellite"] == "oppo_find_x9_ultra_satellite"
 
     def test_oos_mapping_pads(self):
         assert OOS_MAPPING["Pad 3"] == "oneplus_pad_3"
@@ -238,6 +253,7 @@ class TestMappings:
     def test_spring_mapping_oppo(self):
         assert SPRING_MAPPING["oppo_find_n5"] == "OPPO FIND N5"
         assert SPRING_MAPPING["oppo_find_x8_ultra"] == "OPPO FIND X8 ULTRA"
+        assert SPRING_MAPPING["oppo_find_x9_ultra"] == "OPPO FIND X9 ULTRA"
 
     def test_spring_mapping_nords(self):
         assert SPRING_MAPPING["oneplus_nord_6"] == "OP NORD 6"
