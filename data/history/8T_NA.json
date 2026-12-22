@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "version": "KB2005_11_H.26",
-      "arb": -1,
-      "major": 0,
-      "minor": 0,
-      "arb_detected": false,
-      "first_seen": "2026-11-09",
-      "last_checked": "2026-12-13",
-      "status": "archived",
-      "package_type": "incremental",
-      "md5": "87d85da1c6f67561034d2f712350a774",
-      "ota_version": "KB2005_11.H.26_3260_202409291636"
-    },
-    {
       "version": "KB2005_11_F.67",
       "arb": 0,
       "major": 0,
@@ -24,6 +11,19 @@
       "md5": "68134307caa39d9f0f07cbb107619dee",
       "package_type": "full",
       "seed_status": "not_found"
+    },
+    {
+      "version": "KB2005_11_H.26",
+      "arb": -1,
+      "major": 0,
+      "minor": 0,
+      "arb_detected": false,
+      "first_seen": "2026-11-09",
+      "last_checked": "2026-12-22",
+      "status": "archived",
+      "package_type": "incremental",
+      "md5": "87d85da1c6f67561034d2f712350a774",
+      "ota_version": "KB2005_11.H.26_3260_202409291636"
     }
   ],
   "device": "OnePlus 8T",
