@@ -5110,17 +5110,22 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "432c55b4412695cd14754bfad2399b98",
+        "md5": "56ca5964601ae9b8e30ed02dcae7462c",
         "ota_version": null,
         "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-12-18",
-        "last_checked": "2026-12-18",
+        "first_seen": "2026-12-22",
+        "last_checked": "2026-12-22",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
+          "EU",
           "GLO"
-        ]
+        ],
+        "md5_by_region": {
+          "EU": "56ca5964601ae9b8e30ed02dcae7462c",
+          "GLO": "432c55b4412695cd14754bfad2399b98"
+        }
       },
       "CPH2645_17.0.0.105(EX01)": {
         "arb": 1,
@@ -5133,7 +5138,7 @@
         "is_incremental": false,
         "first_seen": "2026-12-13",
         "last_checked": "2026-12-13",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "EU",
@@ -10013,7 +10018,7 @@
         "package_type": "incremental",
         "is_incremental": true,
         "first_seen": "2026-11-09",
-        "last_checked": "2026-12-13",
+        "last_checked": "2026-12-22",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
