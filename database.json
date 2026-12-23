@@ -3646,6 +3646,23 @@
     "expect_esim": true,
     "expect_barometer": false,
     "versions": {
+      "CPH2573_17.0.2.300(EX01)": {
+        "arb": 1,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "81a9de55fc9bc7ff1a3b3fe17fd1cc8f",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-23",
+        "last_checked": "2026-12-23",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
       "CPH2573_17.0.0.100(EX01)": {
         "arb": 1,
         "arb_detected": true,
@@ -3657,7 +3674,7 @@
         "is_incremental": false,
         "first_seen": "2026-11-11",
         "last_checked": "2026-12-13",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "IN"
@@ -9329,6 +9346,23 @@
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
+      "CPH2795_17.0.0.110(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "5976d407920a5b9837aeeb21beb2e986",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-23",
+        "last_checked": "2026-12-23",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "GLO"
+        ]
+      },
       "CPH2795_17.0.0.100(EX01)": {
         "arb": 0,
         "arb_detected": true,
@@ -9340,7 +9374,7 @@
         "is_incremental": false,
         "first_seen": "2026-12-13",
         "last_checked": "2026-12-13",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "GLO"
@@ -11474,6 +11508,23 @@
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
+      "PJD110_17.0.2.300(CN01)": {
+        "arb": 1,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "8664c3551edf633ec0560ff72fbb26e4",
+        "ota_version": null,
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-23",
+        "last_checked": "2026-12-23",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
       "PJD110_17.0.0.100(CN01)": {
         "arb": 1,
         "arb_detected": true,
@@ -11502,7 +11553,7 @@
         "is_incremental": false,
         "first_seen": "2026-08-25",
         "last_checked": "2026-08-25",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "CN"
