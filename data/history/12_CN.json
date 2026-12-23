@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "version": "PJD110_17.0.2.300(CN01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "status": "current",
+      "package_type": "full",
+      "md5": "8664c3551edf633ec0560ff72fbb26e4"
+    },
+    {
       "version": "PJD110_17.0.0.100(CN01)",
       "arb": 1,
       "major": 3,
@@ -20,7 +32,7 @@
       "minor": 0,
       "first_seen": "2026-08-25",
       "last_checked": "2026-08-25",
-      "status": "current",
+      "status": "archived",
       "md5": "ec2001b7d8e6b945308f152aa773a26b",
       "ota_version": "PJD110_11.F.57_2570_202608111410"
     },
