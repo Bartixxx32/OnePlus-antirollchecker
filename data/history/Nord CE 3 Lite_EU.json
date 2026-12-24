@@ -1,13 +1,25 @@
 {
   "history": [
     {
+      "version": "CPH2465_15.0.0.2200(EX01)",
+      "arb": -1,
+      "major": -1,
+      "minor": -1,
+      "arb_detected": false,
+      "first_seen": "2026-12-24",
+      "last_checked": "2026-12-24",
+      "status": "current",
+      "package_type": "full",
+      "md5": "cbbfd858f8d2c7e07cf0926e02538996"
+    },
+    {
       "version": "CPH2465_15.0.0.2000(EX01)",
       "arb": 0,
       "major": 0,
       "minor": 120,
       "first_seen": "2026-10-20",
       "last_checked": "2026-10-20",
-      "status": "current",
+      "status": "archived",
       "md5": "86dcd59c10bf860c11b7019e6a036cb9",
       "seed_status": "not_found"
     },
