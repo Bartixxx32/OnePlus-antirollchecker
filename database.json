@@ -5842,8 +5842,13 @@
         "status": "current",
         "is_hardcoded": false,
         "regions": [
-          "GLO"
-        ]
+          "GLO",
+          "EU"
+        ],
+        "md5_by_region": {
+          "GLO": "a3db0cf9bcd2102087d70bb35e88a35e",
+          "EU": "ead491fac4bbda37ac82e615da2e522f"
+        }
       },
       "CPH2653_17.0.1.202(EX01)": {
         "arb": 1,
