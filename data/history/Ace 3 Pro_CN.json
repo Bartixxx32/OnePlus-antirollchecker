@@ -7,11 +7,11 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-13",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "package_type": "full",
       "md5": "981bc64cd529498fe5eb0f7684fc3340",
-      "ota_version": "PJX110_11.F.11_3110_202611252004"
+      "ota_version": "PJX110_11.H.11_3110_202611252004"
     },
     {
       "version": "PJX110_16.0.5.1301(CN01)",

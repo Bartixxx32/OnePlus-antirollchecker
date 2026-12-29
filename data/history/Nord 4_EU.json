@@ -41,10 +41,11 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-05-20",
-      "last_checked": "2026-10-08",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "md5": "16accee17408f6ce7989bba97b0f5c27",
-      "ota_version": "CPH2663_11.F.15_2150_202605071353"
+      "ota_version": "CPH2663_11.F.15_2150_202605071353",
+      "package_type": "full"
     },
     {
       "version": "CPH2663_16.0.5.701(EX01)",

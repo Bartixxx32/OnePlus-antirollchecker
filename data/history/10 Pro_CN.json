@@ -6,10 +6,11 @@
       "major": 2,
       "minor": 0,
       "first_seen": "2026-06-16",
-      "last_checked": "2026-11-08",
+      "last_checked": "2026-12-29",
       "status": "current",
       "md5": "53e8751e9ce8ad0f1a1fafa289ee53ac",
-      "ota_version": "NE2210_11.J.94_4940_202606031902"
+      "ota_version": "NE2210_11.J.94_4940_202606031902",
+      "package_type": "full"
     },
     {
       "version": "NE2210_16.0.3.520(CN01)",

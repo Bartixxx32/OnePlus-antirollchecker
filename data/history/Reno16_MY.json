@@ -1,0 +1,47 @@
+{
+  "history": [
+    {
+      "version": "CPH2865_16.0.10.601(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "35166b522af2e29d2817121e790a1902",
+      "ota_version": "CPH2865_11.A.42_0420_202609082022"
+    },
+    {
+      "version": "CPH2865_17.0.1.200(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "5ce671f3dfa956b0291f76bc0dd48e42",
+      "ota_version": "CPH2865_11.A.26_1260_202611062154"
+    },
+    {
+      "version": "CPH2865_16.0.10.501(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "96bd287c5dff592fd26c4a18e220e4d5",
+      "ota_version": "CPH2865_11.A.39_0390_202608110100"
+    }
+  ],
+  "device": "Oppo Reno16",
+  "device_id": "Reno16",
+  "region": "MY",
+  "model": "CPH2865"
+}

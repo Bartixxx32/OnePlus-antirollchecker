@@ -1,0 +1,60 @@
+{
+  "history": [
+    {
+      "version": "OPD2514_16.0.9.401(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "84c801158a97be16fb32c5505e1374f5",
+      "ota_version": "OPD2514_11.A.32_0320_202606302053"
+    },
+    {
+      "version": "OPD2514_17.0.0.101(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "1a42931d3d061e229da1fff1cbd04fe6",
+      "ota_version": "OPD2514_11.C.08_1080_202610220019"
+    },
+    {
+      "version": "OPD2514_16.0.10.501(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "56fac9cb6aadebfb4104a7b2e7df6bcb",
+      "ota_version": "OPD2514_11.A.38_0380_202608042337"
+    },
+    {
+      "version": "OPD2514_17.0.1.200(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "8ed77817ce8152b73f8cd8c6b7251c62",
+      "ota_version": "OPD2514_11.C.09_1090_202611202013"
+    }
+  ],
+  "device": "OnePlus Pad 4",
+  "device_id": "Pad 4",
+  "region": "GLO",
+  "model": "OPD2514"
+}

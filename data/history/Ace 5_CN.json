@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "version": "PKG110_17.0.1.200(CN01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "6df731c2708774e305dae73f5a58fc7b",
+      "ota_version": "PKG110_11.H.35_3350_202612072310"
+    },
+    {
       "version": "PKG110_17.0.0.105(CN01)",
       "arb": 1,
       "major": 3,
@@ -62,10 +75,11 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-04-16",
-      "last_checked": "2026-05-19",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "md5": "7a161c112a315fcaf7bdb46442ad68c5",
-      "ota_version": "PKG110_11.F.35_2350_202604091348"
+      "ota_version": "PKG110_11.F.35_2350_202604091348",
+      "package_type": "full"
     },
     {
       "version": "PKG110_16.0.5.701(CN01)",

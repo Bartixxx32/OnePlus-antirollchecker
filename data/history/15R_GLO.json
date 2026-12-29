@@ -65,10 +65,11 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-07-23",
-      "last_checked": "2026-07-28",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "md5": "dec4a1753e117fb9fdff8a7cfd22eaa5",
-      "ota_version": "CPH2769_11.A.49_0490_202607102252"
+      "ota_version": "CPH2769_11.A.49_0490_202607102252",
+      "package_type": "full"
     },
     {
       "version": "CPH2769_16.0.8.300(EX01)",

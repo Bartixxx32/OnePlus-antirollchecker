@@ -52,10 +52,12 @@
       "major": 2,
       "minor": 0,
       "first_seen": "2026-04-01",
-      "last_checked": "2026-06-18",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "md5": "f08b3046c8ed7b7a6baf1e72d16d815f",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "package_type": "full",
+      "ota_version": "CPH2613_11.F.23_2230_202603231934"
     },
     {
       "version": "CPH2613_16.0.3.500(EX01)",

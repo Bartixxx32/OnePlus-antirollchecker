@@ -30,10 +30,11 @@
       "major": 2,
       "minor": 0,
       "first_seen": "2026-03-31",
-      "last_checked": "2026-11-08",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "md5": "adb64bb0101e46c2428c0387ba49060d",
-      "ota_version": "NE2213_11.J.93_4930_202603032238"
+      "ota_version": "NE2213_11.J.93_4930_202603032238",
+      "package_type": "full"
     },
     {
       "version": "NE2213_14.0.0.202(EX01)",

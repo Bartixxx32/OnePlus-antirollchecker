@@ -31,10 +31,11 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-10-23",
-      "last_checked": "2026-11-08",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "md5": "fbcae7dce301894b58311b1382ee70d4",
-      "ota_version": "CPH2573_11.F.58_2580_202610081610"
+      "ota_version": "CPH2573_11.F.58_2580_202610081610",
+      "package_type": "full"
     },
     {
       "version": "CPH2573_16.0.10.501(EX01)",

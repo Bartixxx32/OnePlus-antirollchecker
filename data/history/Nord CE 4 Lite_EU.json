@@ -2,16 +2,17 @@
   "history": [
     {
       "version": "CPH2621_16.0.5.1301(EX01)",
-      "arb": -1,
-      "major": -1,
-      "minor": -1,
-      "arb_detected": false,
+      "arb": 0,
+      "major": 0,
+      "minor": 120,
+      "arb_detected": true,
       "first_seen": "2026-11-14",
-      "last_checked": "2026-11-14",
+      "last_checked": "2026-12-29",
       "status": "current",
       "package_type": "full",
       "md5": "c57e6cf9f53efd7dd32b6cd2b93b4a39",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "CPH2621_11.F.85_2850_202610312027"
     },
     {
       "version": "CPH2621_16.0.5.1300(EX01)",

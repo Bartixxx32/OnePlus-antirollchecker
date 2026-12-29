@@ -1,0 +1,85 @@
+{
+  "history": [
+    {
+      "version": "OPD2514_17.0.1.200(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "96e0e4357c2a86a802e65f3d4d9862be",
+      "ota_version": "OPD2514_11.C.09_1090_202611202012"
+    },
+    {
+      "version": "OPD2514_17.0.0.101(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "b8340433b7186e3341183e8e9d04b8d6",
+      "ota_version": "OPD2514_11.C.08_1080_202610220018"
+    },
+    {
+      "version": "OPD2514_16.0.10.501(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "33a14d05e026fbf93410f1cf658944d6",
+      "ota_version": "OPD2514_11.A.38_0380_202608042336"
+    },
+    {
+      "version": "OPD2514_16.0.8.301(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "82ffdfeec01164192d5c294588889f03",
+      "ota_version": "OPD2514_11.A.30_0300_202605281603"
+    },
+    {
+      "version": "OPD2514_16.0.7.220(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "ota_version": "OPD2514_11.A.28_0280_202605151142"
+    },
+    {
+      "version": "OPD2514_16.0.9.401(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "f031de745c54d192a42b91a4141d209f",
+      "ota_version": "OPD2514_11.A.32_0320_202606302052"
+    }
+  ],
+  "device": "OnePlus Pad 4",
+  "device_id": "Pad 4",
+  "region": "IN",
+  "model": "OPD2514"
+}

@@ -120,10 +120,11 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-02-26",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "md5": "2f93175745bf530adfaf3f80e0b4945a",
-      "ota_version": "PJD110_11.F.36_2360_202511180124"
+      "ota_version": "PJD110_11.F.36_2360_202511180124",
+      "package_type": "full"
     },
     {
       "version": "PJD110_16.0.0.201(CN01)",

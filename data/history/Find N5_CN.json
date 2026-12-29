@@ -1,17 +1,30 @@
 {
   "history": [
     {
-      "version": "PKH110_17.0.1.200(CN01)",
+      "version": "PKH120_17.0.2.300(CN01)",
       "arb": 0,
       "major": 3,
       "minor": 0,
       "arb_detected": true,
-      "first_seen": "2026-12-13",
-      "last_checked": "2026-12-13",
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "package_type": "full",
-      "md5": "f9a508d05016090da132fafc0f864f77",
-      "ota_version": "PKH110_11.F.12_2120_202611071953"
+      "md5": "0cd16ea3a0f291a5dfaa7250cd69f0e7",
+      "ota_version": "PKH120_11.F.13_2130_202612080027"
+    },
+    {
+      "version": "PKH110_17.0.2.300(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "d23d8297aa95b2f153c3d29203fa754b",
+      "ota_version": "PKH110_11.F.13_2130_202612080026"
     },
     {
       "version": "PKH120_17.0.1.200(CN01)",
@@ -25,6 +38,19 @@
       "package_type": "full",
       "md5": "6c5ccc5006fc5db104cdfffc80ec55f1",
       "ota_version": "PKH120_11.F.12_2120_202611071952"
+    },
+    {
+      "version": "PKH110_17.0.1.200(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "f9a508d05016090da132fafc0f864f77",
+      "ota_version": "PKH110_11.F.12_2120_202611071953"
     },
     {
       "version": "PKH120_17.0.0.103(CN01)",
@@ -77,10 +103,11 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-11-08",
-      "last_checked": "2026-11-08",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "md5": "631ce46effd485ca83ffc38d274df0f4",
-      "ota_version": "PKH120_11.C.72_1720_202512062355"
+      "ota_version": "PKH120_11.C.72_1720_202512062355",
+      "package_type": "full"
     },
     {
       "version": "PKH120_16.0.10.501(CN01)",

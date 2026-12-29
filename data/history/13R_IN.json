@@ -53,10 +53,11 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-07-16",
-      "last_checked": "2026-08-24",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "md5": "8448ee0eb089a9a61c94391f021a1c3e",
-      "ota_version": "CPH2691_11.F.55_2550_202607141126"
+      "ota_version": "CPH2691_11.F.55_2550_202607141126",
+      "package_type": "full"
     },
     {
       "version": "CPH2691_16.0.8.300(EX01)",

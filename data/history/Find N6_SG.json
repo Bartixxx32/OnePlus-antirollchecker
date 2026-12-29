@@ -1,0 +1,34 @@
+{
+  "history": [
+    {
+      "version": "CPH2765_17.0.0.101(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "2bf200262d88b094d2fcf12872899c5c",
+      "ota_version": "CPH2765_11.A.23_1230_202610181524"
+    },
+    {
+      "version": "CPH2765_16.0.10.500(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "a837a9c58da76881f37802302e9fe020",
+      "ota_version": "CPH2765_11.A.40_0400_202608031322"
+    }
+  ],
+  "device": "Oppo Find N6",
+  "device_id": "Find N6",
+  "region": "SG",
+  "model": "CPH2765"
+}

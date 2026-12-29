@@ -41,10 +41,11 @@
       "major": 2,
       "minor": 0,
       "first_seen": "2026-03-18",
-      "last_checked": "2026-11-08",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "md5": "46f577fb0b2656d629b5993c3a7762e3",
-      "ota_version": "NE2211_11.J.93_4930_202603032239"
+      "ota_version": "NE2211_11.J.93_4930_202603032239",
+      "package_type": "full"
     },
     {
       "version": "NE2211_14.0.0.940(EX01)",

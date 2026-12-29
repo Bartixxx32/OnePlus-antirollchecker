@@ -53,10 +53,11 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-08-29",
-      "last_checked": "2026-10-08",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "md5": "efe722a4f9b1b185ea4996aa32494704",
-      "ota_version": "CPH2747_11.A.46_0460_202607312129"
+      "ota_version": "CPH2747_11.A.46_0460_202607312129",
+      "package_type": "full"
     },
     {
       "version": "CPH2747_16.0.9.400(EX01)",

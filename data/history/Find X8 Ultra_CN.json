@@ -1,17 +1,30 @@
 {
   "history": [
     {
-      "version": "PKJ110_17.0.1.201(CN01)",
+      "version": "PKJ110_17.0.2.300(CN01)",
       "arb": 0,
       "major": 3,
       "minor": 0,
       "arb_detected": true,
-      "first_seen": "2026-12-13",
-      "last_checked": "2026-12-13",
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "package_type": "full",
-      "md5": "5cb68a05e451b3a4b3d7f537b2ad97d0",
-      "ota_version": "PKJ110_11.F.30_2300_202611110048"
+      "md5": "9996f0675e9ab71230ddad86e29ce9a4",
+      "ota_version": "PKU110_11.F.31_2310_202612080032"
+    },
+    {
+      "version": "PKJ110_15.0.1.622(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "5d178867bdd6a4d9a246ea5cf5ce810e",
+      "ota_version": "PKU110_11.C.70_1700_202605302245"
     },
     {
       "version": "PKU110_17.0.1.201(CN01)",
@@ -25,6 +38,19 @@
       "package_type": "full",
       "md5": "3b131c9fe5efca5cfdb65e318ae48538",
       "ota_version": "PKU110_11.F.30_2300_202611110049"
+    },
+    {
+      "version": "PKJ110_17.0.1.201(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "5cb68a05e451b3a4b3d7f537b2ad97d0",
+      "ota_version": "PKJ110_11.F.30_2300_202611110048"
     },
     {
       "version": "PKU110_17.0.0.104(CN01)",
@@ -164,10 +190,11 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-11-08",
-      "last_checked": "2026-11-08",
+      "last_checked": "2026-12-29",
       "status": "archived",
-      "md5": "313ec4efe613405542a0f7ea407bd7c5",
-      "ota_version": "PKJ110_11.C.72_1720_202607071040"
+      "md5": "1c2187afca7c8df58488aacffe8c6ee4",
+      "ota_version": "PKU110_11.F.27_2270_202610072351",
+      "package_type": "full"
     },
     {
       "version": "PKJ110_16.0.9.400(CN01)",

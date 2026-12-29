@@ -43,10 +43,11 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-07-20",
-      "last_checked": "2026-09-09",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "md5": "de27a12f3d0894175dbe17a417c292ad",
-      "ota_version": "OPD2415_11.C.27_1270_202607101143"
+      "ota_version": "OPD2415_11.C.27_1270_202607101143",
+      "package_type": "full"
     },
     {
       "version": "OPD2415_16.0.7.200(EX01)",

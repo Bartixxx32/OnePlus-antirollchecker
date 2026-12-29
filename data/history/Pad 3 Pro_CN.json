@@ -1,0 +1,73 @@
+{
+  "history": [
+    {
+      "version": "OPD2513_17.0.2.300(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "2113a0a8e08ba95819376c3df4f1c77e",
+      "ota_version": "OPD2513_11.C.18_1180_202612051604"
+    },
+    {
+      "version": "OPD2513_16.0.9.402(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "f9530c5d529db1b467ac20fd1011e82c",
+      "ota_version": "OPD2513_11.A.33_0330_202607070032"
+    },
+    {
+      "version": "OPD2513_17.0.0.105(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "4fb23787f5d9141d21c95a1f0e327c5a",
+      "ota_version": "OPD2513_11.C.16_1160_202610062130"
+    },
+    {
+      "version": "OPD2513_16.0.10.500(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "4617f09f6bba39b5e0ced0d5e029a56c",
+      "ota_version": "OPD2513_11.A.36_0360_202608071148"
+    },
+    {
+      "version": "OPD2513_17.0.1.200(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "9b57386e6d1d092f32245c9082bf5627",
+      "ota_version": "OPD2513_11.C.17_1170_202611051230"
+    }
+  ],
+  "device": "OnePlus Pad 3 Pro",
+  "device_id": "Pad 3 Pro",
+  "region": "CN",
+  "model": "OPD2513"
+}

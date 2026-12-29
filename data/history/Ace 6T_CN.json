@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "version": "PLR110_17.0.2.300(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "18a70aee901acd1179ad7e9846b13f74",
+      "ota_version": "PLR110_11.C.14_1140_202612050034"
+    },
+    {
       "version": "PLR110_17.0.1.200(CN01)",
       "arb": 0,
       "major": 3,
@@ -41,10 +54,11 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-08-19",
-      "last_checked": "2026-08-19",
+      "last_checked": "2026-12-29",
       "status": "archived",
       "md5": "2ce9f884cfc5cc27611d4d59f168b887",
-      "ota_version": "PLR110_11.A.65_0650_202608071634"
+      "ota_version": "PLR110_11.A.65_0650_202608071634",
+      "package_type": "full"
     },
     {
       "version": "PLR110_16.0.9.400(CN01)",
