@@ -393,6 +393,29 @@
         "VN": "CPH2525VN"
       }
     },
+    "Find X9 Ultra": {
+      "name": "Oppo Find X9 Ultra",
+      "models": {
+        "EU": "CPH2841",
+        "IN": "CPH2841",
+        "MY": "CPH2841",
+        "ID": "CPH2841",
+        "SG": "CPH2841",
+        "TH": "CPH2841",
+        "TW": "CPH2841",
+        "VN": "CPH2841",
+        "MX": "CPH2841",
+        "APC": "CPH2841",
+        "JP": "CPH2841",
+        "CN": "PMA110"
+      }
+    },
+    "Find X9 Ultra Satellite": {
+      "name": "Oppo Find X9 Ultra Satellite",
+      "models": {
+        "CN": "PMA120"
+      }
+    },
     "Find X8 Ultra": {
       "name": "Oppo Find X8 Ultra",
       "models": {
@@ -481,6 +504,8 @@
     "Pad 2 Pro": "oneplus_pad2_pro",
     "Pad 3": "oneplus_pad_3",
     "Pad 2": "oneplus_pad_2",
+    "Find X9 Ultra": "oppo_find_x9_ultra",
+    "Find X9 Ultra Satellite": "oppo_find_x9_ultra_satellite",
     "Find X8 Ultra": "oppo_find_x8_ultra",
     "Find N5": "oppo_find_n5",
     "Find N3": "oppo_find_n3",
@@ -528,6 +553,8 @@
     "oneplus_ace_3_pro": "OP ACE 3 PRO",
     "oneplus_ace_3v": "OP ACE 3V",
     "oneplus_ace_3": "OP ACE 3",
+    "oppo_find_x9_ultra": "OPPO FIND X9 ULTRA",
+    "oppo_find_x9_ultra_satellite": "OPPO FIND X9 ULTRA",
     "oppo_find_x8_ultra": "OPPO FIND X8 ULTRA",
     "oppo_find_n5": "OPPO FIND N5",
     "oppo_find_x5_pro": "OPPO FIND X5 PRO",

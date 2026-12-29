@@ -68,7 +68,7 @@
   },
   "CPH2173": {
     "device_name": "Oppo Find X3 Pro",
-    "device_order": 54,
+    "device_order": 56,
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
@@ -100,7 +100,7 @@
   },
   "CPH2305": {
     "device_name": "Oppo Find X5 Pro",
-    "device_order": 52,
+    "device_order": 54,
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
@@ -263,7 +263,7 @@
   },
   "CPH2307": {
     "device_name": "Oppo Find X5",
-    "device_order": 53,
+    "device_order": 55,
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
@@ -1980,7 +1980,7 @@
   },
   "CPH2499": {
     "device_name": "Oppo Find N3",
-    "device_order": 51,
+    "device_order": 53,
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
@@ -6838,7 +6838,7 @@
   },
   "CPH2671": {
     "device_name": "Oppo Find N5",
-    "device_order": 50,
+    "device_order": 52,
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
@@ -9584,6 +9584,213 @@
       }
     }
   },
+  "CPH2841": {
+    "device_name": "Oppo Find X9 Ultra",
+    "device_order": 49,
+    "expect_esim": false,
+    "expect_barometer": false,
+    "versions": {
+      "CPH2841_17.0.2.300(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "46a0518357ebb41b617d087a572cc904",
+        "ota_version": "CPH2841_11.C.14_1140_202612060038",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "TH",
+          "IN",
+          "SG",
+          "VN",
+          "MY",
+          "JP",
+          "MX",
+          "EU",
+          "ID"
+        ],
+        "md5_by_region": {
+          "TH": "46a0518357ebb41b617d087a572cc904",
+          "IN": "71091514ff812f47fb8c47d3fb320a25",
+          "SG": "8f6b5abf2abd036e1b13238616d9f7f5",
+          "VN": "83d3fc461cc3b51fc0673fe178b61669",
+          "MY": "c8abab2ea4d09a97aa32f33f080c2ee0",
+          "JP": "3aabec5f833901def79c6395930c72cd",
+          "MX": "6be4426bbe82ac4972e0f5229d554948",
+          "EU": "53860ca3239b4198f4e9012cdbf2db2f",
+          "ID": "13382c9dd7a76300fd129d6251429ccf"
+        }
+      },
+      "CPH2841_17.0.1.200(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "28deb46ee4a6595437e48fc86c5e796c",
+        "ota_version": "CPH2841_11.C.12_1120_202611051008",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "IN",
+          "MY",
+          "MX",
+          "EU",
+          "TW",
+          "ID"
+        ],
+        "md5_by_region": {
+          "IN": "28deb46ee4a6595437e48fc86c5e796c",
+          "MY": "ffdba23f1f73cb22118b8c217ead1b86",
+          "MX": "e49552693f2d848a45e780d2842d77cf",
+          "EU": "890f941980a597ecc451a794fbaac331",
+          "TW": "461151bdb4f38d7a7a589fd05beff99b",
+          "ID": "28f332f7571ec71befaec56a00e12dde"
+        }
+      },
+      "CPH2841_17.0.0.101(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "022f3b8151f665c0a99b13a59a277dc8",
+        "ota_version": "CPH2841_11.A.10_1100_202610181148",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "TH",
+          "IN",
+          "SG",
+          "VN",
+          "MY",
+          "JP",
+          "EU",
+          "TW",
+          "ID"
+        ],
+        "md5_by_region": {
+          "TH": "022f3b8151f665c0a99b13a59a277dc8",
+          "IN": "d874504e16fd15001706adbf698d6074",
+          "SG": "a6f4522ea19b3277f34d848d0c98574f",
+          "VN": "f6981f731863229dc20c4cc844566274",
+          "MY": "887a88e018a55e1e4a03b5744f6500dd",
+          "JP": "584a184dd56f19c6ae8c53fc2dbbce73",
+          "EU": "d33103a5f652448953cf891bd6a54e26",
+          "TW": "6363d007487cd3cedf95510a85780fc1",
+          "ID": "204fd2644a48c9ae9d9fbacf22c1ba1b"
+        }
+      },
+      "CPH2841_16.0.10.500(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "025801b2ab0985cccec01b04704cfc47",
+        "ota_version": "CPH2841_11.A.63_0630_202607311128",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "TH",
+          "IN",
+          "SG",
+          "VN",
+          "MY",
+          "JP",
+          "MX",
+          "EU",
+          "TW",
+          "ID",
+          "APC"
+        ],
+        "md5_by_region": {
+          "TH": "025801b2ab0985cccec01b04704cfc47",
+          "IN": "3e164645de5ff6aa635ff9060cc8215d",
+          "SG": "226637711504856c0a4ffe167a30afb1",
+          "VN": "c775c579e4990e79f923cf2a9bf539ce",
+          "MY": "a6a7e553e8926beac0d93d7bf60070f4",
+          "JP": "feed4a742ac84167f4102731c8e00d53",
+          "MX": "ccb0f0db54dc2792d755c1f03938bff7",
+          "EU": "ef5a83b99984f69d193c1400e711779b",
+          "TW": "5eb9b43a2b9a723df2ab720493ef72ee",
+          "ID": "724f763b57631c6f6cb91c2fd499e440",
+          "APC": "46984d809bb946e82b800a087f339151"
+        }
+      },
+      "CPH2841_16.0.9.403(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "01a7ee7660a2504df3482899d9deed46",
+        "ota_version": "CPH2841_11.A.61_0610_202607061820",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "TH",
+          "IN",
+          "SG",
+          "VN",
+          "MY",
+          "JP",
+          "MX",
+          "EU",
+          "TW",
+          "ID",
+          "APC"
+        ],
+        "md5_by_region": {
+          "TH": "01a7ee7660a2504df3482899d9deed46",
+          "IN": "bbe7f6b84f3ab8372bc6491929174a76",
+          "SG": "966b8594d1596809cced4ff1736a77d7",
+          "VN": "bd828b126acd2f69fcec1c95d08b2a06",
+          "MY": "ca649e34a6cb0ea300a933df2e98b165",
+          "JP": "8d249e4c62e18550b9f36417c2cad567",
+          "MX": "0e54fbe3f72a168fcdae0c02f278d30d",
+          "EU": "9002847b43b65086e555ad6864d8ccd2",
+          "TW": "6419b5d734663320b1682d52b375781b",
+          "ID": "6245f37cf1427f0fbbf6e4b6ec1ab6f0",
+          "APC": "01cb7a5d8728b649a6bb01d687b98209"
+        }
+      },
+      "CPH2841_16.0.8.304(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "4ab505298c42908ab8c9c5d91aeb3635",
+        "ota_version": "CPH2841_11.A.53_0530_202606031013",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "EU"
+        ]
+      }
+    }
+  },
   "DE2117": {
     "device_name": "OnePlus Nord N200 5G",
     "device_order": 37,
@@ -11375,17 +11582,24 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "dcd71ffce0f9a8b5269e7a760c1fcab3",
+        "md5": "a78491e4744218444c629fedeb07fb1f",
         "ota_version": null,
         "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-12-16",
-        "last_checked": "2026-12-16",
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
-          "IN"
-        ]
+          "EU",
+          "IN",
+          "GLO"
+        ],
+        "md5_by_region": {
+          "EU": "a78491e4744218444c629fedeb07fb1f",
+          "IN": "dcd71ffce0f9a8b5269e7a760c1fcab3",
+          "GLO": "fee5572000845fdebcedc6b6f3c393fb"
+        }
       },
       "OPD2415_17.0.0.103(EX01)": {
         "arb": 1,
@@ -11398,7 +11612,7 @@
         "is_incremental": false,
         "first_seen": "2026-12-13",
         "last_checked": "2026-12-13",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "EU",
@@ -12723,7 +12937,7 @@
   },
   "PKJ110": {
     "device_name": "Oppo Find X8 Ultra",
-    "device_order": 49,
+    "device_order": 51,
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
@@ -13402,7 +13616,7 @@
   },
   "PKV110": {
     "device_name": "Oppo Find N5",
-    "device_order": 50,
+    "device_order": 52,
     "expect_esim": false,
     "expect_barometer": false,
     "versions": {
@@ -15140,6 +15354,226 @@
         "is_incremental": false,
         "first_seen": "2026-05-09",
         "last_checked": "2026-05-09",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      }
+    }
+  },
+  "PMA110": {
+    "device_name": "Oppo Find X9 Ultra",
+    "device_order": 49,
+    "expect_esim": false,
+    "expect_barometer": false,
+    "versions": {
+      "PMA110_17.0.2.300(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "452697bd3790ed070127fcf73afb1c45",
+        "ota_version": "PMA120_11.C.23_1230_202612022315",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PMA110_17.0.1.200(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "65fae734e6bb245c196b2a9aa84da43f",
+        "ota_version": "PMA110_11.C.23_1230_202612022314",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PMA110_17.0.0.106(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "253c41ac4d02bdebc3d1270c2b2a2667",
+        "ota_version": "PMA120_11.C.21_1210_202611040031",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PMA110_17.0.0.105(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "29ccb3c9ecd759718c6b59080647586f",
+        "ota_version": "PMA110_11.C.21_1210_202611040030",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PMA110_16.0.10.501(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "354435acdb140b6026aa4ce5e1acdbf0",
+        "ota_version": "PMA120_11.C.20_1200_202610051631",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PMA110_16.0.9.402(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "60f8c081f27fa6095879cfff90e7dbcf",
+        "ota_version": "PMA110_11.C.20_1200_202610051630",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      }
+    }
+  },
+  "PMA120": {
+    "device_name": "Oppo Find X9 Ultra Satellite",
+    "device_order": 50,
+    "expect_esim": false,
+    "expect_barometer": false,
+    "versions": {
+      "PMA120_17.0.2.300(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "452697bd3790ed070127fcf73afb1c45",
+        "ota_version": "PMA120_11.C.23_1230_202612022315",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PMA120_17.0.1.200(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "65fae734e6bb245c196b2a9aa84da43f",
+        "ota_version": "PMA110_11.C.23_1230_202612022314",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PMA120_17.0.0.106(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "253c41ac4d02bdebc3d1270c2b2a2667",
+        "ota_version": "PMA120_11.C.21_1210_202611040031",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PMA120_17.0.0.105(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "29ccb3c9ecd759718c6b59080647586f",
+        "ota_version": "PMA110_11.C.21_1210_202611040030",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PMA120_16.0.10.501(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "354435acdb140b6026aa4ce5e1acdbf0",
+        "ota_version": "PMA120_11.C.20_1200_202610051631",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PMA120_16.0.9.402(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "60f8c081f27fa6095879cfff90e7dbcf",
+        "ota_version": "PMA110_11.C.20_1200_202610051630",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
