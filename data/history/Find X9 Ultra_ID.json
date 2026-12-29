@@ -1,0 +1,73 @@
+{
+  "history": [
+    {
+      "version": "CPH2841_17.0.2.300(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "13382c9dd7a76300fd129d6251429ccf",
+      "ota_version": "CPH2841_11.C.14_1140_202612060038"
+    },
+    {
+      "version": "CPH2841_17.0.1.200(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "28f332f7571ec71befaec56a00e12dde",
+      "ota_version": "CPH2841_11.C.12_1120_202611051008"
+    },
+    {
+      "version": "CPH2841_17.0.0.101(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "204fd2644a48c9ae9d9fbacf22c1ba1b",
+      "ota_version": "CPH2841_11.C.10_1100_202610181148"
+    },
+    {
+      "version": "CPH2841_16.0.10.500(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "724f763b57631c6f6cb91c2fd499e440",
+      "ota_version": "CPH2841_11.A.63_0630_202607311128"
+    },
+    {
+      "version": "CPH2841_16.0.9.403(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "6245f37cf1427f0fbbf6e4b6ec1ab6f0",
+      "ota_version": "CPH2841_11.A.61_0610_202607061820"
+    }
+  ],
+  "device": "Oppo Find X9 Ultra",
+  "device_id": "Find X9 Ultra",
+  "region": "ID",
+  "model": "CPH2841"
+}

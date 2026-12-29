@@ -1,0 +1,73 @@
+{
+  "history": [
+    {
+      "version": "CPH2841_17.0.1.200(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "890f941980a597ecc451a794fbaac331",
+      "ota_version": "CPH2841_11.C.12_1120_202611051006"
+    },
+    {
+      "version": "CPH2841_17.0.0.101(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "d33103a5f652448953cf891bd6a54e26",
+      "ota_version": "CPH2841_11.A.10_1100_202610181149"
+    },
+    {
+      "version": "CPH2841_16.0.9.403(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "9002847b43b65086e555ad6864d8ccd2",
+      "ota_version": "CPH2841_11.A.61_0610_202607061821"
+    },
+    {
+      "version": "CPH2841_16.0.8.304(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "4ab505298c42908ab8c9c5d91aeb3635",
+      "ota_version": "CPH2841_11.A.53_0530_202606031013"
+    },
+    {
+      "version": "CPH2841_16.0.10.500(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "ef5a83b99984f69d193c1400e711779b",
+      "ota_version": "CPH2841_11.A.63_0630_202607311129"
+    }
+  ],
+  "device": "Oppo Find X9 Ultra",
+  "device_id": "Find X9 Ultra",
+  "region": "EU",
+  "model": "CPH2841"
+}
