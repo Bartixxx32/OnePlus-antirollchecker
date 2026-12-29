@@ -1,4 +1,7 @@
+import json
+
 from generate_backfill_matrix import (
+    filter_checked_entries,
     parse_max_versions,
     select_versions,
     split_into_shards,
@@ -62,3 +65,21 @@ class TestSplitIntoShards:
         items = ["a", "b", "c"]
 
         assert split_into_shards(items, 1) == [items]
+
+
+class TestFilterCheckedEntries:
+    def test_drops_checked_keeps_missing_and_unknown(self, tmp_path):
+        (tmp_path / "13_IN.json").write_text(json.dumps({"history": [
+            {"version": "v2", "arb": 1},
+            {"version": "v1", "arb": -1},
+        ]}))
+        entries = [
+            {"device": "13", "variant": "IN", "version": "v3"},
+            {"device": "13", "variant": "IN", "version": "v2"},
+            {"device": "13", "variant": "IN", "version": "v1"},
+            {"device": "13", "variant": "EU", "version": "v2"},
+        ]
+
+        kept = filter_checked_entries(entries, history_dir=str(tmp_path))
+
+        assert [e["version"] for e in kept] == ["v3", "v1", "v2"]

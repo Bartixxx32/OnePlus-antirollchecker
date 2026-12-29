@@ -239,7 +239,8 @@ class TestNaMatrixEntries:
         )
 
         entries = build_backfill_entries(
-            target_device="13", target_variant="", max_versions=10, session=object()
+            target_device="13", target_variant="", max_versions=10,
+            session=object(), skip_checked=False,
         )
 
         assert [entry["source"] for entry in entries] == ["ou_url", "springer"]

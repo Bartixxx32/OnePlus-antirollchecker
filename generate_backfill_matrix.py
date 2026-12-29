@@ -39,9 +39,48 @@ def split_into_shards(items, shard_count=8):
     return [items[i::shard_count] for i in range(shard_count)]
 
 
+HISTORY_DIR = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), "data", "history"
+)
+
+
+def load_checked_versions(device_id, region, history_dir=HISTORY_DIR):
+    """Versions already in history with a known ARB index for a variant."""
+    path = os.path.join(history_dir, f"{device_id}_{region}.json")
+    try:
+        with open(path) as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return set()
+    checked = set()
+    for entry in data.get("history", []):
+        arb = entry.get("arb")
+        if entry.get("version") and isinstance(arb, int) and arb >= 0:
+            checked.add(entry["version"])
+    return checked
+
+
+def filter_checked_entries(entries, history_dir=HISTORY_DIR):
+    """Drop entries whose version is already checked in history.
+
+    A rerun of failed jobs would reuse the original commit, so a
+    fresh all-versions dispatch must generate only the missing
+    versions instead of redoing every successful job.
+    """
+    cache = {}
+    kept = []
+    for entry in entries:
+        key = (entry["device"], entry["variant"])
+        if key not in cache:
+            cache[key] = load_checked_versions(*key, history_dir=history_dir)
+        if entry["version"] not in cache[key]:
+            kept.append(entry)
+    return kept
+
+
 def build_backfill_entries(
     target_device="", target_variant="", max_versions=DEFAULT_MAX_VERSIONS,
-    session=None,
+    session=None, skip_checked=True,
 ):
     """Build the list of backfill jobs without touching GitHub Actions."""
     include_list = []
@@ -100,6 +139,13 @@ def build_backfill_entries(
                     "source": "springer",
                 })
 
+    if skip_checked:
+        before = len(include_list)
+        include_list = filter_checked_entries(include_list)
+        print(
+            f"Skipping {before - len(include_list)} version(s) "
+            "already checked in history"
+        )
     return include_list
 
 
@@ -110,12 +156,17 @@ def generate_backfill_matrix():
         os.environ.get("MAX_VERSIONS", str(DEFAULT_MAX_VERSIONS))
     )
 
+    force_recheck = os.environ.get(
+        "FORCE_RECHECK", ""
+    ).strip().lower() in ("1", "true", "yes")
+
     print(f"Max versions per region: {'all' if max_versions is None else max_versions}")
 
     include_list = build_backfill_entries(
         target_device=target_device,
         target_variant=target_variant,
         max_versions=max_versions,
+        skip_checked=not force_recheck,
     )
 
     # Split into shards so no single GitHub Actions matrix exceeds the

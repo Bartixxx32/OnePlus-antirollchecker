@@ -64,6 +64,7 @@ jobs:
           TARGET_DEVICE: ${{ inputs.device }}
           TARGET_VARIANT: ${{ inputs.variant }}
           MAX_VERSIONS: ${{ inputs.max_versions }}
+          FORCE_RECHECK: ${{ inputs.force_recheck }}
         run: |
           # Filter logic can be added to generate_backfill_matrix.py based on inputs if needed
           python3 generate_backfill_matrix.py
