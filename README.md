@@ -1992,8 +1992,8 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Asia Pacific | CPH2525 | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>c113501f1bbd9ad9e8099728aab000c0</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 | Oceania | CPH2525OCA | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>6032a687aed2e8eda721bb58f13ac626</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 | Saudi Arabia | CPH2525SA | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>ebac589ae3ea435b59eaf336293bc633</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
-| Philippines | CPH2525PH | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>48649307f9012448b291dd003ed2b0b2</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 | Middle East | CPH2525MEA | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>71c1c22334536ad3e63d20d7ffece5a8</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Philippines | CPH2525PH | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>48649307f9012448b291dd003ed2b0b2</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Singapore History</b> (click to expand)</summary>
@@ -2102,18 +2102,6 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 </details>
 
 <details>
-<summary>📜 <b>Philippines History</b> (click to expand)</summary>
-
-| Firmware Version | ARB | OEM Version | Last Seen | Safe |
-|:---|:---|:---|:---|:---|
-| CPH2525_15.0.0.1901(EX01)<br><details><summary>MD5</summary><code>9fdc262d0e71288ea7ac1d1aefb40125</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-28 | ✅ Safe |
-| CPH2525_15.0.0.1801(EX01)<br><details><summary>MD5</summary><code>0ebdf90eae9d86caa8d112ba68565ed1</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-01 | ✅ Safe |
-| CPH2525_15.0.0.1603(EX01)<br><details><summary>MD5</summary><code>8b682eb6bda3ae1adb3a75bbe4cea3ee</code></details> | 0 | Major: 0, Minor: 120 | 2026-05-25 | ✅ Safe |
-| CPH2525_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>1f6e08b4926652d580b2fce0839b95f4</code></details> | 0 | Major: 0, Minor: 120 | 2026-03-25 | ✅ Safe |
-
-</details>
-
-<details>
 <summary>📜 <b>Middle East History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
@@ -2122,6 +2110,18 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | CPH2525_15.0.0.1801(EX01)<br><details><summary>MD5</summary><code>d6c541a6a7cbc905257da9f2c89370bf</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-15 | ✅ Safe |
 | CPH2525_15.0.0.1603(EX01)<br><details><summary>MD5</summary><code>ae1e910b70f736368c2aec048b8f1d99</code></details> | 0 | Major: 0, Minor: 120 | 2026-05-28 | ✅ Safe |
 | CPH2525_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>d75e6df459ee8ed050e99e143a9ffe1c</code></details> | 0 | Major: 0, Minor: 120 | 2026-03-27 | ✅ Safe |
+
+</details>
+
+<details>
+<summary>📜 <b>Philippines History</b> (click to expand)</summary>
+
+| Firmware Version | ARB | OEM Version | Last Seen | Safe |
+|:---|:---|:---|:---|:---|
+| CPH2525_15.0.0.1901(EX01)<br><details><summary>MD5</summary><code>9fdc262d0e71288ea7ac1d1aefb40125</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-28 | ✅ Safe |
+| CPH2525_15.0.0.1801(EX01)<br><details><summary>MD5</summary><code>0ebdf90eae9d86caa8d112ba68565ed1</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-01 | ✅ Safe |
+| CPH2525_15.0.0.1603(EX01)<br><details><summary>MD5</summary><code>8b682eb6bda3ae1adb3a75bbe4cea3ee</code></details> | 0 | Major: 0, Minor: 120 | 2026-05-25 | ✅ Safe |
+| CPH2525_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>1f6e08b4926652d580b2fce0839b95f4</code></details> | 0 | Major: 0, Minor: 120 | 2026-03-25 | ✅ Safe |
 
 </details>
 
@@ -2285,6 +2285,29 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | PMA110_17.0.0.105(CN01)<br><details><summary>MD5</summary><code>29ccb3c9ecd759718c6b59080647586f</code></details><br><details><summary>OTA Seed</summary><code>PMA110_11.C.21_1210_202611040030</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
 | PMA110_16.0.10.501(CN01)<br><details><summary>MD5</summary><code>354435acdb140b6026aa4ce5e1acdbf0</code></details><br><details><summary>OTA Seed</summary><code>PMA120_11.C.20_1200_202610051631</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
 | PMA110_16.0.9.402(CN01)<br><details><summary>MD5</summary><code>60f8c081f27fa6095879cfff90e7dbcf</code></details><br><details><summary>OTA Seed</summary><code>PMA110_11.C.20_1200_202610051630</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
+
+</details>
+
+
+---
+
+### Oppo Find X9 Ultra Satellite
+
+| Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
+|:---|:---|:---|:---|:---|:---|:---|
+| China | PMA120 | PMA120_17.0.0.106(CN01)<br><details><summary>MD5</summary><code>253c41ac4d02bdebc3d1270c2b2a2667</code></details><br><details><summary>OTA Seed</summary><code>PMA120_11.C.21_1210_202611040031</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
+
+<details>
+<summary>📜 <b>China History</b> (click to expand)</summary>
+
+| Firmware Version | ARB | OEM Version | Last Seen | Safe |
+|:---|:---|:---|:---|:---|
+| PMA120_17.0.2.300(CN01)<br><details><summary>MD5</summary><code>452697bd3790ed070127fcf73afb1c45</code></details><br><details><summary>OTA Seed</summary><code>PMA120_11.C.23_1230_202612022315</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
+| PMA120_17.0.1.200(CN01)<br><details><summary>MD5</summary><code>65fae734e6bb245c196b2a9aa84da43f</code></details><br><details><summary>OTA Seed</summary><code>PMA110_11.C.23_1230_202612022314</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
+| PMA120_17.0.0.106(CN01)<br><details><summary>MD5</summary><code>253c41ac4d02bdebc3d1270c2b2a2667</code></details><br><details><summary>OTA Seed</summary><code>PMA120_11.C.21_1210_202611040031</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
+| PMA120_17.0.0.105(CN01)<br><details><summary>MD5</summary><code>29ccb3c9ecd759718c6b59080647586f</code></details><br><details><summary>OTA Seed</summary><code>PMA110_11.C.21_1210_202611040030</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
+| PMA120_16.0.10.501(CN01)<br><details><summary>MD5</summary><code>354435acdb140b6026aa4ce5e1acdbf0</code></details><br><details><summary>OTA Seed</summary><code>PMA120_11.C.20_1200_202610051631</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
+| PMA120_16.0.9.402(CN01)<br><details><summary>MD5</summary><code>60f8c081f27fa6095879cfff90e7dbcf</code></details><br><details><summary>OTA Seed</summary><code>PMA110_11.C.20_1200_202610051630</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
 
 </details>
 
@@ -2735,4 +2758,4 @@ Prefer a native mobile experience? We have an official Android app on F-Droid! C
 > **Important:** The bot **only** works within this group to prevent spam and ensure availability. DM checks are disabled.
 
 ---
-*Last updated: 2026-12-29 01:25 UTC*
+*Last updated: 2026-12-29 01:27 UTC*
