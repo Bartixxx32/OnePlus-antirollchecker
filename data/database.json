@@ -14229,6 +14229,23 @@
           "CN"
         ]
       },
+      "PKG110_15.0.0.850(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "674ca2648adfc246d6da3a463c85d351",
+        "ota_version": "PKG110_11.A.62_0620_202508062102",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
       "PKG110_15.0.0.840(CN01)": {
         "arb": 0,
         "arb_detected": true,

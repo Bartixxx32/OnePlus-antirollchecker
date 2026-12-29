@@ -1825,6 +1825,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | PKG110_16.0.1.302(CN01)<br><details><summary>MD5</summary><code>26661ccd5c07e13f010623e83abfdfc5</code></details><br><details><summary>OTA Seed</summary><code>PKG110_11.F.30_2300_202511251710</code></details> | 0 | Major: 3, Minor: 0 | 2026-04-20 | ✅ Safe |
 | PKG110_16.0.0.205(CN01)<br><details><summary>MD5</summary><code>7a84ff899a56dec114c8bf3b61016208</code></details><br><details><summary>OTA Seed</summary><code>PKG110_11.A.63_0630_202509012252</code></details> | 0 | Major: 3, Minor: 0 | 2026-03-10 | ✅ Safe |
 | PKG110_15.0.0.860(CN01)<br><details><summary>MD5</summary><code>f1dc5639c3965964bdd99e4f18550857</code></details><br><details><summary>OTA Seed</summary><code>PKG110_11.A.63_0630_202509012252</code></details> | 0 | Major: 3, Minor: 0 | 2026-03-18 | ✅ Safe |
+| PKG110_15.0.0.850(CN01)<br><details><summary>MD5</summary><code>674ca2648adfc246d6da3a463c85d351</code></details><br><details><summary>OTA Seed</summary><code>PKG110_11.A.62_0620_202508062102</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
 | PKG110_15.0.0.840(CN01)<br><details><summary>MD5</summary><code>76bf3492b65224f2616a016502dd00a1</code></details><br><details><summary>OTA Seed</summary><code>PKG110_11.A.60_0600_202507072320</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
 
 </details>
@@ -3139,4 +3140,4 @@ Prefer a native mobile experience? We have an official Android app on F-Droid! C
 > **Important:** The bot **only** works within this group to prevent spam and ensure availability. DM checks are disabled.
 
 ---
-*Last updated: 2026-12-29 17:13 UTC*
+*Last updated: 2026-12-29 17:50 UTC*

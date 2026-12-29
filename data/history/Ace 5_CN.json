@@ -14,6 +14,19 @@
       "ota_version": "PKG110_11.H.35_3350_202612072310"
     },
     {
+      "version": "PKG110_15.0.0.850(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "674ca2648adfc246d6da3a463c85d351",
+      "ota_version": "PKG110_11.A.62_0620_202508062102"
+    },
+    {
       "version": "PKG110_15.0.0.840(CN01)",
       "arb": 0,
       "major": 3,
