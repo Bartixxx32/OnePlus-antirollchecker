@@ -14,6 +14,19 @@
       "ota_version": "PKH120_11.F.13_2130_202612080027"
     },
     {
+      "version": "PKH120_15.0.1.860(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "c1a2fe4344127fbc641d768ee7cc536a",
+      "ota_version": "PKH120_11.A.62_0620_202508222105"
+    },
+    {
       "version": "PKH110_17.0.2.300(CN01)",
       "arb": 0,
       "major": 3,

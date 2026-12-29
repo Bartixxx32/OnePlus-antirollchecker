@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "version": "PKR110_15.0.0.861(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "daf2fd211b52eee54d34f9c8f3b818be",
+      "ota_version": "PKR110_11.A.41_0410_202508131716"
+    },
+    {
       "version": "PKR110_17.0.0.102(CN01)",
       "arb": 0,
       "major": 3,

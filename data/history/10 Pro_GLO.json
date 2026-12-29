@@ -1,6 +1,30 @@
 {
   "history": [
     {
+      "version": "NE2213_11_A.17",
+      "arb": 0,
+      "major": 2,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "ota_version": "NE2213_11.A.17_0170_202209131500"
+    },
+    {
+      "version": "NE2213_11_C.26",
+      "arb": 0,
+      "major": 2,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "ota_version": "NE2213_11.A.26_1260_202301101950"
+    },
+    {
       "version": "NE2213_14.0.0.500(EX01)",
       "arb": 0,
       "major": 2,
