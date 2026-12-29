@@ -144,3 +144,19 @@ class TestParseSpringerPackageDetails:
             "md5": None,
             "ota_version": None,
         }
+
+
+def test_filter_versions_by_model_splits_sibling_models():
+    from fetch_firmware import filter_versions_by_model
+    versions = ["PMA120_17.0.2.300(CN01)", "PMA110_17.0.2.300(CN01)",
+                "PMA120_17.0.1.200(CN01)", "PMA110_17.0.1.200(CN01)"]
+    assert filter_versions_by_model(versions, "Find X9 Ultra", "CN") == [
+        "PMA110_17.0.2.300(CN01)", "PMA110_17.0.1.200(CN01)"]
+    assert filter_versions_by_model(versions, "Find X9 Ultra Satellite", "CN") == [
+        "PMA120_17.0.2.300(CN01)", "PMA120_17.0.1.200(CN01)"]
+
+
+def test_filter_versions_by_model_keeps_unprefixed_listings():
+    from fetch_firmware import filter_versions_by_model
+    versions = ["17.0.2.300(EX01)", "17.0.1.200(EX01)"]
+    assert filter_versions_by_model(versions, "Find X9 Ultra", "EU") == versions

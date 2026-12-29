@@ -9,7 +9,7 @@ import re
 import time
 from urllib.parse import urljoin
 from bs4 import BeautifulSoup
-from config import SPRINGER_API_URL, OOS_API_URL, USER_AGENT, SPRING_MAPPING, OOS_MAPPING
+from config import SPRINGER_API_URL, OOS_API_URL, USER_AGENT, SPRING_MAPPING, OOS_MAPPING, DEVICE_METADATA
 from ou_history import OU_NA_DEVICE_IDS, get_latest_package
 
 # Configure logging
@@ -158,8 +158,25 @@ def get_springer_versions(device_id: str, region: str, session=None) -> list:
     if region not in devices_data[device_name]:
         logger.error(f"Region {region} not found for {device_name}")
         return None
-        
-    return devices_data[device_name][region], device_name
+
+    versions = devices_data[device_name][region]
+    return filter_versions_by_model(versions, device_id, region), device_name
+
+
+def filter_versions_by_model(versions, device_id, region):
+    """Keep only versions for this device's model in the region.
+
+    Springer sometimes mixes sibling models in one listing (e.g. Find X9
+    Ultra CN contains both PMA110 and Satellite PMA120 builds). When the
+    version strings carry a model prefix, drop the other model's builds.
+    Listings without model prefixes are returned unchanged.
+    """
+    model = DEVICE_METADATA.get(device_id, {}).get("models", {}).get(region)
+    if not model:
+        return versions
+    prefix = f"{model}_"
+    filtered = [v for v in versions if str(v).startswith(prefix)]
+    return filtered if filtered else versions
 
 def resolve_springer_package_url(soup, session, headers):
     """

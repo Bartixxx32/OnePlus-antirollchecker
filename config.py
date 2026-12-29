@@ -610,6 +610,8 @@ SPRING_MAPPING = {
 
     # Oppo
     "oppo_find_x9_ultra": "OPPO FIND X9 ULTRA",
+    # Satellite shares the Springer listing; versions are filtered by model (PMA120)
+    "oppo_find_x9_ultra_satellite": "OPPO FIND X9 ULTRA",
     "oppo_find_x8_ultra": "OPPO FIND X8 ULTRA",
     "oppo_find_n5": "OPPO FIND N5",
     "oppo_find_x5_pro": "OPPO FIND X5 PRO",
