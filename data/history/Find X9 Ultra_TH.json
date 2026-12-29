@@ -1,17 +1,16 @@
 {
   "history": [
     {
-      "version": "CPH2841_16.0.10.500(EX01)",
+      "version": "CPH2841_17.0.2.300(EX01)",
       "arb": 0,
       "major": 3,
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-29",
       "last_checked": "2026-12-29",
-      "status": "archived",
+      "status": "current",
       "package_type": "full",
-      "md5": "025801b2ab0985cccec01b04704cfc47",
-      "ota_version": "CPH2841_11.A.63_0630_202607311128"
+      "md5": "46a0518357ebb41b617d087a572cc904"
     },
     {
       "version": "CPH2841_17.0.0.101(EX01)",
@@ -38,6 +37,19 @@
       "package_type": "full",
       "md5": "01a7ee7660a2504df3482899d9deed46",
       "ota_version": "CPH2841_11.A.61_0610_202607061820"
+    },
+    {
+      "version": "CPH2841_16.0.10.500(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "025801b2ab0985cccec01b04704cfc47",
+      "ota_version": "CPH2841_11.A.63_0630_202607311128"
     }
   ],
   "device": "Oppo Find X9 Ultra",

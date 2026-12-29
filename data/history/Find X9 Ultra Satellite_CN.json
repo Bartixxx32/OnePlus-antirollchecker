@@ -1,7 +1,7 @@
 {
   "history": [
     {
-      "version": "PMA120_17.0.0.106(CN01)",
+      "version": "PMA120_17.0.2.300(CN01)",
       "arb": 0,
       "major": 3,
       "minor": 0,
@@ -10,8 +10,8 @@
       "last_checked": "2026-12-29",
       "status": "archived",
       "package_type": "full",
-      "md5": "253c41ac4d02bdebc3d1270c2b2a2667",
-      "ota_version": "PMA120_11.C.21_1210_202611040031"
+      "md5": "452697bd3790ed070127fcf73afb1c45",
+      "ota_version": "PMA120_11.C.23_1230_202612022315"
     },
     {
       "version": "PMA120_17.0.1.200(CN01)",
@@ -27,7 +27,7 @@
       "ota_version": "PMA110_11.C.23_1230_202612022314"
     },
     {
-      "version": "PMA120_17.0.2.300(CN01)",
+      "version": "PMA120_17.0.0.106(CN01)",
       "arb": 0,
       "major": 3,
       "minor": 0,
@@ -36,8 +36,8 @@
       "last_checked": "2026-12-29",
       "status": "archived",
       "package_type": "full",
-      "md5": "452697bd3790ed070127fcf73afb1c45",
-      "ota_version": "PMA120_11.C.23_1230_202612022315"
+      "md5": "253c41ac4d02bdebc3d1270c2b2a2667",
+      "ota_version": "PMA120_11.C.21_1210_202611040031"
     },
     {
       "version": "PMA120_17.0.0.105(CN01)",
@@ -53,19 +53,6 @@
       "ota_version": "PMA110_11.C.21_1210_202611040030"
     },
     {
-      "version": "PMA120_16.0.10.501(CN01)",
-      "arb": 0,
-      "major": 3,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-12-29",
-      "last_checked": "2026-12-29",
-      "status": "archived",
-      "package_type": "full",
-      "md5": "354435acdb140b6026aa4ce5e1acdbf0",
-      "ota_version": "PMA120_11.C.20_1200_202610051631"
-    },
-    {
       "version": "PMA120_16.0.9.402(CN01)",
       "arb": 0,
       "major": 3,
@@ -77,6 +64,19 @@
       "package_type": "full",
       "md5": "60f8c081f27fa6095879cfff90e7dbcf",
       "ota_version": "PMA110_11.C.20_1200_202610051630"
+    },
+    {
+      "version": "PMA120_16.0.10.501(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "354435acdb140b6026aa4ce5e1acdbf0",
+      "ota_version": "PMA120_11.C.20_1200_202610051631"
     }
   ],
   "device": "Oppo Find X9 Ultra Satellite",

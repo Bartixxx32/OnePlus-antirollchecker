@@ -1,6 +1,18 @@
 {
   "history": [
     {
+      "version": "CPH2841_17.0.2.300(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "current",
+      "package_type": "full",
+      "md5": "53860ca3239b4198f4e9012cdbf2db2f"
+    },
+    {
       "version": "CPH2841_17.0.1.200(EX01)",
       "arb": 0,
       "major": 3,
