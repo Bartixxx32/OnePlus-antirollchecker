@@ -34,7 +34,8 @@ REGION_MAPPING = {
     'VISIBLE': 'Visible USA',
     'TH': 'Thailand',
     'PH': 'Philippines',
-    'MEA': 'Middle East'
+    'MEA': 'Middle East',
+    'JP': 'Japan'
 }
 
 # Type definitions
@@ -84,6 +85,7 @@ DEVICE_ORDER = [
     
     # Oppo
     "Reno10 Pro",
+    "Find X9 Ultra", "Find X9 Ultra Satellite",
     "Find X8 Ultra", "Find N5", "Find N3", "Find X5 Pro", "Find X5", "Find X3 Pro"
 ]
 
@@ -499,6 +501,29 @@ DEVICE_METADATA: Dict[str, DeviceMeta] = {
         },
     },
 
+    "Find X9 Ultra": {
+        "name": "Oppo Find X9 Ultra",
+        "models": {
+            "EU": "CPH2841",
+            "IN": "CPH2841",
+            "MY": "CPH2841",
+            "ID": "CPH2841",
+            "SG": "CPH2841",
+            "TH": "CPH2841",
+            "TW": "CPH2841",
+            "VN": "CPH2841",
+            "MX": "CPH2841",
+            "APC": "CPH2841",
+            "JP": "CPH2841",
+            "CN": "PMA110"
+        },
+    },
+    "Find X9 Ultra Satellite": {
+        "name": "Oppo Find X9 Ultra Satellite",
+        "models": {
+            "CN": "PMA120"
+        },
+    },
     "Find X8 Ultra": {
         "name": "Oppo Find X8 Ultra",
         "models": {
@@ -584,6 +609,7 @@ SPRING_MAPPING = {
     "oneplus_ace_3": "OP ACE 3",
 
     # Oppo
+    "oppo_find_x9_ultra": "OPPO FIND X9 ULTRA",
     "oppo_find_x8_ultra": "OPPO FIND X8 ULTRA",
     "oppo_find_n5": "OPPO FIND N5",
     "oppo_find_x5_pro": "OPPO FIND X5 PRO",
@@ -647,6 +673,8 @@ OOS_MAPPING = {
     "Pad 3": "oneplus_pad_3",
     "Pad 2": "oneplus_pad_2",
     # Oppo
+    "Find X9 Ultra": "oppo_find_x9_ultra",
+    "Find X9 Ultra Satellite": "oppo_find_x9_ultra_satellite",
     "Find X8 Ultra": "oppo_find_x8_ultra",
     "Find N5": "oppo_find_n5",
     "Find N3": "oppo_find_n3",
