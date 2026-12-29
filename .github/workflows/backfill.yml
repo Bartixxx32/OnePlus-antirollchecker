@@ -34,6 +34,10 @@ jobs:
       matrix_2: ${{ steps.set-matrix.outputs.matrix_2 }}
       matrix_3: ${{ steps.set-matrix.outputs.matrix_3 }}
       matrix_4: ${{ steps.set-matrix.outputs.matrix_4 }}
+      matrix_5: ${{ steps.set-matrix.outputs.matrix_5 }}
+      matrix_6: ${{ steps.set-matrix.outputs.matrix_6 }}
+      matrix_7: ${{ steps.set-matrix.outputs.matrix_7 }}
+      matrix_8: ${{ steps.set-matrix.outputs.matrix_8 }}
     steps:
       - name: Checkout Repo
         uses: actions/checkout@v5
@@ -147,9 +151,45 @@ jobs:
       shard: '4'
       force_recheck: ${{ inputs.force_recheck }}
 
+  backfill-shard-5:
+    needs: [setup-matrix, prepare-tools]
+    if: needs.setup-matrix.outputs.matrix_5 != ''
+    uses: ./.github/workflows/backfill-variant.yml
+    with:
+      matrix: ${{ needs.setup-matrix.outputs.matrix_5 }}
+      shard: '5'
+      force_recheck: ${{ inputs.force_recheck }}
+
+  backfill-shard-6:
+    needs: [setup-matrix, prepare-tools]
+    if: needs.setup-matrix.outputs.matrix_6 != ''
+    uses: ./.github/workflows/backfill-variant.yml
+    with:
+      matrix: ${{ needs.setup-matrix.outputs.matrix_6 }}
+      shard: '6'
+      force_recheck: ${{ inputs.force_recheck }}
+
+  backfill-shard-7:
+    needs: [setup-matrix, prepare-tools]
+    if: needs.setup-matrix.outputs.matrix_7 != ''
+    uses: ./.github/workflows/backfill-variant.yml
+    with:
+      matrix: ${{ needs.setup-matrix.outputs.matrix_7 }}
+      shard: '7'
+      force_recheck: ${{ inputs.force_recheck }}
+
+  backfill-shard-8:
+    needs: [setup-matrix, prepare-tools]
+    if: needs.setup-matrix.outputs.matrix_8 != ''
+    uses: ./.github/workflows/backfill-variant.yml
+    with:
+      matrix: ${{ needs.setup-matrix.outputs.matrix_8 }}
+      shard: '8'
+      force_recheck: ${{ inputs.force_recheck }}
+
   consolidate:
-    needs: [backfill-shard-1, backfill-shard-2, backfill-shard-3, backfill-shard-4]
-    if: always() && (needs.backfill-shard-1.result == 'success' || needs.backfill-shard-2.result == 'success' || needs.backfill-shard-3.result == 'success' || needs.backfill-shard-4.result == 'success')
+    needs: [backfill-shard-1, backfill-shard-2, backfill-shard-3, backfill-shard-4, backfill-shard-5, backfill-shard-6, backfill-shard-7, backfill-shard-8]
+    if: always() && (needs.backfill-shard-1.result == 'success' || needs.backfill-shard-2.result == 'success' || needs.backfill-shard-3.result == 'success' || needs.backfill-shard-4.result == 'success' || needs.backfill-shard-5.result == 'success' || needs.backfill-shard-6.result == 'success' || needs.backfill-shard-7.result == 'success' || needs.backfill-shard-8.result == 'success')
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repo

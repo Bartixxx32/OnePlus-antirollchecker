@@ -34,7 +34,7 @@ def select_versions(versions, max_versions):
     return list(versions[:max_versions])
 
 
-def split_into_shards(items, shard_count=4):
+def split_into_shards(items, shard_count=8):
     """Split items into balanced shards for GitHub Actions matrices."""
     return [items[i::shard_count] for i in range(shard_count)]
 
@@ -119,8 +119,8 @@ def generate_backfill_matrix():
     )
 
     # Split into shards so no single GitHub Actions matrix exceeds the
-    # hard limit of 256 jobs. Four shards support up to 1024 configurations.
-    SHARD_COUNT = 4
+    # hard limit of 256 jobs. Eight shards support up to 2048 configurations.
+    SHARD_COUNT = 8
     shards = split_into_shards(include_list, SHARD_COUNT)
 
     if any(len(shard) > MAX_CONFIGS_PER_SHARD for shard in shards):
