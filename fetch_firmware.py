@@ -178,6 +178,60 @@ def filter_versions_by_model(versions, device_id, region):
     filtered = [v for v in versions if str(v).startswith(prefix)]
     return filtered if filtered else versions
 
+def resolve_springer_json_url(soup, session, headers):
+    """Resolve the download URL via Springer's resolve_json endpoint.
+
+    Older builds are marked manual-only: resultBox has an empty
+    data-url, no package form, and the page JS prepares the link on
+    demand by POSTing the resultBox data-ota-key/data-csrf as
+    multipart form data to ota_action=resolve_json.
+    """
+    result_div = soup.find('div', {'id': 'resultBox'})
+    if not result_div:
+        return None
+    ota_key = result_div.get('data-ota-key')
+    csrf = result_div.get('data-csrf')
+    if not ota_key or not csrf:
+        return None
+
+    action = urljoin(
+        SPRINGER_API_URL,
+        '/index.php?view=ota&ota_action=resolve_json',
+    )
+    # Multipart body like the page's FormData; drop the urlencoded
+    # Content-Type so requests sets the multipart boundary itself.
+    json_headers = {
+        k: v for k, v in headers.items()
+        if k.lower() != 'content-type'
+    }
+    last_ex = None
+    for attempt in range(10):
+        try:
+            response = session.post(
+                action,
+                files={'k': (None, ota_key), 'csrf': (None, csrf)},
+                headers=json_headers,
+                timeout=30,
+            )
+            response.raise_for_status()
+            payload = response.json()
+            if payload.get('ok') and payload.get('url'):
+                return html.unescape(payload['url'])
+            logger.error(f"resolve_json returned no URL: {payload}")
+            return None
+        except Exception as e:
+            last_ex = e
+            if attempt < 9:
+                logger.warning(
+                    f"resolve_json failed (attempt {attempt+1}/10): {e}. "
+                    "Retrying in 10s..."
+                )
+                time.sleep(10)
+
+    logger.error(f"resolve_json failed after 10 attempts: {last_ex}")
+    return None
+
+
 def resolve_springer_package_url(soup, session, headers):
     """
     Resolve the signed download URL from Springer's lazy package form.
@@ -185,10 +239,12 @@ def resolve_springer_package_url(soup, session, headers):
     Springer no longer always puts the URL in the resultBox's data-url
     attribute. When the link has not been cached yet, the page contains a
     form that must be submitted to obtain a 303 redirect to the CDN URL.
+    Manual-only older builds have no form; those go through
+    resolve_json instead.
     """
     form = soup.find('form', {'id': 'otaPackageForm'})
     if not form:
-        return None
+        return resolve_springer_json_url(soup, session, headers)
 
     action = urljoin(SPRINGER_API_URL, html.unescape(form.get('action') or SPRINGER_API_URL))
     payload = {}

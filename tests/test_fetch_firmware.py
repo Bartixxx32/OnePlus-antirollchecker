@@ -24,11 +24,21 @@ RESULT_WITH_URL = """
 """
 
 
+RESULT_MANUAL_ONLY = """
+<div id="resultBox" data-url="" data-manual="1" data-link-ready="0"
+     data-ota-key="key123" data-csrf="csrf456"></div>
+"""
+
+
 class FakeResponse:
-    def __init__(self, text="", status_code=200, headers=None):
+    def __init__(self, text="", status_code=200, headers=None, json_data=None):
         self.text = text
         self.status_code = status_code
         self.headers = headers or {}
+        self._json_data = json_data
+
+    def json(self):
+        return self._json_data
 
     @property
     def is_redirect(self):
@@ -80,6 +90,34 @@ class TestResolveSpringerPackageUrl:
         soup = BeautifulSoup('<div id="resultBox" data-url=""></div>', "html.parser")
 
         assert resolve_springer_package_url(soup, FakeSession([]), {}) is None
+
+    def test_manual_only_build_resolves_via_resolve_json(self):
+        session = FakeSession([
+            FakeResponse(json_data={
+                "ok": True,
+                "url": "https://gauss-componentotamanual.example.com/fw.zip",
+                "manual": True,
+                "expires_at": 0,
+            })
+        ])
+        soup = BeautifulSoup(RESULT_MANUAL_ONLY, "html.parser")
+
+        url = resolve_springer_package_url(
+            soup, session,
+            {"User-Agent": "test",
+             "Content-Type": "application/x-www-form-urlencoded"},
+        )
+
+        assert url == "https://gauss-componentotamanual.example.com/fw.zip"
+        called_url, kwargs = session.posts[0]
+        assert called_url == (
+            "https://roms.danielspringer.at/index.php"
+            "?view=ota&ota_action=resolve_json"
+        )
+        assert kwargs["files"] == {
+            "k": (None, "key123"), "csrf": (None, "csrf456"),
+        }
+        assert "Content-Type" not in kwargs["headers"]
 
 
 class TestGetSignedUrlSpringer:
