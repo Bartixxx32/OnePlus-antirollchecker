@@ -77,3 +77,11 @@ class TestResolveDevice:
             "Oppo Find X9 Ultra Satellite",
             "CN",
         )
+
+    def test_new_springer_devices_resolve(self):
+        assert resolve_device("Oppo Reno16 EU", DEVICE_METADATA) == (
+            "Reno16", "Oppo Reno16", "EU")
+        assert resolve_device("Find N6 JP", DEVICE_METADATA) == (
+            "Find N6", "Oppo Find N6", "JP")
+        assert resolve_device("Nord CE6", DEVICE_METADATA)[0] == "Nord CE6"
+        assert resolve_device("Turbo 6V", DEVICE_METADATA)[0] == "Turbo 6V"

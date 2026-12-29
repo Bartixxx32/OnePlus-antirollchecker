@@ -272,3 +272,34 @@ class TestMappings:
             if device not in DEVICE_ORDER:
                 extra.append(device)
         assert not extra, f"Devices in DEVICE_METADATA but not DEVICE_ORDER: {extra}"
+
+
+class TestSpringerVerifiedDevices:
+    """Devices added after live OOS lookup + xbl_config extraction checks."""
+
+    def test_new_devices_models(self):
+        assert get_model_number("Nord CE6", "GLO") == "CPH2807"
+        assert get_model_number("Nord CE6", "IN") == "CPH2805"
+        assert get_model_number("Turbo 6", "CN") == "PLU110"
+        assert get_model_number("Turbo 6V", "CN") == "PLY110"
+        assert get_model_number("Pad 4", "GLO") == "OPD2514"
+        assert get_model_number("Pad 3 Pro", "CN") == "OPD2513"
+        assert get_model_number("Pad Pro", "CN") == "OPD2404"
+        assert get_model_number("Find N6", "EU") == "Unknown"
+        assert get_model_number("Find N6", "CN") == "PLP110"
+        assert get_model_number("Find N6", "JP") == "CPH2765"
+        assert get_model_number("Reno16", "EU") == "CPH2865"
+        assert get_model_number("Reno16", "CN") == "Unknown"
+
+    def test_new_devices_mappings(self):
+        assert OOS_MAPPING["Nord CE6"] == "oneplus_nord_ce6"
+        assert OOS_MAPPING["Find N6"] == "oppo_find_n6"
+        assert OOS_MAPPING["Reno16"] == "oppo_reno16"
+        assert SPRING_MAPPING["oppo_find_n6"] == "OPPO FIND N6"
+        assert SPRING_MAPPING["oppo_reno16"] == "OPPO RENO 16"
+        assert SPRING_MAPPING["oneplus_nord_ce6"] == "OP NORD CE6"
+
+    def test_springer_name_fixes(self):
+        assert SPRING_MAPPING["oneplus_nord_ce_4"] == "OP NORD CE4"
+        assert SPRING_MAPPING["oneplus_nord_ce_4_lite"] == "OP NORD CE4 LITE"
+        assert SPRING_MAPPING["oneplus_12r"] == "OP 12R"

@@ -35,7 +35,11 @@ REGION_MAPPING = {
     'TH': 'Thailand',
     'PH': 'Philippines',
     'MEA': 'Middle East',
-    'JP': 'Japan'
+    'JP': 'Japan',
+    'BR': 'Brazil',
+    'TR': 'Turkey',
+    'RU': 'Russia',
+    'LK': 'Sri Lanka'
 }
 
 # Type definitions
@@ -66,6 +70,7 @@ DEVICE_ORDER = [
     "7T Pro", "7T", "7 Pro", "7",
 
     # Nords
+    "Nord CE6",
     "Nord 6",
     "Nord 5",
     "Nord 4", 
@@ -79,14 +84,15 @@ DEVICE_ORDER = [
     "Ace 6",
     "Ace 5 Pro", "Ace 5", 
     "Ace 3 Pro", "Ace 3V", "Ace 3",
+    "Turbo 6", "Turbo 6V",
 
     # Pads
-    "Pad 3", "Pad 2 Pro", "Pad 2", 
+    "Pad 4", "Pad 3 Pro", "Pad 3", "Pad 2 Pro", "Pad 2", "Pad Pro",
     
     # Oppo
-    "Reno10 Pro",
+    "Reno16", "Reno10 Pro",
     "Find X9 Ultra", "Find X9 Ultra Satellite",
-    "Find X8 Ultra", "Find N5", "Find N3", "Find X5 Pro", "Find X5", "Find X3 Pro"
+    "Find X8 Ultra", "Find N6", "Find N5", "Find N3", "Find X5 Pro", "Find X5", "Find X3 Pro"
 ]
 
 # Device Metadata
@@ -561,7 +567,82 @@ DEVICE_METADATA: Dict[str, DeviceMeta] = {
             "SG": "CPH2173",
             "TW": "CPH2173"
         },
+    },
+    "Nord CE6": {
+        "name": "OnePlus Nord CE6",
+        "models": {
+            "GLO": "CPH2807",
+            "IN": "CPH2805"
+        },
+    },
+    "Turbo 6": {
+        "name": "OnePlus Turbo 6",
+        "models": {
+            "CN": "PLU110"
+        },
+    },
+    "Turbo 6V": {
+        "name": "OnePlus Turbo 6V",
+        "models": {
+            "CN": "PLY110"
+        },
+    },
+    "Pad 4": {
+        "name": "OnePlus Pad 4",
+        "models": {
+            "GLO": "OPD2514",
+            "IN": "OPD2514"
+        },
+    },
+    "Pad 3 Pro": {
+        "name": "OnePlus Pad 3 Pro",
+        "models": {
+            "CN": "OPD2513"
+        },
+    },
+    "Pad Pro": {
+        "name": "OnePlus Pad Pro",
+        "models": {
+            "CN": "OPD2404"
+        },
+    },
+    "Find N6": {
+        "name": "Oppo Find N6",
+        "models": {
+            "APC": "CPH2765",
+            "JP": "CPH2765",
+            "OCA": "CPH2765",
+            "SA": "CPH2765",
+            "SG": "CPH2765",
+            "TH": "CPH2765",
+            "TW": "CPH2765",
+            "CN": "PLP110"
+        },
+    },
+    "Reno16": {
+        "name": "Oppo Reno16",
+        "models": {
+            "EU": "CPH2865",
+            "IN": "CPH2865",
+            "ID": "CPH2865",
+            "MY": "CPH2865",
+            "SG": "CPH2865",
+            "TH": "CPH2865",
+            "TW": "CPH2865",
+            "VN": "CPH2865",
+            "JP": "CPH2865",
+            "PH": "CPH2865",
+            "MX": "CPH2865",
+            "MEA": "CPH2865",
+            "EG": "CPH2865",
+            "SA": "CPH2865",
+            "BR": "CPH2865",
+            "LK": "CPH2865",
+            "RU": "CPH2865",
+            "TR": "CPH2865"
+        },
     }
+
 }
 
 # Mapping for fetching firmware (roms.danielspringer.at expects these names)
@@ -579,7 +660,7 @@ SPRING_MAPPING = {
     "oneplus_13t": "OP 13T",
     "oneplus_13s": "OP 13S",
     "oneplus_12": "OP 12",
-    "oneplus_12r": "OP ACE 3",
+    "oneplus_12r": "OP 12R",
     "oneplus_ace_6t": "OP ACE 6T",
     "oneplus_ace_6": "OP ACE 6",
     "oneplus_ace_5": "OP ACE 5",
@@ -600,8 +681,8 @@ SPRING_MAPPING = {
     "oneplus_7_pro": "OP 7 PRO",
     "oneplus_7": "OP 7",
     "oneplus_nord_1": "OP NORD",
-    "oneplus_nord_ce_4_lite": "OP NORD CE 4 LITE",
-    "oneplus_nord_ce_4": "OP NORD CE 4",
+    "oneplus_nord_ce_4_lite": "OP NORD CE4 LITE",
+    "oneplus_nord_ce_4": "OP NORD CE4",
     "oneplus_nord_ce_3": "OP NORD CE 3",
     # Ace
     "oneplus_ace_3_pro": "OP ACE 3 PRO",
@@ -616,7 +697,16 @@ SPRING_MAPPING = {
     "oppo_find_n5": "OPPO FIND N5",
     "oppo_find_x5_pro": "OPPO FIND X5 PRO",
     "oppo_find_x5": "OPPO FIND X5",
-    "oppo_find_x3_pro": "OPPO FIND X3 PRO"
+    "oppo_find_x3_pro": "OPPO FIND X3 PRO",
+    "oneplus_nord_ce6": "OP NORD CE6",
+    "oneplus_turbo_6": "OP TURBO 6",
+    "oneplus_turbo_6v": "OP TURBO 6V",
+    "oneplus_pad_4": "OP PAD4",
+    "oneplus_pad_3_pro": "OP PAD3 PRO",
+    "oneplus_pad_pro": "OP PAD PRO",
+    # Find N6 CN listing mixes PLP110 with Satellite PLP120; filtered by model
+    "oppo_find_n6": "OPPO FIND N6",
+    "oppo_reno16": "OPPO RENO 16"
 }
 
 # Mapping for OOS Downloader API (oosdownloader-gui.fly.dev)
@@ -684,6 +774,14 @@ OOS_MAPPING = {
     "Find X5": "oppo_find_x5",
     "Find X3 Pro": "oppo_find_x3_pro",
     "Reno10 Pro": "oppo_reno10_pro",
+    "Nord CE6": "oneplus_nord_ce6",
+    "Turbo 6": "oneplus_turbo_6",
+    "Turbo 6V": "oneplus_turbo_6v",
+    "Pad 4": "oneplus_pad_4",
+    "Pad 3 Pro": "oneplus_pad_3_pro",
+    "Pad Pro": "oneplus_pad_pro",
+    "Find N6": "oppo_find_n6",
+    "Reno16": "oppo_reno16",
 }
 
 
