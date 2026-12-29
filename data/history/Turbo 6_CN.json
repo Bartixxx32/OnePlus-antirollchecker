@@ -1,0 +1,72 @@
+{
+  "history": [
+    {
+      "version": "PLU110_16.0.2.407(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "ota_version": "PLU110_11.A.27_0270_202601050004"
+    },
+    {
+      "version": "PLU110_16.0.10.600(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "8067ee9258680e3b1ddafc9446cfe34e",
+      "ota_version": "PLU110_11.A.55_0550_202609111240"
+    },
+    {
+      "version": "PLU110_17.0.0.100(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "b6ca8d25bd2317ab8e4ddd64f6825c23",
+      "ota_version": "PLU110_11.A.13_1130_202611111814"
+    },
+    {
+      "version": "PLU110_16.0.8.300(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "23f65cfcf25515611d4aa9e35a8ce997",
+      "ota_version": "PLU110_11.A.52_0520_202606051950"
+    },
+    {
+      "version": "PLU110_16.0.9.401(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "e8f027598ac300ac6a564a02d5e29c7d",
+      "ota_version": "PLU110_11.A.54_0540_202607092322"
+    }
+  ],
+  "device": "OnePlus Turbo 6",
+  "device_id": "Turbo 6",
+  "region": "CN",
+  "model": "PLU110"
+}
