@@ -1199,6 +1199,39 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 ---
 
+### OnePlus Nord CE6
+
+| Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
+|:---|:---|:---|:---|:---|:---|:---|
+| Global | CPH2807 | CPH2807_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>6f29ee004455f5cbac9fb9006f954542</code></details><br><details><summary>OTA Seed</summary><code>CPH2807_11.A.21_0210_202610081617</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-29 | ❌ Protected |
+| India | CPH2805 | CPH2805_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>b4431dc88515f65d0a4beb01d84e62e5</code></details><br><details><summary>OTA Seed</summary><code>CPH2805_11.A.21_0210_202610081616</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-29 | ❌ Protected |
+
+<details>
+<summary>📜 <b>Global History</b> (click to expand)</summary>
+
+| Firmware Version | ARB | OEM Version | Last Seen | Safe |
+|:---|:---|:---|:---|:---|
+| CPH2807_17.0.0.101(EX01)<br><details><summary>MD5</summary><code>78415d7697cc10259caa49816e0182ef</code></details><br><details><summary>OTA Seed</summary><code>CPH2807_11.A.11_1110_202611041135</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-29 | ❌ Protected |
+| CPH2807_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>6f29ee004455f5cbac9fb9006f954542</code></details><br><details><summary>OTA Seed</summary><code>CPH2807_11.A.21_0210_202610081617</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-29 | ❌ Protected |
+| CPH2807_16.0.5.1101(EX01)<br><details><summary>MD5</summary><code>6c7234d99ae9b9efd4f7fc9638e1a59d</code></details><br><details><summary>OTA Seed</summary><code>CPH2807_11.A.20_0200_202607282227</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-29 | ❌ Protected |
+| CPH2807_16.0.5.1001(EX01)<br><details><summary>MD5</summary><code>e40eaf69bdbd96bd2b65ada8e4ea7f95</code></details><br><details><summary>OTA Seed</summary><code>CPH2807_11.A.18_0180_202606282120</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-29 | ❌ Protected |
+
+</details>
+
+<details>
+<summary>📜 <b>India History</b> (click to expand)</summary>
+
+| Firmware Version | ARB | OEM Version | Last Seen | Safe |
+|:---|:---|:---|:---|:---|
+| CPH2805_17.0.0.101(EX01)<br><details><summary>MD5</summary><code>d9e86a1905fb1eff1d5da9a9555f6418</code></details><br><details><summary>OTA Seed</summary><code>CPH2805_11.A.11_1110_202611041134</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-29 | ❌ Protected |
+| CPH2805_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>b4431dc88515f65d0a4beb01d84e62e5</code></details><br><details><summary>OTA Seed</summary><code>CPH2805_11.A.21_0210_202610081616</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-29 | ❌ Protected |
+| CPH2805_16.0.5.1101(EX01)<br><details><summary>MD5</summary><code>82cd333de301dfb64e0143d367023965</code></details><br><details><summary>OTA Seed</summary><code>CPH2805_11.A.20_0200_202607282226</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-29 | ❌ Protected |
+
+</details>
+
+
+---
+
 ### OnePlus Nord 6
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
@@ -1994,8 +2027,8 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Asia Pacific | CPH2525 | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>c113501f1bbd9ad9e8099728aab000c0</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 | Oceania | CPH2525OCA | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>6032a687aed2e8eda721bb58f13ac626</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 | Saudi Arabia | CPH2525SA | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>ebac589ae3ea435b59eaf336293bc633</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
-| Philippines | CPH2525PH | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>48649307f9012448b291dd003ed2b0b2</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 | Middle East | CPH2525MEA | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>71c1c22334536ad3e63d20d7ffece5a8</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
+| Philippines | CPH2525PH | CPH2525_15.0.0.1910(EX01)<br><details><summary>MD5</summary><code>48649307f9012448b291dd003ed2b0b2</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-13 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Singapore History</b> (click to expand)</summary>
@@ -2104,18 +2137,6 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 </details>
 
 <details>
-<summary>📜 <b>Philippines History</b> (click to expand)</summary>
-
-| Firmware Version | ARB | OEM Version | Last Seen | Safe |
-|:---|:---|:---|:---|:---|
-| CPH2525_15.0.0.1901(EX01)<br><details><summary>MD5</summary><code>9fdc262d0e71288ea7ac1d1aefb40125</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-28 | ✅ Safe |
-| CPH2525_15.0.0.1801(EX01)<br><details><summary>MD5</summary><code>0ebdf90eae9d86caa8d112ba68565ed1</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-01 | ✅ Safe |
-| CPH2525_15.0.0.1603(EX01)<br><details><summary>MD5</summary><code>8b682eb6bda3ae1adb3a75bbe4cea3ee</code></details> | 0 | Major: 0, Minor: 120 | 2026-05-25 | ✅ Safe |
-| CPH2525_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>1f6e08b4926652d580b2fce0839b95f4</code></details> | 0 | Major: 0, Minor: 120 | 2026-03-25 | ✅ Safe |
-
-</details>
-
-<details>
 <summary>📜 <b>Middle East History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
@@ -2124,6 +2145,18 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | CPH2525_15.0.0.1801(EX01)<br><details><summary>MD5</summary><code>d6c541a6a7cbc905257da9f2c89370bf</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-15 | ✅ Safe |
 | CPH2525_15.0.0.1603(EX01)<br><details><summary>MD5</summary><code>ae1e910b70f736368c2aec048b8f1d99</code></details> | 0 | Major: 0, Minor: 120 | 2026-05-28 | ✅ Safe |
 | CPH2525_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>d75e6df459ee8ed050e99e143a9ffe1c</code></details> | 0 | Major: 0, Minor: 120 | 2026-03-27 | ✅ Safe |
+
+</details>
+
+<details>
+<summary>📜 <b>Philippines History</b> (click to expand)</summary>
+
+| Firmware Version | ARB | OEM Version | Last Seen | Safe |
+|:---|:---|:---|:---|:---|
+| CPH2525_15.0.0.1901(EX01)<br><details><summary>MD5</summary><code>9fdc262d0e71288ea7ac1d1aefb40125</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-28 | ✅ Safe |
+| CPH2525_15.0.0.1801(EX01)<br><details><summary>MD5</summary><code>0ebdf90eae9d86caa8d112ba68565ed1</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-01 | ✅ Safe |
+| CPH2525_15.0.0.1603(EX01)<br><details><summary>MD5</summary><code>8b682eb6bda3ae1adb3a75bbe4cea3ee</code></details> | 0 | Major: 0, Minor: 120 | 2026-05-25 | ✅ Safe |
+| CPH2525_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>1f6e08b4926652d580b2fce0839b95f4</code></details> | 0 | Major: 0, Minor: 120 | 2026-03-25 | ✅ Safe |
 
 </details>
 
@@ -2760,4 +2793,4 @@ Prefer a native mobile experience? We have an official Android app on F-Droid! C
 > **Important:** The bot **only** works within this group to prevent spam and ensure availability. DM checks are disabled.
 
 ---
-*Last updated: 2026-12-29 06:44 UTC*
+*Last updated: 2026-12-29 15:17 UTC*

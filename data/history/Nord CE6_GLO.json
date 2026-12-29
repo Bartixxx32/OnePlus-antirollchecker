@@ -1,0 +1,60 @@
+{
+  "history": [
+    {
+      "version": "CPH2807_16.0.5.1301(EX01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "6f29ee004455f5cbac9fb9006f954542",
+      "ota_version": "CPH2807_11.A.21_0210_202610081617"
+    },
+    {
+      "version": "CPH2807_16.0.5.1001(EX01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "e40eaf69bdbd96bd2b65ada8e4ea7f95",
+      "ota_version": "CPH2807_11.A.18_0180_202606282120"
+    },
+    {
+      "version": "CPH2807_17.0.0.101(EX01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "78415d7697cc10259caa49816e0182ef",
+      "ota_version": "CPH2807_11.A.11_1110_202611041135"
+    },
+    {
+      "version": "CPH2807_16.0.5.1101(EX01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "6c7234d99ae9b9efd4f7fc9638e1a59d",
+      "ota_version": "CPH2807_11.A.20_0200_202607282227"
+    }
+  ],
+  "device": "OnePlus Nord CE6",
+  "device_id": "Nord CE6",
+  "region": "GLO",
+  "model": "CPH2807"
+}
