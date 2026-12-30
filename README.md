@@ -58,7 +58,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | PYB110_17.0.1.201(CN01)<br><details><summary>MD5</summary><code>6aaf2ba845841892d2e447171630918b</code></details><br><details><summary>OTA Seed</summary><code>PYB110_11.A.44_0440_202610302310</code></details> | 0 | Major: 4, Minor: 0 | 2026-11-07 | ✅ Safe |
 | PYB110_17.0.0.157(CN01)<br><details><summary>MD5</summary><code>c4feadc0eb3829c677513289fead516f</code></details><br><details><summary>OTA Seed</summary><code>PYB110_11.A.41_0410_202610202144</code></details> | 0 | Major: 4, Minor: 0 | 2026-11-08 | ✅ Safe |
 | PYB110_17.0.0.155(CN01)<br><details><summary>MD5</summary><code>c318ff201a433664be964545587de3a1</code></details><br><details><summary>OTA Seed</summary><code>PYB110_11.A.14_0140_202610151306</code></details> | 0 | Major: 4, Minor: 0 | 2026-11-08 | ✅ Safe |
-| PYB110_17.0.0.152(CN01)<br><details><summary>MD5</summary><code>3f14a193c0da4c188d2207354239f391</code></details><br><details><summary>OTA Seed</summary><code>PYB110_11.A.13_0130_202610101418</code></details> | 0 | Major: 4, Minor: 0 | 2026-12-29 | ✅ Safe |
+| PYB110_17.0.0.152(CN01)<br><details><summary>MD5</summary><code>3f14a193c0da4c188d2207354239f391</code></details><br><details><summary>OTA Seed</summary><code>PYB110_11.A.13_0130_202610101418</code></details> | 0 | Major: 4, Minor: 0 | 2026-12-30 | ✅ Safe |
 
 </details>
 
@@ -3140,4 +3140,4 @@ Prefer a native mobile experience? We have an official Android app on F-Droid! C
 > **Important:** The bot **only** works within this group to prevent spam and ensure availability. DM checks are disabled.
 
 ---
-*Last updated: 2026-12-30 06:14 UTC*
+*Last updated: 2026-12-30 15:34 UTC*
