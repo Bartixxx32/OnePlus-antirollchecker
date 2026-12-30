@@ -156,22 +156,30 @@ jobs:
         if: steps.setup.outputs.url != ''
         run: |
           if [ -f firmware_data/xbl_config.img ]; then
-            FW_FILE="firmware_data/xbl_config.img"
+            # Direct .img checks only contain xbl_config (no package
+            # metadata or other partitions to verify).
+            python3 analyze_firmware.py firmware_data/xbl_config.img \
+              --tools-dir tools \
+              --output-dir extracted \
+              --final-dir firmware_data \
+              --json > result.json
           elif [ -f firmware.7z ]; then
-            FW_FILE="firmware.7z"
+            python3 analyze_firmware.py firmware.7z \
+              --tools-dir tools \
+              --output-dir extracted \
+              --final-dir firmware_data \
+              --json > result.json
           elif [ -f firmware.zip ]; then
-            FW_FILE="firmware.zip"
+            # Full OTA ZIP: check every signed bootloader partition and
+            # require package metadata identity + local MD5.
+            python3 check_local_zip.py firmware.zip \
+              --tools-dir tools \
+              --output-dir extracted \
+              --json > result.json
           else
             echo "No firmware file found to analyze"
             exit 1
           fi
-          
-          # This outputs result.json and also prints logs to stdout (visible in workflow logs)
-          python3 analyze_firmware.py "$FW_FILE" \
-            --tools-dir tools \
-            --output-dir extracted \
-            --final-dir firmware_data \
-            --json > result.json
 
       - name: Check Hardcoded Status
         if: always() && steps.setup.outputs.url != ''
@@ -251,7 +259,7 @@ jobs:
           import json, os
           
           # Default failure message
-          output = "❌ **Analysis Failed**\nSomething went wrong. The partition \`xbl_config\` was not found or the link is invalid."
+          output = "❌ **Analysis Failed**\nSomething went wrong. No signed bootloader partition could be verified or the link is invalid."
           
           if os.path.exists('result.json'):
               try:

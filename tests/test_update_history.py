@@ -260,3 +260,94 @@ class TestCachePoisoningGuard:
         entry = history["history"][0]
         assert entry["arb"] == 1
         assert entry["ota_version"].startswith("CPH2609EEA")
+
+    def test_malformed_seed_new_entry_is_undetected(self):
+        history = {"history": []}
+        update_history_entry(
+            history, "CPH2747_17.0.2.301(EX01)", 1, 3, 0,
+            ota_version="not-a-build-seed")
+        entry = history["history"][0]
+        assert entry["arb"] == -1
+        assert entry["arb_detected"] is False
+        assert "ota_version" not in entry
+
+    def test_malformed_seed_does_not_change_existing(self):
+        history = self._history()
+        update_history_entry(
+            history, "CPH2747_17.0.2.301(EX01)", 1, 3, 0,
+            md5="f" * 32, ota_version="seed-without-model")
+        entry = history["history"][0]
+        assert entry["arb"] == 0
+        assert entry["ota_version"] == "CPH2747_11.C.86_1860_202611250543"
+
+
+class TestControlledArbDecrease:
+    def _history(self):
+        return {"history": [{
+            "version": "CPH2747_17.0.2.301(EX01)", "arb": 1, "major": 3,
+            "minor": 0, "arb_detected": True, "first_seen": "2026-12-01",
+            "last_checked": "2026-12-01", "status": "current",
+            "md5": "f" * 32,
+            "ota_version": "CPH2747_11.C.86_1860_202611250543"}]}
+
+    def test_decrease_requires_explicit_flag(self):
+        history = self._history()
+        update_history_entry(
+            history, "CPH2747_17.0.2.301(EX01)", 0, 3, 0,
+            md5="f" * 32,
+            ota_version="CPH2747_11.C.86_1860_202611250543")
+        assert history["history"][0]["arb"] == 1
+
+    def test_controlled_decrease_with_matching_seed_and_md5(self):
+        history = self._history()
+        update_history_entry(
+            history, "CPH2747_17.0.2.301(EX01)", 0, 3, 0,
+            md5="f" * 32,
+            ota_version="CPH2747_11.C.86_1860_202611250543",
+            allow_arb_decrease=True)
+        entry = history["history"][0]
+        assert entry["arb"] == 0
+        assert entry["arb_detected"] is True
+
+    def test_decrease_refused_with_different_seed(self):
+        history = self._history()
+        update_history_entry(
+            history, "CPH2747_17.0.2.301(EX01)", 0, 3, 0,
+            md5="f" * 32,
+            ota_version="CPH2747_11.C.80_1800_202610290518",
+            allow_arb_decrease=True)
+        assert history["history"][0]["arb"] == 1
+
+    def test_decrease_refused_with_different_md5(self):
+        history = self._history()
+        update_history_entry(
+            history, "CPH2747_17.0.2.301(EX01)", 0, 3, 0,
+            md5="e" * 32,
+            ota_version="CPH2747_11.C.86_1860_202611250543",
+            allow_arb_decrease=True)
+        assert history["history"][0]["arb"] == 1
+
+    def test_decrease_refused_without_seed(self):
+        history = self._history()
+        update_history_entry(
+            history, "CPH2747_17.0.2.301(EX01)", 0, 3, 0,
+            md5="f" * 32, allow_arb_decrease=True)
+        assert history["history"][0]["arb"] == 1
+
+    def test_decrease_repairs_poisoned_entry_with_matching_package(self):
+        # History entries poisoned by a foreign seed can be repaired when
+        # an operator supplies the real package seed and MD5.
+        history = {"history": [{
+            "version": "CPH2747_17.0.2.301(EX01)", "arb": 1, "major": 3,
+            "minor": 0, "arb_detected": True, "first_seen": "2026-12-01",
+            "last_checked": "2026-12-01", "status": "current",
+            "md5": "f" * 32,
+            "ota_version": "CPH2653_11.H.10_3100_202612081708"}]}
+        update_history_entry(
+            history, "CPH2747_17.0.2.301(EX01)", 0, 3, 0,
+            md5="f" * 32,
+            ota_version="CPH2747_11.C.86_1860_202611250543",
+            allow_arb_decrease=True)
+        entry = history["history"][0]
+        assert entry["arb"] == 0
+        assert entry["ota_version"] == "CPH2747_11.C.86_1860_202611250543"

@@ -138,19 +138,29 @@ jobs:
         continue-on-error: true
         run: |
           if [ -f firmware_data/xbl_config.img ]; then
-            FW_FILE="firmware_data/xbl_config.img"
+            # Direct .img checks only contain xbl_config (no package
+            # metadata or other partitions to verify).
+            python3 analyze_firmware.py firmware_data/xbl_config.img \
+              --tools-dir tools \
+              --output-dir extracted \
+              --final-dir firmware_data \
+              --allow-unknown \
+              --json > result.json
           elif [ -f firmware.7z ]; then
-            FW_FILE="firmware.7z"
+            python3 analyze_firmware.py firmware.7z \
+              --tools-dir tools \
+              --output-dir extracted \
+              --final-dir firmware_data \
+              --allow-unknown \
+              --json > result.json
           else
-            FW_FILE="firmware.zip"
+            # Full OTA ZIP: check every signed bootloader partition and
+            # require package metadata identity + local MD5.
+            python3 check_local_zip.py firmware.zip \
+              --tools-dir tools \
+              --output-dir extracted \
+              --json > result.json
           fi
-          
-          python3 analyze_firmware.py "$FW_FILE" \
-            --tools-dir tools \
-            --output-dir extracted \
-            --final-dir firmware_data \
-            --allow-unknown \
-            --json > result.json
           
           cat result.json
 

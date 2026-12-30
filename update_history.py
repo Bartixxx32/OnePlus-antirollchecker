@@ -56,6 +56,27 @@ def normalize_package_type(value):
     return None
 
 
+def _model_of(value):
+    """Model prefix of a version or OTA seed (EEA is a region suffix)."""
+    if not value or "_" not in str(value):
+        return None
+    model = str(value).split("_", 1)[0].strip().upper()
+    return model[:-3] if model.endswith("EEA") else model
+
+
+def _seed_valid_for_version(seed, version):
+    """A seed must carry a model prefix and agree with version's model."""
+    if not seed or not str(seed).strip():
+        return False
+    seed_model = _model_of(seed)
+    version_model = _model_of(version)
+    if not seed_model:
+        return False
+    if version_model and seed_model != version_model:
+        return False
+    return True
+
+
 def update_history_entry(
     history: Dict,
     version: str,
@@ -66,6 +87,7 @@ def update_history_entry(
     md5: str = None,
     package_type: str = None,
     ota_version: str = None,
+    allow_arb_decrease: bool = False,
 ) -> bool:
     """
     Update or add a version to history.
@@ -78,21 +100,14 @@ def update_history_entry(
     arb_detected = arb is not None and int(arb) >= 0
 
     # Cache-poisoning guard (2026-12-30): a result checked from a
-    # foreign package carries that package's ota_version seed. If the
-    # seed model differs from the version model, the ARB value is not
-    # evidence about this package: never store the foreign seed and
-    # never raise this entry's ARB from it.
-    def _model(v):
-        if not v or "_" not in str(v):
-            return None
-        m = str(v).split("_", 1)[0].strip().upper()
-        return m[:-3] if m.endswith("EEA") else m
-
-    foreign_seed = bool(
-        ota_version and _model(ota_version) and _model(version)
-        and _model(ota_version) != _model(version))
-    if foreign_seed:
-        print(f"WARNING: ignoring foreign ota_version {ota_version} "
+    # foreign package carries that package's ota_version seed. A seed
+    # must have a model prefix and agree with the version's model; a
+    # missing/malformed/foreign seed is not evidence about this package.
+    # Never store such a seed and never change ARB from it.
+    invalid_seed = bool(
+        ota_version and not _seed_valid_for_version(ota_version, version))
+    if invalid_seed:
+        print(f"WARNING: ignoring invalid/foreign ota_version {ota_version} "
               f"for {version} (possible cache poisoning)")
         ota_version = None
         arb_detected = False
@@ -102,6 +117,8 @@ def update_history_entry(
     for entry in history['history']:
         if entry['version'] == version:
             entry['last_checked'] = today
+            previous_seed = entry.get('ota_version')
+            previous_md5 = entry.get('md5')
             # Update MD5 if provided and check for changes
             if md5:
                 if entry.get('md5') and entry['md5'] != md5:
@@ -116,18 +133,49 @@ def update_history_entry(
                 if entry.get('ota_version') and entry['ota_version'] != ota_version:
                     print(f"WARNING: OTA version changed for {version}: {entry['ota_version']} -> {ota_version}")
                 entry['ota_version'] = ota_version
-            # ARB for a given package can only be corrected upwards:
-            # a tz-only bump was previously recorded as 0 from
-            # xbl_config alone. Never lower a stored index.
-            if arb_detected and int(arb) > coerce_int(entry.get('arb'), -1):
-                entry['arb'] = int(arb)
-                entry['major'] = int(major)
-                entry['minor'] = int(minor)
-                entry['arb_detected'] = True
-            elif (
-                not arb_detected
-                and coerce_int(entry.get('arb'), -1) < 0
-            ):
+            # ARB corrections normally go upwards: a tz-only bump was
+            # previously recorded as 0 from xbl_config alone. A downward
+            # correction is allowed only when explicitly requested
+            # (allow_arb_decrease) and backed by a valid seed that matches
+            # the entry's trusted identity and MD5. This lets an operator
+            # repair a false ARB 1 caused by a foreign package without
+            # letting ordinary noisy checks erase a real bump.
+            current_arb = coerce_int(entry.get('arb'), -1)
+            if arb_detected:
+                new_arb = int(arb)
+                if new_arb > current_arb:
+                    entry['arb'] = new_arb
+                    entry['major'] = int(major)
+                    entry['minor'] = int(minor)
+                    entry['arb_detected'] = True
+                elif new_arb < current_arb:
+                    existing_seed = previous_seed
+                    existing_seed_valid = bool(
+                        existing_seed
+                        and _seed_valid_for_version(existing_seed, version))
+                    seed_matches = bool(
+                        ota_version
+                        and (not existing_seed_valid
+                             or existing_seed == ota_version))
+                    existing_md5 = (previous_md5 or '').lower()
+                    incoming_md5 = (md5 or '').lower()
+                    md5_matches = (
+                        not existing_md5
+                        or bool(incoming_md5 and existing_md5 == incoming_md5)
+                    )
+                    if (allow_arb_decrease and ota_version
+                            and seed_matches and md5_matches):
+                        print(f"WARNING: lowering ARB for {version}: "
+                              f"{current_arb} -> {new_arb} "
+                              f"(controlled correction, seed={ota_version})")
+                        entry['arb'] = new_arb
+                        entry['major'] = int(major)
+                        entry['minor'] = int(minor)
+                        entry['arb_detected'] = True
+                    else:
+                        print(f"WARNING: refusing to lower ARB for "
+                              f"{version}: {current_arb} -> {new_arb}")
+            elif current_arb < 0:
                 entry['arb_detected'] = False
 
             # If it's already in history, we don't change its status/position
@@ -194,6 +242,11 @@ def main():
     parser.add_argument("--json-file", help="Path to result.json containing the data")
     
     parser.add_argument("--historical", action="store_true", help="Flag to indicate historical data backfill")
+    parser.add_argument(
+        "--allow-arb-decrease",
+        action="store_true",
+        help="Allow controlled downward ARB correction with matching seed+MD5",
+    )
     
     args = parser.parse_args()
     
@@ -265,6 +318,7 @@ def main():
         md5=args.md5,
         package_type=package_type,
         ota_version=args.ota_version,
+        allow_arb_decrease=args.allow_arb_decrease,
     )
     save_history(history_file, history)
     

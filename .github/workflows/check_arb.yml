@@ -182,14 +182,16 @@ jobs:
       # Cache the max-over-partitions result, not a lone xbl_config.img:
       # ARB can bump in tz alone (OnePlus 16 17.0.2.302: xbl_config 0,
       # tz 1), so the old arb-v10 xbl_config cache could report "safe"
-      # for a protected build. Bump the key whenever ARB logic changes.
+      # for a protected build. arb-v12 also invalidates entries that may
+      # have been checked without strict seed/MD5 identity or full
+      # 8-partition coverage. Bump the key whenever ARB logic changes.
       - name: Cache ARB Result
         id: cache-arb
         if: github.event.inputs.force_recheck != 'true'
         uses: actions/cache/restore@v5
         with:
           path: result.json
-          key: arb-v11-maxpart-${{ matrix.device }}-${{ matrix.variant }}-${{ steps.get_details.outputs.version }}-${{ steps.get_details.outputs.md5 }}
+          key: arb-v12-maxpart-${{ matrix.device }}-${{ matrix.variant }}-${{ steps.get_details.outputs.version }}-${{ steps.get_details.outputs.md5 }}
 
       - name: Check ARB via OOS Downloader /api/v2/arb (max over partitions)
         id: api_arb
@@ -208,8 +210,9 @@ jobs:
           # uefi, hyp, keymaster, xbl_ramdump) and returns the maximum
           # ARB. Never report xbl_config alone: a tz-only bump marked
           # OnePlus 16 17.0.2.302 safe and a downgrade bricked a device.
-          # check_arb_via_api.py falls back to extract-partition
-          # (xbl_config + tz) if the v2 endpoint itself fails.
+          # check_arb_via_api.py only falls back on transient v2 failures.
+          # Its fallback also checks all present signed candidates, validates
+          # the seed/MD5 on every partition and fails closed on missing data.
           if python3 check_arb_via_api.py \
               --device-short "${{ steps.get_details.outputs.device_short }}" \
               --variant "${{ matrix.variant }}" \
@@ -234,13 +237,15 @@ jobs:
         uses: actions/cache/save@v5
         with:
           path: result.json
-          key: arb-v11-maxpart-${{ matrix.device }}-${{ matrix.variant }}-${{ steps.get_details.outputs.version }}-${{ steps.get_details.outputs.md5 }}
+          key: arb-v12-maxpart-${{ matrix.device }}-${{ matrix.variant }}-${{ steps.get_details.outputs.version }}-${{ steps.get_details.outputs.md5 }}
 
       - name: Fallback - Download with aria2c
         if: steps.cache-arb.outputs.cache-hit != 'true' && hashFiles('skip_check.txt') != ''
         run: |
           URL="${{ steps.get_details.outputs.url }}"
+          VERSION="${{ steps.get_details.outputs.version }}"
           MD5="${{ steps.get_details.outputs.md5 }}"
+          OTA_VERSION="${{ steps.get_details.outputs.ota_version }}"
           if [[ "$URL" == "" || "$URL" == "null" ]]; then
              exit 0
           fi
@@ -282,56 +287,37 @@ jobs:
             exit 0
           fi
 
-          echo "Downloaded full firmware. Extracting xbl_config from payload.bin..."
-          python3 analyze_firmware.py firmware.zip \
+          echo "Downloaded full firmware. Checking ARB across all 8 signed partitions..."
+          # Fail-closed local check: extracts every candidate present in the
+          # payload manifest (xbl_config, tz, xbl, abl, uefi, hyp, keymaster,
+          # xbl_ramdump), takes the max, validates ota_version seed/version and
+          # local MD5. Any present critical partition failure aborts.
+          if ! python3 check_local_zip.py firmware.zip \
             --tools-dir tools \
             --output-dir extracted \
-            --final-dir firmware_data \
-            --allow-unknown \
-            --json > result.json
-
-          # analyze_firmware.py only parses xbl_config. Extract tz too
-          # and take the max, otherwise this fallback could repeat the
-          # tz-only-bump false "safe" (OnePlus 16 17.0.2.302).
-          mkdir -p extracted_tz
-          tools/otaripper firmware.zip -p tz -o extracted_tz -n \
-            || tools/payload-dumper-go -p tz -o extracted_tz firmware.zip \
-            || echo "tz extraction failed (partition may not exist)"
-          python3 - <<'PYEOF'
-          import glob, json
-          from arb_parser import parse_elf64_arb
-          try:
-              result = json.load(open('result.json'))
-          except Exception:
-              result = None
-          tz_files = glob.glob('extracted_tz/**/*tz*.img', recursive=True)
-          if result is not None and tz_files:
-              parsed = None
-              try:
-                  parsed = parse_elf64_arb(open(tz_files[0], 'rb').read())
-              except Exception as exc:
-                  print(f"tz parse failed: {exc}")
-              if parsed is None:
-                  # tz present but unparsable: undetectable, not safe.
-                  result.update(arb_index='-1', arb_detected=False,
-                                major='-1', minor='-1', partition='tz')
-              else:
-                  partitions = result.get('partitions') or {}
-                  try:
-                      partitions['xbl_config'] = int(result.get('arb_index', -1))
-                  except (TypeError, ValueError):
-                      pass
-                  partitions['tz'] = int(parsed['arb'])
-                  result['partitions'] = partitions
-                  if int(parsed['arb']) > int(result.get('arb_index', -1)):
-                      result.update(arb_index=str(parsed['arb']),
-                                    arb_detected=True,
-                                    major=str(parsed['major']),
-                                    minor=str(parsed['minor']),
-                                    partition='tz')
-              json.dump(result, open('result.json', 'w'))
-              print(json.dumps(result))
+            --version "$VERSION" \
+            --ota-version "$OTA_VERSION" \
+            --md5 "$MD5" \
+            --url "$URL" \
+            --json > result.json; then
+            # Fail-closed check could not verify every present signed
+            # partition: record undetectable (-1), never safe, and do
+            # not fail the whole matrix job for one package.
+            echo "Local ARB check unverifiable, recording undetectable"
+            VERSION="$VERSION" MD5="$MD5" OTA_VERSION="$OTA_VERSION" URL="$URL" python3 - <<'PYEOF'
+          import json, os
+          json.dump({
+              "arb_index": "-1", "arb_detected": False,
+              "major": "-1", "minor": "-1", "partition": None,
+              "partitions": {}, "package_type": "full",
+              "version": os.environ.get("VERSION") or None,
+              "md5": os.environ.get("MD5") or None,
+              "ota_version": os.environ.get("OTA_VERSION") or None,
+              "ota_metadata": {"url": os.environ.get("URL"),
+                               "ota_version": os.environ.get("OTA_VERSION") or None},
+          }, open("result.json", "w"))
           PYEOF
+          fi
 
           rm -f skip_check.txt
 

@@ -72,13 +72,17 @@ jobs:
           echo "md5=$MD5" >> $GITHUB_OUTPUT
           echo "ota_version=$OTA_VERSION" >> $GITHUB_OUTPUT
 
-      - name: Cache ARB Data
+      # Cache only the verified max-over-partitions API result, never a
+      # lone xbl_config image or the output of an old parser. arb-v12
+      # invalidates entries checked without strict seed/MD5 identity and
+      # full signed-partition coverage.
+      - name: Cache ARB Result
         id: cache-arb
         if: ${{ !inputs.force_recheck && (matrix.source || 'springer') == 'springer' }}
-        uses: actions/cache@v5
+        uses: actions/cache/restore@v5
         with:
-          path: firmware_data/
-          key: arb-v9-${{ matrix.device }}-${{ matrix.variant }}-${{ steps.get_details.outputs.version }}-${{ steps.get_details.outputs.md5 }}
+          path: result.json
+          key: arb-v12-maxpart-${{ matrix.device }}-${{ matrix.variant }}-${{ steps.get_details.outputs.version }}-${{ steps.get_details.outputs.md5 }}
 
       - name: Check ARB via OOS Downloader API (Springer)
         id: api_arb
@@ -102,6 +106,15 @@ jobs:
             rm -f result.json
             echo "ok=false" >> $GITHUB_OUTPUT
           fi
+
+      # Only cache the API result: the aria2c fallback result must never
+      # poison this cache.
+      - name: Save ARB Result Cache
+        if: ${{ !inputs.force_recheck && steps.api_arb.outputs.ok == 'true' }}
+        uses: actions/cache/save@v5
+        with:
+          path: result.json
+          key: arb-v12-maxpart-${{ matrix.device }}-${{ matrix.variant }}-${{ steps.get_details.outputs.version }}-${{ steps.get_details.outputs.md5 }}
 
       - name: Download Firmware
         if: steps.cache-arb.outputs.cache-hit != 'true' && steps.api_arb.outputs.ok != 'true' && (matrix.source || 'springer') == 'springer'
@@ -156,11 +169,37 @@ jobs:
              exit 1 # In backfill we might want to fail the job
           fi
 
-      - name: Analyze Firmware
-        if: (matrix.source || 'springer') == 'springer' && steps.api_arb.outputs.ok != 'true' && (hashFiles('firmware.zip') != '' || steps.cache-arb.outputs.cache-hit == 'true')
+      - name: Check ARB locally (all signed partitions)
+        if: (matrix.source || 'springer') == 'springer' && steps.cache-arb.outputs.cache-hit != 'true' && steps.api_arb.outputs.ok != 'true' && hashFiles('firmware.zip') != ''
         run: |
-          # Pass 'firmware.zip' even if missing, analyze_firmware will skip it if cache hit
-          python3 analyze_firmware.py firmware.zip --tools-dir tools --output-dir extracted --final-dir firmware_data --allow-unknown --json > result.json
+          # Fail-closed local check: extracts every candidate present in
+          # the payload manifest (xbl_config, tz, xbl, abl, uefi, hyp,
+          # keymaster, xbl_ramdump), takes the max, validates the
+          # ota_version seed/version and local MD5.
+          if ! python3 check_local_zip.py firmware.zip \
+            --tools-dir tools \
+            --output-dir extracted \
+            --version "${{ steps.get_details.outputs.version }}" \
+            --ota-version "${{ steps.get_details.outputs.ota_version }}" \
+            --md5 "${{ steps.get_details.outputs.md5 }}" \
+            --url "${{ steps.get_details.outputs.url }}" \
+            --json > result.json; then
+            # Unverifiable package: undetectable (-1), never safe.
+            echo "Local ARB check unverifiable, recording undetectable"
+            VERSION="${{ steps.get_details.outputs.version }}" MD5="${{ steps.get_details.outputs.md5 }}" OTA_VERSION="${{ steps.get_details.outputs.ota_version }}" URL="${{ steps.get_details.outputs.url }}" python3 - <<'PYEOF'
+          import json, os
+          json.dump({
+              "arb_index": "-1", "arb_detected": False,
+              "major": "-1", "minor": "-1", "partition": None,
+              "partitions": {}, "package_type": "full",
+              "version": os.environ.get("VERSION") or None,
+              "md5": os.environ.get("MD5") or None,
+              "ota_version": os.environ.get("OTA_VERSION") or None,
+              "ota_metadata": {"url": os.environ.get("URL"),
+                               "ota_version": os.environ.get("OTA_VERSION") or None},
+          }, open("result.json", "w"))
+          PYEOF
+          fi
 
       - name: Check ARB via HTTP Range (OU)
         if: startsWith(matrix.source || 'springer', 'ou_')
