@@ -47,7 +47,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| China | PYB110 | PYB110_17.0.2.302(CN01)<br><details><summary>MD5</summary><code>1b344c1a13d36be8841e1303909b2c57</code></details> | **0** | Major: 4, Minor: 0 | 2026-12-21 | ✅ Safe |
+| China | PYB110 | PYB110_17.0.2.302(CN01)<br><details><summary>MD5</summary><code>1b344c1a13d36be8841e1303909b2c57</code></details> | **1** | Major: 4, Minor: 0 | 2026-12-21 | ❌ Protected |
 
 <details>
 <summary>📜 <b>China History</b> (click to expand)</summary>

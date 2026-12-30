@@ -23,7 +23,12 @@ from package_type import classify_package
 
 logger = logging.getLogger(__name__)
 
-PARTITION_CANDIDATES = ["xbl_config", "xbl", "abl", "xbl_ramdump"]
+# ARB is per-partition: a build can bump the fuse in one signed image
+# while xbl_config stays at 0 (OnePlus 16 17.0.2.302: tz=1,
+# xbl_config=0, downgrade bricks). The reported index must be the max
+# over all signed bootloader partitions, never the first parseable one.
+PARTITION_CANDIDATES = ["xbl_config", "tz", "xbl", "abl", "uefi", "hyp",
+                        "keymaster", "xbl_ramdump"]
 MAX_PARTITION_SIZE = 10 * 1024 * 1024
 
 
@@ -346,22 +351,45 @@ def check_arb(download_url):
     for partition in manifest.partitions:
         partitions.setdefault(partition.partition_name, partition)
 
+    results = {}
     for name in PARTITION_CANDIDATES:
         partition = partitions.get(name)
         if partition is None:
             continue
         logger.info("Found candidate partition: %s", name)
-        data = _extract_partition(url, partition, blob_data_start)
-        if not data:
-            logger.warning("Could not extract %s", name)
+        try:
+            data = _extract_partition(url, partition, blob_data_start)
+        except Exception as exc:  # noqa: BLE001
+            if name == "tz":
+                raise ArbUndetectableError(
+                    f"tz present but extraction failed: {exc}") from exc
+            logger.warning("Could not extract %s: %s", name, exc)
             continue
-        if len(data) > MAX_PARTITION_SIZE:
-            logger.warning("Partition %s too large: %s bytes", name, len(data))
+        if not data or len(data) > MAX_PARTITION_SIZE:
+            if name == "tz":
+                raise ArbUndetectableError("tz present but unusable")
+            logger.warning("Could not extract %s", name)
             continue
         result = parse_elf64_arb(data)
         if result:
             result["partition"] = name
-            result["package_type"] = package["package_type"]
-            return result
+            results[name] = result
+        elif name == "tz":
+            raise ArbUndetectableError("tz present but ARB unparseable")
 
-    raise ArbUndetectableError("Could not determine ARB from any partition")
+    if not results:
+        raise ArbUndetectableError("Could not determine ARB from any partition")
+    best = select_max_arb(results)
+    best["package_type"] = package["package_type"]
+    best["partitions"] = {n: r["arb"] for n, r in results.items()}
+    return best
+
+
+def select_max_arb(results):
+    """Pick the highest ARB among per-partition results (ties: first)."""
+    best = None
+    for name in PARTITION_CANDIDATES:
+        result = results.get(name)
+        if result and (best is None or result["arb"] > best["arb"]):
+            best = result
+    return dict(best) if best else None

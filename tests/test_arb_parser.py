@@ -111,3 +111,9 @@ class TestParseXblConfigFile:
     def test_missing_file_raises(self, tmp_path):
         with pytest.raises(OSError):
             parse_xbl_config_file(str(tmp_path / "missing.img"))
+
+
+class TestV8CommonTailNotOem:
+    def test_uefi_software_id_9_is_not_arb_3(self):
+        image = build_xbl_image(8, (4, 0, 0, 0), extra_record=(9, 0, 3, 0))
+        assert parse_elf64_arb(image) == {"arb": 0, "major": 4, "minor": 0}

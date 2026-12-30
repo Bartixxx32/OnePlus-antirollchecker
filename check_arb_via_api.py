@@ -3,7 +3,7 @@
 
 Primary path: POST /api/v2/arb on oosdownloader, which resolves the
 package itself (Springer/OU/OTA sources server-side), range-requests
-only xbl_config plus the OTA metadata seed, and returns the ARB
+xbl_config and tz (ARB can bump in tz alone) and returns the ARB
 result. Fallback: the extract-partition endpoint with a direct URL.
 Used by the historical backfill for every source.
 """
@@ -54,6 +54,17 @@ def check_arb_via_api(url, version, md5=None, partition="xbl_config",
     parsed = parse_elf64_arb(blob)
     if not parsed:
         raise ValueError("Could not parse ARB record from xbl_config")
+    partitions = {partition: parsed["arb"]}
+    if partition == "xbl_config":
+        # ARB can bump in tz while xbl_config stays 0 (OnePlus 16
+        # 17.0.2.302); reporting xbl_config alone marked it safe.
+        tz = check_arb_via_api(url, version, md5=md5, partition="tz",
+                               session=session, timeout=timeout)
+        partitions["tz"] = int(tz["arb_index"])
+        if partitions["tz"] > parsed["arb"]:
+            parsed = {"arb": partitions["tz"],
+                      "major": int(tz["major"]), "minor": int(tz["minor"])}
+            partition = "tz"
 
     return {
         "arb_index": str(parsed["arb"]),
@@ -61,6 +72,7 @@ def check_arb_via_api(url, version, md5=None, partition="xbl_config",
         "major": str(parsed["major"]),
         "minor": str(parsed["minor"]),
         "partition": partition,
+        "partitions": partitions,
         "package_type": "full",
         "md5": md5 or response.headers.get("X-Fw-Md5") or None,
     }

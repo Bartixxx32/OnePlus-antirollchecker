@@ -101,8 +101,20 @@ def parse_elf64_arb(data: bytes):
 
     off, common, qti = header
 
-    # Classic layout used by hash-table v7 and older: the OEM metadata
-    # starts right after the 36-byte header and the common/QTI blocks.
+    # Proper layout: header is 40 bytes (v7 and older) or 56 bytes
+    # (v8, extra signature-2 fields), then common, QTI and OEM blocks.
+    # The old "36-byte header" math landed 16 bytes early: on v8 that
+    # reads the common-metadata tail (software_id, 0, hash_algo, 0) --
+    # plausible-looking garbage for software_id <= 10 (uefi: major=9,
+    # arb=3). xbl_config (id 37) only escaped by being implausible.
+    version = struct.unpack_from("<I", data, hash_start + off)[0]
+    hdr_size = 56 if version >= 8 else 40
+    proper = hash_start + (off - 4) + hdr_size + common + qti
+    record = _read_record(data, proper)
+    if record and _plausible(*record) and (version < 8 or record[0] >= 1):
+        major, minor, arb, _ = record
+        return {"arb": arb, "major": major, "minor": minor}
+
     classic = hash_start + off + 36 + common + qti
     record = _read_record(data, classic)
 
