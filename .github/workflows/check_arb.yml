@@ -464,35 +464,65 @@ jobs:
           python-version: '3.11'
           cache: 'pip'
 
-      - name: Restore History & Generate README
-        run: |
-          
-          # Install dependencies
-          pip install -r requirements.txt
-
-          # Generate
-          python3 clean_orphans.py
-          python3 generate_database.py
-          python3 generate_readme.py
-          python3 generate_site.py
+      - name: Install Python Dependencies
+        run: pip install -r requirements.txt
 
       - name: Commit and Push
         run: |
+          set -euo pipefail
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
+
+          generate() {
+            python3 clean_orphans.py
+            python3 generate_database.py
+            python3 generate_readme.py
+            python3 generate_site.py
+          }
+
+          generate
           git add -A data/history/
           git add README.md data/database.json
-          git commit -m "Update ARB history and README" || echo "No changes to commit"
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "Update ARB history and README"
+
           # The matrix can take ~20 minutes; main may have moved (e.g. a
-          # hotfix pushed while jobs run), so a plain push is rejected as
-          # non-fast-forward and the run's history artifacts are lost.
+          # hotfix or another scheduled run pushed while jobs ran), so a
+          # plain push is rejected as non-fast-forward. Rebase onto the
+          # latest main, resolving generated-file conflicts by taking
+          # upstream and regenerating from the merged history, then retry.
           for attempt in 1 2 3 4 5; do
-            if git pull --rebase origin main && git push origin HEAD:main; then
+            if git push origin HEAD:main; then
               exit 0
             fi
-            echo "Push attempt $attempt failed, retrying..."
-            git rebase --abort 2>/dev/null || true
+            echo "Push attempt $attempt failed, syncing with origin/main..."
             sleep $((attempt * 5))
+            git fetch origin main
+            if ! git rebase origin/main; then
+              while IFS= read -r file; do
+                [ -n "$file" ] || continue
+                case "$file" in
+                  README.md|data/database.json) git checkout --ours -- "$file" ;;
+                  *) git checkout --theirs -- "$file" ;;
+                esac
+                git add -- "$file"
+              done < <(git diff --name-only --diff-filter=U)
+              GIT_EDITOR=true git rebase --continue
+            fi
+            generate
+            git add -A data/history/
+            git add README.md data/database.json
+            if git diff --cached --quiet; then
+              continue
+            fi
+            if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then
+              git commit -m "Update ARB history and README"
+            else
+              git commit --amend --no-edit
+            fi
           done
           echo "Failed to push history after retries"
           exit 1
