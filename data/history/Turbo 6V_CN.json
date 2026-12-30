@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "version": "PLY110_17.0.0.101(CN01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-30",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "193a66505fa12bbd7ae2562afcf62fdc",
+      "ota_version": "PLY110_11.C.11_1110_202611041133"
+    },
+    {
       "version": "PLY110_16.0.9.401(CN01)",
       "arb": 1,
       "major": 3,
@@ -12,32 +25,6 @@
       "package_type": "full",
       "md5": "da284303471f4f79303431c50a7f81b1",
       "ota_version": "PLY110_11.A.39_0390_202607101221"
-    },
-    {
-      "version": "PLY110_16.0.10.600(CN01)",
-      "arb": 1,
-      "major": 3,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-12-29",
-      "last_checked": "2026-12-29",
-      "status": "archived",
-      "package_type": "full",
-      "md5": "845125087b6a56b9784a8a6b6c891b54",
-      "ota_version": "PLY110_11.A.45_0450_202609082024"
-    },
-    {
-      "version": "PLY110_16.0.7.200(CN01)",
-      "arb": 1,
-      "major": 3,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-12-29",
-      "last_checked": "2026-12-29",
-      "status": "archived",
-      "package_type": "full",
-      "md5": "453b34114053222f70588165bd080a64",
-      "ota_version": "PLY110_11.A.36_0360_202605070113"
     },
     {
       "version": "PLY110_16.0.8.300(CN01)",
@@ -53,6 +40,19 @@
       "ota_version": "PLY110_11.A.37_0370_202606032110"
     },
     {
+      "version": "PLY110_16.0.7.200(CN01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "453b34114053222f70588165bd080a64",
+      "ota_version": "PLY110_11.A.36_0360_202605070113"
+    },
+    {
       "version": "PLY110_16.0.2.412(CN01)",
       "arb": 0,
       "major": 3,
@@ -65,7 +65,7 @@
       "ota_version": "PLY110_11.A.22_0220_202601052046"
     },
     {
-      "version": "PLY110_17.0.0.101(CN01)",
+      "version": "PLY110_16.0.10.600(CN01)",
       "arb": 1,
       "major": 3,
       "minor": 0,
@@ -74,8 +74,8 @@
       "last_checked": "2026-12-29",
       "status": "archived",
       "package_type": "full",
-      "md5": "193a66505fa12bbd7ae2562afcf62fdc",
-      "ota_version": "PLY110_11.A.11_1110_202611041133"
+      "md5": "845125087b6a56b9784a8a6b6c891b54",
+      "ota_version": "PLY110_11.A.45_0450_202609082024"
     }
   ],
   "device": "OnePlus Turbo 6V",
