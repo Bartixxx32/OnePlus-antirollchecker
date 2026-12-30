@@ -117,3 +117,27 @@ class TestV8CommonTailNotOem:
     def test_uefi_software_id_9_is_not_arb_3(self):
         image = build_xbl_image(8, (4, 0, 0, 0), extra_record=(9, 0, 3, 0))
         assert parse_elf64_arb(image) == {"arb": 0, "major": 4, "minor": 0}
+
+
+class TestMultiImageContainer:
+    """OnePlus 13 xbl: ELF32 wrappers + embedded ELF64 with the record."""
+
+    def _elf32_wrapper(self, size=256):
+        elf = bytearray(size)
+        elf[0:4] = b"\x7fELF"
+        elf[4] = 1  # ELFCLASS32
+        return bytes(elf)
+
+    def test_embedded_elf64_record_found(self):
+        image = (self._elf32_wrapper() + self._elf32_wrapper(512)
+                 + build_xbl_image(7, (3, 0, 0, 0)))
+        assert parse_elf64_arb(image) == {"arb": 0, "major": 3, "minor": 0}
+
+    def test_embedded_bump_wins_over_top_level_zero(self):
+        image = (build_xbl_image(7, (3, 0, 0, 0))
+                 + build_xbl_image(7, (3, 0, 2, 0)))
+        assert parse_elf64_arb(image)["arb"] == 2
+
+    def test_bare_elf_magic_without_hash_segment_ignored(self):
+        image = self._elf32_wrapper() + b"\x7fELF\x02" + b"\x00" * 512
+        assert parse_elf64_arb(image) is None

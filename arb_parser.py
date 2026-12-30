@@ -82,11 +82,8 @@ def _read_record(data: bytes, pos: int):
     return major, minor, arb, reserved
 
 
-def parse_elf64_arb(data: bytes):
-    """Extract ARB metadata from an xbl_config ELF image.
-
-    Returns a dict with ``arb``, ``major`` and ``minor`` or ``None``.
-    """
+def _parse_single_elf64_arb(data: bytes):
+    """Extract ARB metadata from one ELF64 image at offset 0."""
     segment = _find_hash_segment(data)
     if not segment:
         return None
@@ -141,6 +138,36 @@ def parse_elf64_arb(data: bytes):
         pos += 16
 
     return None
+
+
+def parse_elf64_arb(data: bytes):
+    """Extract the max ARB metadata from a partition image.
+
+    Some partitions are multi-image containers, not a single ELF64:
+    OnePlus 13 xbl is ELF32 wrapper images followed by an embedded
+    ELF64 image that carries the ARB record (2026-12-30: top-level
+    parse returned None and the local fallback recorded the build
+    undetectable after an 8 GB download). Scan for embedded ELF64
+    images and take the maximum over every sub-image with a
+    structurally valid hash segment, so a bump in any sub-image is
+    seen. Returns ``{"arb", "major", "minor"}`` or ``None``.
+    """
+    if not data:
+        return None
+    best = None
+    offset = 0
+    scanned = 0
+    while scanned < 64:
+        offset = data.find(ELF_MAGIC, offset)
+        if offset < 0:
+            break
+        scanned += 1
+        if offset + 64 <= len(data) and data[offset + 4] == 2:
+            result = _parse_single_elf64_arb(data[offset:])
+            if result and (best is None or result["arb"] > best["arb"]):
+                best = result
+        offset += 4
+    return best
 
 
 def parse_xbl_config_file(path: str):
