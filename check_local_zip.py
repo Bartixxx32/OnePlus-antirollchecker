@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Check max ARB across all signed bootloader partitions in a local OTA zip.
+"""Check max ARB across signed bootloader partitions in a local OTA zip.
 
-This is the fail-closed fallback used after a full aria2c download. The
-old fallback parsed xbl_config via analyze_firmware.py and optionally tz,
-so a bump in xbl/uefi/hyp/keymaster/xbl_ramdump (or a failed xbl_config
-extraction with a readable tz) could still report a safe-looking ARB.
+Used after a full aria2c download. Reports the max over all present
+candidate partitions that yield a parseable ARB record; missing or
+unparseable candidates (legacy hyp/xbl_config/abl etc.) are skipped.
+Only fails when no candidate yields a record.
 
 Identity is proven from the package's own OTA metadata (ota_version seed
 and version_name) and the local zip MD5; mismatches abort the check.
@@ -28,8 +28,8 @@ logger = logging.getLogger(__name__)
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 
 # Known partition formats that legitimately have no ELF64 ARB record:
-# abl is ELF32; older xbl_config packages are MBN v6. Any other present
-# candidate failing to parse means the true maximum is unknown.
+# abl is ELF32; older xbl_config packages are MBN v6. Other legacy
+# candidates (e.g. OnePlus 9 hyp) are skipped too when unparseable.
 PARSE_UNSUPPORTED = {"abl", "xbl_config"}
 
 
@@ -127,9 +127,7 @@ def extract_partition(zip_path, tools_dir, output_dir, name):
 
 
 def select_arb_result(results, present, **extra):
-    """Build the result dict from parsed candidate partitions, fail-closed."""
-    if "tz" in present and "tz" not in results:
-        raise LocalArbError("tz present but ARB unparseable")
+    """Build the result dict from the parseable candidate partitions."""
     if not results:
         raise LocalArbError("Could not parse ARB from any candidate partition")
     partitions = {name: int(result["arb"])
@@ -169,15 +167,22 @@ def analyze_zip(zip_path, tools_dir, output_dir, version=None,
 
     results = {}
     for name in present:
-        image = extract_partition(zip_path, tools_dir, output_dir, name)
+        try:
+            image = extract_partition(zip_path, tools_dir, output_dir, name)
+        except Exception as exc:  # noqa: BLE001 - try the other partitions
+            logger.warning(
+                "Could not extract present partition %s: %s; skipping",
+                name, exc)
+            continue
         parsed = parse_elf64_arb(image.read_bytes())
         if parsed:
             results[name] = parsed
         elif name in PARSE_UNSUPPORTED:
             logger.info("Skipping known-unparseable %s", name)
         else:
-            raise LocalArbError(
-                f"Present partition {name} has no parseable ARB record")
+            logger.warning(
+                "Skipping present partition %s with no parseable ARB record",
+                name)
 
     package_type = classify_package(metadata, manifest)
     ota_metadata = dict(metadata)

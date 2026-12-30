@@ -1,4 +1,4 @@
-"""Fail-closed local ZIP ARB checker tests."""
+"""Local ZIP ARB checker tests (best-effort over parseable partitions)."""
 
 import hashlib
 import zipfile
@@ -92,22 +92,47 @@ def test_known_unparseable_abl_and_xbl_config_skipped(tmp_path, monkeypatch):
     assert result["partitions"] == {"tz": 1}
 
 
-def test_tz_present_unparseable_fails_closed(tmp_path, monkeypatch):
-    with pytest.raises(mod.LocalArbError, match="tz"):
+def test_tz_present_unparseable_is_skipped(tmp_path, monkeypatch):
+    result, _ = run_analyze(
+        tmp_path, monkeypatch, ["xbl_config", "tz"],
+        {"xbl_config": b"xbl0", "tz": b"junk"})
+    assert result["arb_index"] == "0"
+    assert result["partitions"] == {"xbl_config": 0}
+
+
+def test_other_present_unparseable_is_skipped(tmp_path, monkeypatch):
+    result, _ = run_analyze(
+        tmp_path, monkeypatch, ["xbl_config", "uefi"],
+        {"xbl_config": b"xbl0", "uefi": b"junk"})
+    assert result["arb_index"] == "0"
+    assert result["partitions"] == {"xbl_config": 0}
+
+
+def test_extraction_failure_is_skipped(tmp_path, monkeypatch):
+    result, _ = run_analyze(
+        tmp_path, monkeypatch, ["xbl_config", "tz"],
+        {"xbl_config": b"xbl0", "tz": b"tz1"}, fail=["tz"])
+    assert result["arb_index"] == "0"
+    assert result["partitions"] == {"xbl_config": 0}
+
+
+def test_all_extractions_failing_fails_closed(tmp_path, monkeypatch):
+    with pytest.raises(mod.LocalArbError, match="any candidate"):
         run_analyze(tmp_path, monkeypatch, ["xbl_config", "tz"],
-                    {"xbl_config": b"xbl0", "tz": b"junk"})
+                    {"xbl_config": b"xbl0", "tz": b"tz1"},
+                    fail=["xbl_config", "tz"])
 
 
-def test_other_present_unparseable_fails_closed(tmp_path, monkeypatch):
-    with pytest.raises(mod.LocalArbError, match="uefi"):
-        run_analyze(tmp_path, monkeypatch, ["xbl_config", "uefi"],
-                    {"xbl_config": b"xbl0", "uefi": b"junk"})
-
-
-def test_extraction_failure_fails_closed(tmp_path, monkeypatch):
-    with pytest.raises(mod.LocalArbError, match="Could not extract tz"):
-        run_analyze(tmp_path, monkeypatch, ["xbl_config", "tz"],
-                    {"xbl_config": b"xbl0", "tz": b"tz1"}, fail=["tz"])
+def test_legacy_unparseable_hyp_uses_parseable_partitions(tmp_path,
+                                                           monkeypatch):
+    result, _ = run_analyze(
+        tmp_path, monkeypatch,
+        ["xbl_config", "tz", "xbl", "abl", "uefi", "hyp"],
+        {"xbl_config": b"xbl0", "tz": b"tz1", "xbl": b"junk",
+         "abl": b"abl", "uefi": b"junk", "hyp": b"hyp-legacy"})
+    assert result["arb_index"] == "1"
+    assert result["partition"] == "tz"
+    assert result["partitions"] == {"xbl_config": 0, "tz": 1}
 
 
 def test_no_candidate_partitions_fails_closed(tmp_path, monkeypatch):

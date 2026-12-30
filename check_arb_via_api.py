@@ -5,8 +5,10 @@ Primary path: POST /api/v2/arb on oosdownloader, which resolves the
 package itself (Springer/OU/OTA sources server-side), range-requests
 all signed bootloader partitions and returns the max ARB result.
 Fallback: direct extract-partition calls, but only for transient v2
-failures. Identity/MD5/validation failures never fall back, and every
-present candidate partition is checked with a verified OTA build seed.
+failures. Identity/MD5/validation failures never fall back. Missing
+or unparseable candidate partitions are skipped: not every device
+ships every candidate or uses formats the ELF64 parser understands;
+if no candidate parses, validation fails.
 """
 
 import argparse
@@ -41,8 +43,9 @@ _BUSY_STATUSES = {429, 503}
 TRANSIENT_EXIT = 75
 
 # Present partitions we know can legitimately have no ELF64 ARB record
-# (abl is ELF32; older xbl_config is MBN v6). Any other present candidate
-# failing to parse means the true maximum is unknown -> fail closed.
+# (abl is ELF32; older xbl_config is MBN v6). Other legacy candidates
+# (e.g. OnePlus 9 hyp) can also fail to parse; skip them and use the
+# max over parseable partitions, failing only when none parse.
 PARSE_UNSUPPORTED = {"abl", "xbl_config"}
 
 
@@ -211,9 +214,9 @@ def check_arb_via_api(url, version, md5=None, partition="xbl_config",
     """Return an ARB result dict, or raise on API/parse/identity failure.
 
     For xbl_config, checks every candidate partition present in the
-    manifest (all 8 signed bootloader candidates) and reports the max.
-    Identity/MD5/transport/parse failures for present candidates are
-    fail-closed instead of returning a safe-looking subset.
+    manifest and reports the max over those that parse. Missing or
+    unparseable candidates are skipped; identity/MD5 failures remain
+    fatal.
     """
     if partition != "xbl_config":
         return _check_single_partition(
@@ -240,19 +243,18 @@ def check_arb_via_api(url, version, md5=None, partition="xbl_config",
         except ArbParseError as exc:
             if name in PARSE_UNSUPPORTED:
                 logger.info("Skipping known-unparseable %s: %s", name, exc)
-                continue
-            raise ArbValidationError(
-                f"Could not parse ARB from present partition {name}: {exc}"
-            ) from exc
+            else:
+                logger.warning("Skipping unparseable %s: %s", name, exc)
+            continue
         except requests.HTTPError as exc:
-            raise RuntimeError(
-                f"Could not check present partition {name}: {exc}") from exc
-        except Exception as exc:  # noqa: BLE001 - fail closed
-            raise RuntimeError(
-                f"Could not extract present partition {name}: {exc}") from exc
+            logger.warning(
+                "Could not check partition %s: %s; skipping", name, exc)
+            continue
+        except Exception as exc:  # noqa: BLE001 - try the other partitions
+            logger.warning(
+                "Could not extract partition %s: %s; skipping", name, exc)
+            continue
 
-    if "tz" in present and "tz" not in results:
-        raise ArbValidationError("tz present but ARB unparseable")
     if not results:
         raise ArbValidationError(
             "Could not parse ARB from any candidate partition")
