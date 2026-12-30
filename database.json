@@ -1043,6 +1043,23 @@
         "regions": [
           "IN"
         ]
+      },
+      "CPH2447_13.1.0.596(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2447_11.A.27_0270_202310120940",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
       }
     }
   },
@@ -1332,6 +1349,24 @@
           "GLO": "e698b0fa87d61c1b081abe119c52fb86",
           "EU": "c1f0435152c274076284d579f94b3427"
         }
+      },
+      "CPH2449_13.1.0.596(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2449_11.A.27_0270_202310120928",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "GLO",
+          "EU"
+        ]
       }
     }
   },
@@ -3566,6 +3601,40 @@
         "regions": [
           "EU"
         ]
+      },
+      "CPH2551_14.0.0.501(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2551_11.C.56_1560_202402262138",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "EU"
+        ]
+      },
+      "CPH2551_13.2.0.301(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2551_11.A.50_0500_202401091557",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "EU"
+        ]
       }
     }
   },
@@ -3917,6 +3986,40 @@
         "is_incremental": false,
         "first_seen": "2026-02-13",
         "last_checked": "2026-02-13",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
+      "CPH2573_15.0.0.501(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2573_11.C.64_1640_202501030352",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
+      "CPH2573_14.0.0.850(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2573_11.A.78_0780_202409181845",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
@@ -4652,6 +4755,57 @@
         "regions": [
           "IN"
         ]
+      },
+      "CPH2585_15.0.0.870(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2585_11.C.48_1480_202509281425",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
+      "CPH2585_15.0.0.600(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2585_11.C.33_1330_202502131502",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
+      "CPH2585_14.0.0.832(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2585_11.A.77_0770_202409191405",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
       }
     }
   },
@@ -4827,6 +4981,42 @@
           "GLO"
         ]
       },
+      "CPH2609_15.0.0.870(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2609_11.C.48_1480_202509281426",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "EU",
+          "GLO"
+        ]
+      },
+      "CPH2609_15.0.0.600(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2609_11.C.33_1330_202502131503",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "EU",
+          "GLO"
+        ]
+      },
       "CPH2609_14.0.0.832(EX01)": {
         "arb": 0,
         "arb_detected": true,
@@ -4841,7 +5031,8 @@
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU"
+          "EU",
+          "GLO"
         ]
       }
     }
@@ -4995,6 +5186,57 @@
         "regions": [
           "IN"
         ]
+      },
+      "CPH2613_15.0.0.1301(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2613_11.C.26_1260_202510140100",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
+      "CPH2613_15.0.0.600(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2613_11.C.22_1220_202502131942",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
+      "CPH2613_14.0.1.708(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2613_11.A.37_0370_202409231318",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
       }
     }
   },
@@ -5137,16 +5379,16 @@
         }
       },
       "CPH2619_16.0.5.1301(EX01)": {
-        "arb": -1,
-        "arb_detected": false,
-        "major": -1,
-        "minor": -1,
+        "arb": 0,
+        "arb_detected": true,
+        "major": 0,
+        "minor": 120,
         "md5": "931229efec9803f519cd30981566e5cb",
         "ota_version": null,
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-11-10",
-        "last_checked": "2026-11-10",
+        "last_checked": "2026-12-29",
         "status": "current",
         "is_hardcoded": true,
         "regions": [
@@ -5539,15 +5781,20 @@
         "minor": 0,
         "md5": "c0a7c5363c15bb31d5bcca7553f7f4c9",
         "ota_version": "CPH2645_11.C.60_1600_202507081931",
-        "package_type": null,
+        "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-11-08",
         "last_checked": "2026-11-08",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
-          "EU"
-        ]
+          "EU",
+          "GLO"
+        ],
+        "md5_by_region": {
+          "EU": "c0a7c5363c15bb31d5bcca7553f7f4c9",
+          "GLO": "6fec694ca97510f090bed58aebea39e6"
+        }
       }
     }
   },
@@ -5865,6 +6112,40 @@
         "is_incremental": false,
         "first_seen": "2026-02-13",
         "last_checked": "2026-03-10",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
+      "CPH2649_15.0.0.850(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "a7e3d9e38b3b66e2d72525858482796f",
+        "ota_version": "CPH2649_11.C.67_1670_202508051944",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
+      "CPH2649_15.0.0.840(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "2bbed39cc6bcf27f3cae7a651c54fee7",
+        "ota_version": "CPH2649_11.C.65_1650_202507071508",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
@@ -6226,17 +6507,58 @@
         "arb_detected": true,
         "major": 3,
         "minor": 0,
-        "md5": "c702554a85e63c7afd930241112ea3bc",
+        "md5": null,
         "ota_version": "CPH2653_11.C.68_1680_202508292048",
-        "package_type": null,
+        "package_type": "full",
         "is_incremental": false,
-        "first_seen": "2026-02-13",
-        "last_checked": "2026-02-13",
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
+          "GLO",
           "EU"
         ]
+      },
+      "CPH2653_15.0.0.850(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "CPH2653_11.C.67_1670_202508051945",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "GLO",
+          "EU"
+        ]
+      },
+      "CPH2653_15.0.0.840(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "ebe51460e13e7bbae7905cd79c07b09d",
+        "ota_version": "CPH2653_11.C.65_1650_202507071509",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "GLO",
+          "EU"
+        ],
+        "md5_by_region": {
+          "GLO": "ebe51460e13e7bbae7905cd79c07b09d",
+          "EU": "30deca63e7fe269fa319313e29c7e6cf"
+        }
       }
     }
   },
@@ -7436,6 +7758,40 @@
         "is_incremental": false,
         "first_seen": "2026-02-13",
         "last_checked": "2026-02-13",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
+      "CPH2691_15.0.0.850(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "3603fa27d91cc4331d34ebd2d5ae6b4c",
+        "ota_version": "CPH2691_11.C.61_1610_202508072356",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
+      "CPH2691_15.0.0.840(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "78fa8aba33757d486ff17a621dec9a7a",
+        "ota_version": "CPH2691_11.C.60_1600_202507081930",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
@@ -8804,11 +9160,11 @@
         "major": 3,
         "minor": 0,
         "md5": "0b321eb8a69298a4847ed51d4bbe109b",
-        "ota_version": "CPH2765_11.A.23_1230_202610181524",
+        "ota_version": "CPH2765_11.C.23_1230_202610181524",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-12-29",
-        "last_checked": "2026-12-29",
+        "last_checked": "2026-12-30",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
@@ -10057,11 +10413,11 @@
         "major": 3,
         "minor": 0,
         "md5": "98b7b2c7ebc699931a237f6e46323229",
-        "ota_version": "CPH2865_11.A.27_1270_202611172052",
+        "ota_version": "CPH2865_11.C.27_1270_202611172052",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-12-29",
-        "last_checked": "2026-12-29",
+        "last_checked": "2026-12-30",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
@@ -10074,11 +10430,11 @@
         "major": 3,
         "minor": 0,
         "md5": "5ce671f3dfa956b0291f76bc0dd48e42",
-        "ota_version": "CPH2865_11.A.26_1260_202611062154",
+        "ota_version": "CPH2865_11.C.26_1260_202611062154",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-12-29",
-        "last_checked": "2026-12-29",
+        "last_checked": "2026-12-30",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
@@ -11204,6 +11560,57 @@
         "regions": [
           "CN"
         ]
+      },
+      "NE2210_13.1.0.196(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": "a53769ecbd653bfb2394a78d80c790a2",
+        "ota_version": "NE2210_11.C.62_1620_202310112212",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "NE2210_11_C.26": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": "a96a340d112d5d8befdf43d3f6c8bb05",
+        "ota_version": "NE2210_11.C.26_1260_202301032128",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "NE2210_11_A.19": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": "d518184a8ce3bd6123cc5e5e4c6c1752",
+        "ota_version": "NE2210_11.A.19_0190_202210202243",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
       }
     }
   },
@@ -11378,6 +11785,23 @@
         "first_seen": "2026-09-16",
         "last_checked": "2026-09-16",
         "status": "current",
+        "is_hardcoded": false,
+        "regions": [
+          "IN"
+        ]
+      },
+      "NE2211_11_C.30": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "NE2211_11.C.30_1300_202303210951",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "IN"
@@ -11600,6 +12024,42 @@
           "EU": "48c7cc94e62946762e71b32f7f264f26",
           "GLO": "c4d883a698e3f1de8a8a6392fd5c36ba"
         }
+      },
+      "NE2213_11_C.26": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "NE2213_11.A.26_1260_202301101950",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "EU",
+          "GLO"
+        ]
+      },
+      "NE2213_11_A.17": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
+        "md5": null,
+        "ota_version": "NE2213_11.A.17_0170_202209131500",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "EU",
+          "GLO"
+        ]
       }
     }
   },
@@ -12759,6 +13219,23 @@
         "regions": [
           "CN"
         ]
+      },
+      "PJD110_14.0.0.860(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "9406262a0c09947dabb8f60b67ef462c",
+        "ota_version": "PJD110_11.A.79_0790_202410090945",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
       }
     }
   },
@@ -13454,6 +13931,74 @@
         "regions": [
           "CN"
         ]
+      },
+      "PJZ110_15.0.0.861(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "6a1b98c8c414f766adc59dac39ab7ade",
+        "ota_version": "PJZ110_11.A.79_0790_202509190232",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PJZ110_15.0.0.860(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "aeacbcf1b173abc12de66368e45087f7",
+        "ota_version": "PJZ110_11.A.78_0780_202508271632",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PJZ110_15.0.0.851(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "bf5cc5ab6653741a35f3f42bdd2081ca",
+        "ota_version": "PJZ110_11.A.77_0770_202508130220",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PJZ110_15.0.0.840(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "bdf84a5a2a209d4fa1f546fed820d01c",
+        "ota_version": "PJZ110_11.A.73_0730_202506302156",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
       }
     }
   },
@@ -13678,6 +14223,40 @@
         "is_incremental": false,
         "first_seen": "2026-02-13",
         "last_checked": "2026-03-18",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PKG110_15.0.0.850(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "674ca2648adfc246d6da3a463c85d351",
+        "ota_version": "PKG110_11.A.62_0620_202508062102",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PKG110_15.0.0.840(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "76bf3492b65224f2616a016502dd00a1",
+        "ota_version": "PKG110_11.A.60_0600_202507072320",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
@@ -14396,6 +14975,23 @@
         "regions": [
           "CN"
         ]
+      },
+      "PKR110_15.0.0.861(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "daf2fd211b52eee54d34f9c8f3b818be",
+        "ota_version": "PKR110_11.A.41_0410_202508131716",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
       }
     }
   },
@@ -14569,6 +15165,23 @@
         "is_incremental": false,
         "first_seen": "2026-11-08",
         "last_checked": "2026-11-08",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PKH120_15.0.1.860(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "c1a2fe4344127fbc641d768ee7cc536a",
+        "ota_version": "PKH120_11.A.62_0620_202508222105",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
@@ -15036,6 +15649,57 @@
         "is_incremental": false,
         "first_seen": "2026-11-08",
         "last_checked": "2026-11-08",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PKX110_15.0.2.601(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "8f3c572fc97ec177bc66f0e1ac68682a",
+        "ota_version": "PKX110_11.A.54_0540_202509191652",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PKX110_15.0.2.500(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "ee15759a9951f600c3de23b3145772b9",
+        "ota_version": "PKX110_11.A.52_0520_202508221228",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
+        "status": "archived",
+        "is_hardcoded": false,
+        "regions": [
+          "CN"
+        ]
+      },
+      "PKX110_15.0.2.401(CN01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 3,
+        "minor": 0,
+        "md5": "ab462b2c3e44b5b880b314f112656429",
+        "ota_version": "PKX110_11.A.50_0500_202507291332",
+        "package_type": "full",
+        "is_incremental": false,
+        "first_seen": "2026-12-29",
+        "last_checked": "2026-12-29",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
@@ -16108,11 +16772,11 @@
         "major": 3,
         "minor": 0,
         "md5": "b6ca8d25bd2317ab8e4ddd64f6825c23",
-        "ota_version": "PLU110_11.A.13_1130_202611111814",
+        "ota_version": "PLU110_11.C.13_1130_202611111814",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-12-29",
-        "last_checked": "2026-12-29",
+        "last_checked": "2026-12-30",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
@@ -16235,11 +16899,11 @@
         "major": 3,
         "minor": 0,
         "md5": "193a66505fa12bbd7ae2562afcf62fdc",
-        "ota_version": "PLY110_11.A.11_1110_202611041133",
+        "ota_version": "PLY110_11.C.11_1110_202611041133",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-12-29",
-        "last_checked": "2026-12-29",
+        "last_checked": "2026-12-30",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
@@ -16544,7 +17208,7 @@
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-12-29",
-        "last_checked": "2026-12-29",
+        "last_checked": "2026-12-30",
         "status": "archived",
         "is_hardcoded": false,
         "regions": [
