@@ -7,11 +7,11 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-14",
-      "last_checked": "2026-12-29",
+      "last_checked": "2026-12-30",
       "status": "current",
       "package_type": "full",
       "md5": "d1c2ed230a16111e29a806d722ec370e",
-      "ota_version": "OPD2413_11.F.38_2380_202612062325"
+      "ota_version": "PYB110_11.A.49_0490_202612141916"
     },
     {
       "version": "OPD2413_17.0.0.103(CN01)",

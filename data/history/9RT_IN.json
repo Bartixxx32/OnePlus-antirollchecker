@@ -6,11 +6,12 @@
       "major": 0,
       "minor": 120,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-30",
       "status": "current",
       "md5": "ce87f568d2c236229f628f95bb82a08a",
       "package_type": "full",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "MT2111_11.H.26_3260_202601091812"
     }
   ],
   "device": "OnePlus 9RT",

@@ -2,15 +2,16 @@
   "history": [
     {
       "version": "CPH2569_15.0.0.2201(EX01)",
-      "arb": -1,
-      "major": -1,
-      "minor": -1,
-      "arb_detected": false,
+      "arb": 0,
+      "major": 0,
+      "minor": 0,
+      "arb_detected": true,
       "first_seen": "2026-12-14",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-30",
       "status": "current",
       "package_type": "full",
-      "md5": "06e297bb6243d48c196cb9dfda5752ee"
+      "md5": "06e297bb6243d48c196cb9dfda5752ee",
+      "ota_version": "CPH2569_11.F.51_2510_202612021750"
     },
     {
       "version": "CPH2569_15.0.0.2001(EX01)",

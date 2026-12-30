@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "version": "CPH2765_17.0.1.201(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-30",
+      "last_checked": "2026-12-30",
+      "status": "current",
+      "package_type": "full",
+      "md5": "62c4845baf7f305531c04da7f34220ef",
+      "ota_version": "CPH2765_11.C.25_1250_202611052054"
+    },
+    {
       "version": "CPH2765_17.0.0.101(EX01)",
       "arb": 0,
       "major": 3,

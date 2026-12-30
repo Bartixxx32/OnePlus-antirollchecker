@@ -6,11 +6,12 @@
       "major": 0,
       "minor": 120,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-30",
       "status": "current",
       "md5": "6bb15c264956576babcd5ded2eae55d0",
       "package_type": "full",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "OnePlus7Oxygen_14.E.40_GLO_4400_2303231750"
     }
   ],
   "device": "OnePlus 7",

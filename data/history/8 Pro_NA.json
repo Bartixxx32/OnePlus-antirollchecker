@@ -2,16 +2,17 @@
   "history": [
     {
       "version": "IN2025_11_F.67",
-      "arb": -1,
-      "major": -1,
-      "minor": -1,
-      "arb_detected": false,
+      "arb": 0,
+      "major": 0,
+      "minor": 0,
+      "arb_detected": true,
       "first_seen": "2026-11-09",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-30",
       "status": "current",
       "package_type": "full",
       "md5": "9262c4d8d4591ac891d13bf2e3bc9c04",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "IN2025_11.F.67_2670_202306141208"
     },
     {
       "version": "IN2025_11_F.73",

@@ -6,11 +6,12 @@
       "major": 0,
       "minor": 120,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-30",
       "status": "current",
       "md5": "1ccb5dc4196b7979673ef1cf8338dd76",
       "package_type": "full",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "OnePlus7ProOxygen_21.P.41_GLO_4410_2303232056"
     }
   ],
   "device": "OnePlus 7 Pro",

@@ -2,16 +2,17 @@
   "history": [
     {
       "version": "CPH2467_15.0.0.2200(EX01)",
-      "arb": -1,
-      "major": -1,
-      "minor": -1,
-      "arb_detected": false,
+      "arb": 0,
+      "major": 0,
+      "minor": 0,
+      "arb_detected": true,
       "first_seen": "2026-12-10",
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-30",
       "status": "current",
       "package_type": "full",
       "md5": "343539bbbb434b0b6edbd745b2690529",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "CPH2467_11.F.91_2910_202612031210"
     },
     {
       "version": "CPH2467_15.0.0.2000(EX01)",

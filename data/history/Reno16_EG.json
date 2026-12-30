@@ -1,0 +1,21 @@
+{
+  "history": [
+    {
+      "version": "CPH2865_17.0.2.300(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-30",
+      "last_checked": "2026-12-30",
+      "status": "current",
+      "package_type": "full",
+      "md5": "61d7087558d19ba590854f179589490c",
+      "ota_version": "CPH2865_11.C.28_1280_202612120652"
+    }
+  ],
+  "device": "Oppo Reno16",
+  "device_id": "Reno16",
+  "region": "EG",
+  "model": "CPH2865"
+}

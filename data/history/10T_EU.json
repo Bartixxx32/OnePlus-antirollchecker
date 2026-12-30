@@ -18,11 +18,12 @@
       "major": 2,
       "minor": 0,
       "first_seen": "2026-07-08",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-30",
       "status": "archived",
       "md5": "b16e12438669b9295e6ba023455e44ee",
       "package_type": "full",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "CPH2415_11.H.85_3850_202606171345"
     },
     {
       "version": "CPH2415_15.0.0.1800(EX01)",

@@ -6,11 +6,12 @@
       "major": 0,
       "minor": 120,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-30",
       "status": "current",
       "md5": "e6681e6d8c0e0e903c514bd5f29b8c7a",
       "package_type": "full",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "OnePlus7TProOxygen_14.E.22_GLO_3220_2303231820"
     }
   ],
   "device": "OnePlus 7T Pro",

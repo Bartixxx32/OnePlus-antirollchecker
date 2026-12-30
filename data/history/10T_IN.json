@@ -29,11 +29,12 @@
       "major": 2,
       "minor": 0,
       "first_seen": "2026-07-02",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-30",
       "status": "archived",
       "md5": "173a45209c63a1209099660c1cc22331",
       "package_type": "full",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "CPH2413_11.H.85_3850_202606171344"
     },
     {
       "version": "CPH2413_15.0.0.1800(EX01)",

@@ -7,11 +7,12 @@
       "minor": 120,
       "arb_detected": true,
       "first_seen": "2026-11-10",
-      "last_checked": "2026-12-29",
+      "last_checked": "2026-12-30",
       "status": "current",
       "package_type": "full",
       "md5": "931229efec9803f519cd30981566e5cb",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "CPH2745_11.C.86_1860_202611250542"
     },
     {
       "version": "CPH2619_16.0.5.1300(EX01)",

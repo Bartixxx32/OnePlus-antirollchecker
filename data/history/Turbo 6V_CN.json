@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "version": "PLY110_17.0.0.102(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-30",
+      "last_checked": "2026-12-30",
+      "status": "current",
+      "package_type": "full",
+      "md5": "d732317e8185061ae455f8c96af26eb9",
+      "ota_version": "PLK110_11.C.86_1860_202611250553"
+    },
+    {
       "version": "PLY110_17.0.0.101(CN01)",
       "arb": 1,
       "major": 3,

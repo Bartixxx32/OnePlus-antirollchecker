@@ -6,11 +6,12 @@
       "major": 0,
       "minor": 120,
       "first_seen": "2026-08-18",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-30",
       "status": "current",
       "md5": "eedae27e381d8ccaa8cb1ab8c893af6b",
       "package_type": "full",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "CPH2525_11.F.72_2720_202607311259"
     },
     {
       "version": "CPH2525_15.0.0.1901(EX01)",

@@ -7,24 +7,11 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-29",
-      "last_checked": "2026-12-29",
+      "last_checked": "2026-12-30",
       "status": "archived",
       "package_type": "full",
       "md5": "168a20aea0a1ad09d5248e59241396f4",
       "ota_version": "OPD2404_11.F.10_3100_202611231838"
-    },
-    {
-      "version": "OPD2404_16.0.5.1201(CN01)",
-      "arb": 1,
-      "major": 3,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-12-29",
-      "last_checked": "2026-12-29",
-      "status": "archived",
-      "package_type": "full",
-      "md5": "a9f6605437808910dbd2b5119e664f0d",
-      "ota_version": "OPD2404_11.F.30_2300_202608140040"
     },
     {
       "version": "OPD2404_16.0.5.702(CN01)",
@@ -38,6 +25,19 @@
       "package_type": "full",
       "md5": "8fd88112ddef5b87ccc4b1d46cf4823e",
       "ota_version": "OPD2404_11.F.29_2290_202605081156"
+    },
+    {
+      "version": "OPD2404_16.0.5.1201(CN01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "a9f6605437808910dbd2b5119e664f0d",
+      "ota_version": "OPD2404_11.F.30_2300_202608140040"
     }
   ],
   "device": "OnePlus Pad Pro",

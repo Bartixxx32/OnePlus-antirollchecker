@@ -6,11 +6,12 @@
       "major": 2,
       "minor": 0,
       "first_seen": "2026-05-08",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-30",
       "status": "current",
       "md5": "3f6ea5e51cd36086013baf858c5a2f76",
       "package_type": "full",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "CPH2305_11.H.88_3880_202510140918"
     },
     {
       "version": "CPH2305_11_A.22",

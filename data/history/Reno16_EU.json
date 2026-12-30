@@ -7,24 +7,11 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-29",
-      "last_checked": "2026-12-29",
+      "last_checked": "2026-12-30",
       "status": "archived",
       "package_type": "full",
       "md5": "7a2ac3acf71d5e1403b3181eb6062e32",
-      "ota_version": "CPH2865_11.A.26_1260_202611062155"
-    },
-    {
-      "version": "CPH2865_16.0.10.501(EX01)",
-      "arb": 0,
-      "major": 3,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-12-29",
-      "last_checked": "2026-12-29",
-      "status": "archived",
-      "package_type": "full",
-      "md5": "99c79604012c783e65d4b92e74164c56",
-      "ota_version": "CPH2865_11.A.39_0390_202608110101"
+      "ota_version": "CPH2865_11.C.26_1260_202611062155"
     },
     {
       "version": "CPH2865_16.0.8.301(EX01)",
@@ -51,6 +38,19 @@
       "package_type": "full",
       "md5": "59d2347a595955a140b4fe0e4065eb3f",
       "ota_version": "CPH2865_11.A.42_0420_202609082024"
+    },
+    {
+      "version": "CPH2865_16.0.10.501(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "99c79604012c783e65d4b92e74164c56",
+      "ota_version": "CPH2865_11.A.39_0390_202608110101"
     }
   ],
   "device": "Oppo Reno16",
