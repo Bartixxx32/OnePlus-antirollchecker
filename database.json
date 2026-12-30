@@ -17419,7 +17419,7 @@
     "expect_barometer": false,
     "versions": {
       "PYB110_17.0.2.302(CN01)": {
-        "arb": 0,
+        "arb": 1,
         "arb_detected": true,
         "major": 4,
         "minor": 0,
