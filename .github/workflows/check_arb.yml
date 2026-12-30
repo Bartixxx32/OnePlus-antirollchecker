@@ -100,6 +100,9 @@ jobs:
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     strategy:
       fail-fast: false
+      # oosdownloader is 2 small Fly machines; uncapped matrix (~200
+      # jobs) hammered /info + extract-partition into 503/timeouts.
+      max-parallel: 20
       matrix: ${{ fromJson(needs.setup-matrix.outputs.matrix) }}
     
     steps:
