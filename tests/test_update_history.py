@@ -198,3 +198,16 @@ class TestUpdateHistoryEntry:
         assert normalize_package_type("FULL") == "full"
         assert normalize_package_type("unknown") is None
         assert normalize_package_type(None) is None
+
+
+class TestArbCorrectionUpwards:
+    def test_existing_arb_raised_but_never_lowered(self):
+        history = {"history": [{
+            "version": "PYB110_17.0.2.302(CN01)", "arb": 0, "major": 4,
+            "minor": 0, "first_seen": "2026-12-21",
+            "last_checked": "2026-12-21", "status": "current",
+        }]}
+        update_history_entry(history, "PYB110_17.0.2.302(CN01)", 1, 4, 0)
+        assert history["history"][0]["arb"] == 1
+        update_history_entry(history, "PYB110_17.0.2.302(CN01)", 0, 4, 0)
+        assert history["history"][0]["arb"] == 1

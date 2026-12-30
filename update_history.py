@@ -95,7 +95,10 @@ def update_history_entry(
                 if entry.get('ota_version') and entry['ota_version'] != ota_version:
                     print(f"WARNING: OTA version changed for {version}: {entry['ota_version']} -> {ota_version}")
                 entry['ota_version'] = ota_version
-            if arb_detected and coerce_int(entry.get('arb'), -1) < 0:
+            # ARB for a given package can only be corrected upwards:
+            # a tz-only bump was previously recorded as 0 from
+            # xbl_config alone. Never lower a stored index.
+            if arb_detected and int(arb) > coerce_int(entry.get('arb'), -1):
                 entry['arb'] = int(arb)
                 entry['major'] = int(major)
                 entry['minor'] = int(minor)
