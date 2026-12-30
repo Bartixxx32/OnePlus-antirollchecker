@@ -36,15 +36,59 @@ class ArbUndetectableError(RuntimeError):
     """The package is valid but contains no parseable ARB metadata."""
 
 
+_FALLBACK_OTA_UA = "OnePlus/10.0"
+
+
 def _ota_headers():
     return {"User-Agent": "okhttp/3.12.12", "userId": "oplus-ota|16002018"}
+
+
+def _fallback_ota_headers(headers):
+    if not headers:
+        return None
+    ua = ""
+    for key, value in headers.items():
+        if str(key).lower() == "user-agent":
+            ua = str(value)
+            break
+    if "okhttp" not in ua.lower():
+        return None
+    fallback = {
+        key: value for key, value in headers.items()
+        if str(key).lower() != "user-agent"
+    }
+    fallback["User-Agent"] = _FALLBACK_OTA_UA
+    return fallback
+
+
+def _request(method, url, headers=None, **kwargs):
+    """Issue a CDN request, retrying once with a legacy-friendly UA on 403.
+
+    Older OU mirrors (gauss-componentotacostmanual-*.allawnofs.com) sit
+    behind Akamai and reject okhttp with 403 while accepting the OnePlus UA.
+    """
+    response = getattr(requests, method.lower())(
+        url, headers=headers, **kwargs
+    )
+    if response.status_code == 403:
+        fallback = _fallback_ota_headers(headers)
+        if fallback is not None:
+            logger.debug(
+                "CDN 403 for %s; retrying with fallback User-Agent", url
+            )
+            response.close()
+            response = getattr(requests, method.lower())(
+                url, headers=fallback, **kwargs
+            )
+    return response
 
 
 def _read_range(url, start, end, retries=4, timeout=(30, 120)):
     last_error = None
     for attempt in range(retries):
         try:
-            response = requests.get(
+            response = _request(
+                "get",
                 url,
                 headers={**_ota_headers(), "Range": f"bytes={start}-{end}"},
                 timeout=timeout,
@@ -60,12 +104,13 @@ def _read_range(url, start, end, retries=4, timeout=(30, 120)):
 
 def _resolve_if_needed(url):
     """Follow redirects and return the effective CDN URL."""
-    response = requests.head(
-        url, allow_redirects=True, headers=_ota_headers(), timeout=30
+    response = _request(
+        "head", url, allow_redirects=True, headers=_ota_headers(), timeout=30
     )
     if response.ok:
         return response.url
-    response = requests.get(
+    response = _request(
+        "get",
         url,
         allow_redirects=True,
         headers={**_ota_headers(), "Range": "bytes=0-0"},
@@ -76,14 +121,14 @@ def _resolve_if_needed(url):
 
 
 def _get_file_size(url):
-    response = requests.head(url, headers=_ota_headers(), timeout=30)
+    response = _request("head", url, headers=_ota_headers(), timeout=30)
     if response.ok:
         content_length = response.headers.get("Content-Length")
         if content_length:
             return int(content_length)
 
-    response = requests.get(
-        url, headers={**_ota_headers(), "Range": "bytes=0-0"}, timeout=30
+    response = _request(
+        "get", url, headers={**_ota_headers(), "Range": "bytes=0-0"}, timeout=30
     )
     if response.status_code == 206:
         match = re.search(r"/\s*(\d+)$", response.headers.get("Content-Range", ""))

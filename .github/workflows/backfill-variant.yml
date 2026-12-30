@@ -157,7 +157,7 @@ jobs:
             echo "Attempting download (Try $((RETRY_COUNT+1))/$MAX_RETRIES)..."
 
             # Construct aria2c command with optional checksum
-            ARIA_CMD="aria2c -c -x16 -s16 -k1M -o firmware.zip"
+            ARIA_CMD="aria2c -c -x16 -s16 -k1M --header=User-Agent:OnePlus/10.0 --header=userId:oplus-ota|16002018 -o firmware.zip"
             if [[ "$MD5" != "" && "$MD5" != "None" ]]; then
                 echo "Enforcing MD5 checksum: $MD5"
                 ARIA_CMD="$ARIA_CMD --checksum=md5=$MD5"
