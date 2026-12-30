@@ -31,10 +31,12 @@
       "major": 2,
       "minor": 0,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-09-30",
+      "last_checked": "2026-12-30",
       "status": "archived",
       "md5": "9ee66cf78b25acaee3681d138f04c04f",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "package_type": "full",
+      "ota_version": "CPH2551_11.F.81_2810_202505271242"
     }
   ],
   "device": "OnePlus Open",

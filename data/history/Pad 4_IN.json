@@ -10,7 +10,8 @@
       "last_checked": "2026-12-30",
       "status": "archived",
       "package_type": "full",
-      "md5": "96e0e4357c2a86a802e65f3d4d9862be"
+      "md5": "96e0e4357c2a86a802e65f3d4d9862be",
+      "ota_version": "OPD2514_11.C.09_1090_202611202012"
     },
     {
       "version": "OPD2514_17.0.0.101(EX01)",

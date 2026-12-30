@@ -45,7 +45,8 @@
       "last_checked": "2026-12-30",
       "status": "archived",
       "md5": "63eaf2e1411c43a50b10bb95c2cbf5a6",
-      "package_type": "full"
+      "package_type": "full",
+      "ota_version": "NE2213_11.J.94_4940_202606122010"
     },
     {
       "version": "NE2213_16.0.3.520(EX01)",

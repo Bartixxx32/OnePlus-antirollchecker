@@ -6,10 +6,12 @@
       "major": 0,
       "minor": 120,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-07-27",
+      "last_checked": "2026-12-30",
       "status": "current",
       "md5": "ab3c412e906853535f21f2823d2358d7",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "package_type": "full",
+      "ota_version": "GM1901_11.H.40_4400_202303231752"
     }
   ],
   "device": "OnePlus 7",

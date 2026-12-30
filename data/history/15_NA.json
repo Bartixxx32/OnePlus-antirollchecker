@@ -53,10 +53,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-11-09",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-30",
       "status": "archived",
-      "md5": "fc98eebf6117cba026af64e17707e86c",
-      "package_type": "incremental",
+      "md5": "f853e954f36295564dc055cf9dd6ff8e",
+      "package_type": "full",
       "ota_version": "CPH2749_11.A.27_0270_202601280008"
     },
     {

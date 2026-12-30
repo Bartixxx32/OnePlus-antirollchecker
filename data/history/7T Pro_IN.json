@@ -6,10 +6,12 @@
       "major": 0,
       "minor": 120,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-07-27",
+      "last_checked": "2026-12-30",
       "status": "current",
       "md5": "4eb9c8bf005ad8b76ed0fc23ddc6f6e4",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "package_type": "full",
+      "ota_version": "HD1911_11.F.22_3220_202303231815"
     }
   ],
   "device": "OnePlus 7T Pro",

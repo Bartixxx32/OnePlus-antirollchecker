@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "version": "PJD110_17.0.2.300(CN01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-30",
+      "status": "current",
+      "package_type": "full",
+      "md5": "8664c3551edf633ec0560ff72fbb26e4",
+      "ota_version": "PJD110_11.H.15_3150_202612130024"
+    },
+    {
       "version": "PJD110_14.0.0.860(CN01)",
       "arb": 0,
       "major": 3,
@@ -12,18 +25,6 @@
       "package_type": "full",
       "md5": "9406262a0c09947dabb8f60b67ef462c",
       "ota_version": "PJD110_11.A.79_0790_202410090945"
-    },
-    {
-      "version": "PJD110_17.0.2.300(CN01)",
-      "arb": 1,
-      "major": 3,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-12-23",
-      "last_checked": "2026-12-23",
-      "status": "current",
-      "package_type": "full",
-      "md5": "8664c3551edf633ec0560ff72fbb26e4"
     },
     {
       "version": "PJD110_17.0.0.100(CN01)",

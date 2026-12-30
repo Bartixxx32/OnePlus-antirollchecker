@@ -6,10 +6,12 @@
       "major": 0,
       "minor": 120,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-07-27",
+      "last_checked": "2026-12-30",
       "status": "current",
       "md5": "b4e4a35d93399eca1543acb4fa126a36",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "package_type": "full",
+      "ota_version": "HD1901_11.F.22_3220_202303231811"
     }
   ],
   "device": "OnePlus 7T",

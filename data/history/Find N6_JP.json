@@ -10,7 +10,8 @@
       "last_checked": "2026-12-30",
       "status": "current",
       "package_type": "full",
-      "md5": "279cdb6e376ce40a138898e43dba0a19"
+      "md5": "279cdb6e376ce40a138898e43dba0a19",
+      "ota_version": "CPH2765_11.C.27_1270_202612072208"
     }
   ],
   "device": "Oppo Find N6",

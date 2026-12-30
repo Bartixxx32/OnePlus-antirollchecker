@@ -10,7 +10,8 @@
       "last_checked": "2026-12-30",
       "status": "archived",
       "package_type": "full",
-      "md5": "2113a0a8e08ba95819376c3df4f1c77e"
+      "md5": "2113a0a8e08ba95819376c3df4f1c77e",
+      "ota_version": "OPD2513_11.C.18_1180_202612051604"
     },
     {
       "version": "OPD2513_17.0.1.200(CN01)",

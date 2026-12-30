@@ -9,7 +9,7 @@
       "first_seen": "2026-12-13",
       "last_checked": "2026-12-30",
       "status": "current",
-      "package_type": "incremental",
+      "package_type": "full",
       "md5": "b68bfee3ddfaec6473e60f3a21ac105a",
       "ota_version": "OPD2403_11.F.33_2330_202611102229"
     },

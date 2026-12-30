@@ -22,7 +22,8 @@
       "status": "archived",
       "md5": "67cefc60166e2fde946fb5aa4c0a0f6d",
       "package_type": "full",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "CPH2415_11.H.85_3850_202606171345"
     },
     {
       "version": "CPH2415_15.0.0.1800(EX01)",

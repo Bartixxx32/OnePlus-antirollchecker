@@ -10,7 +10,8 @@
       "status": "current",
       "md5": "e176ca4a48fccb9325fc7f1f005cabe7",
       "package_type": "full",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "CPH2305_11.J.95_4950_202606171914"
     },
     {
       "version": "CPH2305_16.0.3.510(EX01)",

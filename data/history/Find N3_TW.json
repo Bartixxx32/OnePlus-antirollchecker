@@ -11,7 +11,8 @@
       "status": "current",
       "package_type": "full",
       "md5": "11f861228a8f272bfecfcfeb607d3e59",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "CPH2499_11.H.23_3230_202611132048"
     },
     {
       "version": "CPH2499_16.0.5.1301(EX01)",

@@ -141,11 +141,11 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-11-08",
-      "last_checked": "2026-11-12",
+      "last_checked": "2026-12-30",
       "status": "archived",
       "md5": "7d0ce94be24263393454ae140889a523",
       "package_type": "full",
-      "ota_version": "CPH2655_11.C.63_1630_202506202006"
+      "ota_version": "CPH2655_11.C.65_1651_202507071509"
     },
     {
       "version": "CPH2655_15.0.0.405(EX01)",

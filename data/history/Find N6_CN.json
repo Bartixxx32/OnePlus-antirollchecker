@@ -1,43 +1,17 @@
 {
   "history": [
     {
-      "version": "PLP110_16.0.10.500(CN01)",
-      "arb": 0,
-      "major": 3,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-12-29",
-      "last_checked": "2026-12-29",
-      "status": "archived",
-      "package_type": "full",
-      "md5": "06d4c15bf656b0a31b115365eb02ab16",
-      "ota_version": "PLP120_11.C.41_1410_202610051652"
-    },
-    {
       "version": "PLP110_17.0.2.301(CN01)",
       "arb": 0,
       "major": 3,
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-29",
-      "last_checked": "2026-12-29",
+      "last_checked": "2026-12-30",
       "status": "archived",
       "package_type": "full",
-      "md5": "0fcd52b9b2870bbc6637511ee9043427",
-      "ota_version": "PLP120_11.C.45_1450_202612030015"
-    },
-    {
-      "version": "PLP110_17.0.0.108(CN01)",
-      "arb": 0,
-      "major": 3,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-12-29",
-      "last_checked": "2026-12-29",
-      "status": "archived",
-      "package_type": "full",
-      "md5": "335faa82e31703a1f7ff93f143cdeb21",
-      "ota_version": "PLP110_11.C.43_1430_202611042322"
+      "md5": "ccc6adcc1f63d8e5286417f421ff034a",
+      "ota_version": "PLP110_11.C.45_1450_202612030016"
     },
     {
       "version": "PLP110_17.0.1.201(CN01)",
@@ -64,6 +38,32 @@
       "package_type": "full",
       "md5": "718b018521b42342f3b10516cfd27638",
       "ota_version": "PLP120_11.C.43_1430_202611042323"
+    },
+    {
+      "version": "PLP110_17.0.0.108(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "335faa82e31703a1f7ff93f143cdeb21",
+      "ota_version": "PLP110_11.C.43_1430_202611042322"
+    },
+    {
+      "version": "PLP110_16.0.10.500(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "06d4c15bf656b0a31b115365eb02ab16",
+      "ota_version": "PLP120_11.C.41_1410_202610051652"
     }
   ],
   "device": "Oppo Find N6",
