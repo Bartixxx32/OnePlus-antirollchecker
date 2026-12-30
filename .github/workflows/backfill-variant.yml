@@ -92,25 +92,43 @@ jobs:
           # of downloading the whole package (CN builds are several GB
           # from a slow China CDN). Full download below is the fallback
           # for fast mirrors only; CN never falls back to full download.
-          if python3 check_arb_via_api.py \
-              --device-short "${{ matrix.device_short }}" \
-              --variant "${{ matrix.variant }}" \
-              --version "${{ steps.get_details.outputs.version }}" \
-              --url "${{ steps.get_details.outputs.url }}" \
-              --md5 "${{ steps.get_details.outputs.md5 }}" \
-              --ota-version "${{ steps.get_details.outputs.ota_version }}" \
-              --json > result.json; then
-            cat result.json
-            echo "ok=true" >> $GITHUB_OUTPUT
-          else
+          # CN has no full-download fallback, so when oosdownloader's heavy
+          # queue is saturated (429/503) it retries the API with jittered
+          # backoff instead of dropping the backfill entry for this run.
+          # Other regions keep the fast download fallback below.
+          MAX_ATTEMPTS=5
+          attempt=1
+          while true; do
+            if python3 check_arb_via_api.py \
+                --device-short "${{ matrix.device_short }}" \
+                --variant "${{ matrix.variant }}" \
+                --version "${{ steps.get_details.outputs.version }}" \
+                --url "${{ steps.get_details.outputs.url }}" \
+                --md5 "${{ steps.get_details.outputs.md5 }}" \
+                --ota-version "${{ steps.get_details.outputs.ota_version }}" \
+                --json > result.json; then
+              cat result.json
+              echo "ok=true" >> $GITHUB_OUTPUT
+              break
+            else
+              rc=$?
+            fi
+            rm -f result.json
+            if [[ "${{ matrix.variant }}" == "CN" ]] && [ "$rc" -eq 75 ] && [ "$attempt" -lt "$MAX_ATTEMPTS" ]; then
+              WAIT=$(( attempt * 30 + RANDOM % 30 ))
+              echo "oosdownloader transient failure (attempt $attempt/$MAX_ATTEMPTS), retrying in ${WAIT}s"
+              sleep "$WAIT"
+              attempt=$((attempt + 1))
+              continue
+            fi
             if [[ "${{ matrix.variant }}" == "CN" ]]; then
-              echo "API range check failed; CN uses API only, no full firmware download fallback"
+              echo "API range check failed after $attempt attempt(s); CN uses API only, no full firmware download fallback"
             else
               echo "API range check failed, falling back to full download"
             fi
-            rm -f result.json
             echo "ok=false" >> $GITHUB_OUTPUT
-          fi
+            break
+          done
 
       # Only cache the API result: the aria2c fallback result must never
       # poison this cache.

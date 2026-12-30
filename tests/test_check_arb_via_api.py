@@ -424,3 +424,33 @@ def test_main_rejects_fallback_result_without_seed(monkeypatch):
         monkeypatch, v2,
         lambda *a, **k: {"arb_index": "0", "major": "3", "minor": "0"})
     assert rc == 1 and len(calls) == 1
+
+
+@pytest.mark.parametrize("status", [429, 503])
+def test_main_busy_returns_transient_exit_without_fallback(monkeypatch, status):
+    def v2(*args, **kwargs):
+        raise requests.HTTPError(str(status), response=FakeResponse(status))
+    rc, calls = _run_main(monkeypatch, v2, lambda *a, **k: {})
+    assert rc == mod.TRANSIENT_EXIT and calls == []
+
+
+def test_main_transient_exit_when_fallback_also_transient(monkeypatch):
+    def v2(*args, **kwargs):
+        raise requests.HTTPError("502", response=FakeResponse(502))
+
+    def fallback(*args, **kwargs):
+        raise requests.ConnectionError("still overloaded")
+
+    rc, calls = _run_main(monkeypatch, v2, fallback)
+    assert rc == mod.TRANSIENT_EXIT and len(calls) == 1
+
+
+def test_main_deterministic_fallback_failure_is_not_transient(monkeypatch):
+    def v2(*args, **kwargs):
+        raise requests.HTTPError("502", response=FakeResponse(502))
+
+    def fallback(*args, **kwargs):
+        raise mod.ArbIdentityError("identity mismatch")
+
+    rc, calls = _run_main(monkeypatch, v2, fallback)
+    assert rc == 1 and len(calls) == 1

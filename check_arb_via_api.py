@@ -31,6 +31,14 @@ logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 # 504 included: Fly gateway timeouts under the same load.
 RETRY_STATUSES = {408, 429, 502, 503, 504}
 _ATTEMPTS = 5
+# Busy responses mean oosdownloader's heavy queue is saturated: retrying
+# /api/v2/arb after a backoff is useful, but falling back to /ota/partitions
+# + up to 8 extract-partition calls through the same saturated API only
+# adds load (and CN must never switch to a full firmware download).
+_BUSY_STATUSES = {429, 503}
+# Distinct exit code so workflows can retry transient overload with
+# jittered backoff instead of treating it as a permanent ARB failure.
+TRANSIENT_EXIT = 75
 
 # Present partitions we know can legitimately have no ELF64 ARB record
 # (abl is ELF32; older xbl_config is MBN v6). Any other present candidate
@@ -332,14 +340,35 @@ def check_arb_via_v2(device_short, variant, version, url=None, md5=None,
     }
 
 
+def _is_transient_error(exc):
+    """True when exc (or its cause chain) is a retryable API failure."""
+    seen = set()
+    while exc is not None and id(exc) not in seen:
+        seen.add(id(exc))
+        if isinstance(exc, (requests.ConnectionError, requests.Timeout)):
+            return True
+        if isinstance(exc, requests.HTTPError):
+            status = getattr(
+                getattr(exc, "response", None), "status_code", None)
+            if status in RETRY_STATUSES:
+                return True
+            if status is not None:
+                return False
+        # Follow only explicit ``raise ... from`` causes. __context__ can
+        # point at the outer v2 HTTPError while we handle the fallback.
+        exc = exc.__cause__
+    return False
+
+
 def _run_fallback(args):
+    """Return (result, transient). Deterministic failures are not retried."""
     try:
         return check_arb_via_api(
             args.url, args.version, md5=args.md5,
-            ota_version=args.ota_version)
+            ota_version=args.ota_version), False
     except Exception as exc2:  # noqa: BLE001
         logger.error("Fallback ARB check failed: %s", exc2)
-        return None
+        return None, _is_transient_error(exc2)
 
 
 def main():
@@ -372,13 +401,23 @@ def main():
         if status not in RETRY_STATUSES:
             logger.error("ARB v2 rejected with HTTP %s: %s", status, exc)
             return 1
+        if status in _BUSY_STATUSES:
+            logger.warning("ARB v2 busy (HTTP %s); not falling back to more "
+                           "API calls, retry later", status)
+            return TRANSIENT_EXIT
         logger.warning("v2 ARB check transiently failed (%s), trying "
                        "verified extract-partition fallback", exc)
-        result = _run_fallback(args)
+        result, transient = _run_fallback(args)
+        if result is None and transient:
+            logger.error("ARB API still transiently unavailable; retry later")
+            return TRANSIENT_EXIT
     except (requests.ConnectionError, requests.Timeout) as exc:
         logger.warning("v2 ARB check unreachable (%s), trying "
                        "verified extract-partition fallback", exc)
-        result = _run_fallback(args)
+        result, transient = _run_fallback(args)
+        if result is None and transient:
+            logger.error("ARB API still transiently unavailable; retry later")
+            return TRANSIENT_EXIT
     except ValueError as exc:
         # Invalid JSON / arbitrary deterministic payload validation is
         # never a reason to bypass the v2 identity decision.
