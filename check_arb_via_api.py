@@ -111,6 +111,20 @@ def _model_of(version):
     return model[:-3] if model.endswith("EEA") else model
 
 
+def _response_body(response, limit=600):
+    """Best-effort response body text for error diagnostics."""
+    if response is None:
+        return ""
+    text = getattr(response, "text", None)
+    if text is None:
+        content = getattr(response, "content", b"") or b""
+        if isinstance(content, bytes):
+            text = content.decode("utf-8", "replace")
+        else:
+            text = str(content)
+    return str(text).strip()[:limit]
+
+
 def _list_partitions(url, md5=None, session=None, timeout=900):
     """Return partition names present in the package manifest."""
     session = session or requests.Session()
@@ -288,6 +302,11 @@ def check_arb_via_v2(device_short, variant, version, url=None, md5=None,
     }
     response = _request_with_retry(
         session, "POST", f"{base}/api/v2/arb", timeout, json=payload)
+    if response.status_code >= 400:
+        body = _response_body(response)
+        if body:
+            logger.error("OOS v2 API HTTP %s body: %s",
+                         response.status_code, body)
     response.raise_for_status()
     try:
         data = response.json()

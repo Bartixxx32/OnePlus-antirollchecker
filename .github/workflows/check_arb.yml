@@ -448,6 +448,8 @@ jobs:
     steps:
       - name: Checkout Repo
         uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       - name: Download All Artifacts
         uses: actions/download-artifact@v5
@@ -481,7 +483,19 @@ jobs:
           git add -A data/history/
           git add README.md data/database.json
           git commit -m "Update ARB history and README" || echo "No changes to commit"
-          git push
+          # The matrix can take ~20 minutes; main may have moved (e.g. a
+          # hotfix pushed while jobs run), so a plain push is rejected as
+          # non-fast-forward and the run's history artifacts are lost.
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed, retrying..."
+            git rebase --abort 2>/dev/null || true
+            sleep $((attempt * 5))
+          done
+          echo "Failed to push history after retries"
+          exit 1
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3

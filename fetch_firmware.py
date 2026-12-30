@@ -7,7 +7,7 @@ import argparse
 import logging
 import re
 import time
-from urllib.parse import urljoin
+from urllib.parse import quote, urljoin
 from bs4 import BeautifulSoup
 from config import SPRINGER_API_URL, OOS_API_URL, USER_AGENT, SPRING_MAPPING, OOS_MAPPING, DEVICE_METADATA
 from ou_history import OU_NA_DEVICE_IDS, get_latest_package
@@ -16,14 +16,17 @@ from ou_history import OU_NA_DEVICE_IDS, get_latest_package
 logging.basicConfig(level=logging.INFO, format='%(levelname)s: %(message)s')
 logger = logging.getLogger(__name__)
 
-def requests_get_with_retry(url, retries=3, delay=10, timeout=30):
+def requests_get_with_retry(url, retries=3, delay=10, timeout=30,
+                            params=None):
     """
     Helper to perform requests.get with retries.
     """
     last_exception = None
     for i in range(retries):
         try:
-            response = requests.get(url, headers={'User-Agent': USER_AGENT}, timeout=timeout)
+            response = requests.get(
+                url, headers={'User-Agent': USER_AGENT}, timeout=timeout,
+                params=params)
             response.raise_for_status()
             return response
         except Exception as e:
@@ -34,6 +37,36 @@ def requests_get_with_retry(url, retries=3, delay=10, timeout=30):
 
     # If we get here, all retries failed
     raise last_exception
+
+
+def get_from_oos_v2(device_id: str, region: str,
+                    target_version: str = None) -> dict:
+    """Fetch fresh firmware URL/MD5/seed from the OOS v2 gateway."""
+    base = OOS_API_URL.rstrip("/")
+    if base.endswith("/api"):
+        base = base[:-4]
+    url_endpoint = (
+        f"{base}/api/v2/firmware/{quote(str(device_id), safe='')}/"
+        f"{quote(str(region), safe='')}"
+    )
+    params = {"version": target_version} if target_version else None
+    try:
+        resp = requests_get_with_retry(
+            url_endpoint, params=params, timeout=90)
+        data = resp.json()
+        if not isinstance(data, dict) or not data.get("url"):
+            logger.warning(f"OOS v2 firmware returned no URL: {data}")
+            return None
+        return {
+            "url": data["url"],
+            "version": data.get("version") or target_version,
+            "md5": data.get("md5") or data.get("md5sum"),
+            "ota_version": (data.get("ota_version")
+                            or data.get("ota_version_number")),
+        }
+    except Exception as e:
+        logger.warning(f"OOS v2 firmware failed or not found: {e}")
+        return None
 
 def get_from_oos_api(device_id: str, region: str) -> dict:
     """
@@ -61,7 +94,9 @@ def get_from_oos_api(device_id: str, region: str) -> dict:
              return {
                 "url": data["download_url"],
                 "version": data.get("version_number", "Unknown"),
-                "md5": data.get("md5sum")
+                "md5": data.get("md5sum"),
+                "ota_version": (data.get("ota_version_number")
+                                or data.get("ota_version")),
             }
         else:
              logger.warning(f"OOS API returned no URL: {data}")
@@ -160,7 +195,23 @@ def get_springer_versions(device_id: str, region: str, session=None) -> list:
         return None
 
     versions = devices_data[device_name][region]
-    return filter_versions_by_model(versions, device_id, region), device_name
+    filtered = filter_versions_by_model(versions, device_id, region)
+    if filtered is versions:
+        return versions, device_name
+    return _FilteredVersions(filtered, versions), device_name
+
+
+class _FilteredVersions(list):
+    """Model-filtered view that remembers the original Springer listing.
+
+    Springer's POST expects ``version_index`` into the *unfiltered*
+    listing. Posting the index from the filtered list picked the sibling
+    model's package (e.g. Find N6 CN PLP110 label with a PLP120 package).
+    """
+
+    def __init__(self, items, all_versions):
+        super().__init__(items)
+        self.all_versions = list(all_versions)
 
 
 def filter_versions_by_model(versions, device_id, region):
@@ -329,23 +380,28 @@ def get_signed_url_springer(device_id: str, region: str, target_version: str = N
     if not res:
         return None
     versions, device_name = res
-        
-    version_index = "0"
-    
+    all_versions = getattr(versions, 'all_versions', versions)
+
     if target_version:
-        # Find index for target version
+        # Find index for target version in the model-filtered view.
         found_idx = -1
         for i, v in enumerate(versions):
             if target_version in v:
                 found_idx = i
                 break
-        
+
         if found_idx == -1:
             logger.error(f"Version {target_version} not found for {device_name} {region}")
             return None
+    else:
+        found_idx = 0
+
+    found_version_name = versions[found_idx]
+    # POST the index in the full Springer listing, not the filtered one.
+    if found_version_name in all_versions:
+        version_index = str(all_versions.index(found_version_name))
+    else:
         version_index = str(found_idx)
-    
-    found_version_name = versions[int(version_index)]
 
     form_data = {
         'device': device_name,
@@ -406,20 +462,24 @@ def fetch_springer_details(device_id: str, region: str, target_version: str):
     if not res:
         return None
     versions, device_name = res
+    all_versions = getattr(versions, 'all_versions', versions)
     found_idx = next((i for i, v in enumerate(versions) if target_version in v), -1)
     if found_idx == -1:
         return None
+    found_version = versions[found_idx]
+    original_idx = (all_versions.index(found_version)
+                    if found_version in all_versions else found_idx)
     response = session.post(
         SPRINGER_API_URL,
         data={'device': device_name, 'region': region,
-              'version_index': str(found_idx)},
+              'version_index': str(original_idx)},
         headers={**headers, 'Content-Type': 'application/x-www-form-urlencoded',
                  'Referer': SPRINGER_API_URL},
         timeout=15,
     )
     response.raise_for_status()
     details = parse_springer_package_details(response.text)
-    details['version'] = versions[found_idx]
+    details['version'] = found_version
     return details
 
 
@@ -467,10 +527,17 @@ def main():
         sys.exit(1)
     elif args.source == "springer":
         pass
-    elif not args.target_version:
-        result = get_from_oos_api(clean_device_id, args.region)
+    else:
+        # Unified gateway first: resolves Springer/OU server-side and
+        # returns a fresh signed URL + package MD5 + OTA build seed.
+        result = get_from_oos_v2(
+            clean_device_id, args.region, args.target_version)
         if result:
-            logger.info("Found via OOS API")
+            logger.info("Found via OOS v2 API")
+        elif not args.target_version:
+            result = get_from_oos_api(clean_device_id, args.region)
+            if result:
+                logger.info("Found via OOS API")
     
     if not result:
         logger.info("Falling back to Springer (roms.danielspringer.at)...")
