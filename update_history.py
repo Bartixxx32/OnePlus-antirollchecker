@@ -77,6 +77,27 @@ def update_history_entry(
     package_type = normalize_package_type(package_type)
     arb_detected = arb is not None and int(arb) >= 0
 
+    # Cache-poisoning guard (2026-12-30): a result checked from a
+    # foreign package carries that package's ota_version seed. If the
+    # seed model differs from the version model, the ARB value is not
+    # evidence about this package: never store the foreign seed and
+    # never raise this entry's ARB from it.
+    def _model(v):
+        if not v or "_" not in str(v):
+            return None
+        m = str(v).split("_", 1)[0].strip().upper()
+        return m[:-3] if m.endswith("EEA") else m
+
+    foreign_seed = bool(
+        ota_version and _model(ota_version) and _model(version)
+        and _model(ota_version) != _model(version))
+    if foreign_seed:
+        print(f"WARNING: ignoring foreign ota_version {ota_version} "
+              f"for {version} (possible cache poisoning)")
+        ota_version = None
+        arb_detected = False
+        arb = -1
+
     # Check if version already exists
     for entry in history['history']:
         if entry['version'] == version:

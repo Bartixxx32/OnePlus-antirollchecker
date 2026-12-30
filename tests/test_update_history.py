@@ -211,3 +211,52 @@ class TestArbCorrectionUpwards:
         assert history["history"][0]["arb"] == 1
         update_history_entry(history, "PYB110_17.0.2.302(CN01)", 0, 4, 0)
         assert history["history"][0]["arb"] == 1
+
+
+class TestCachePoisoningGuard:
+    """2026-12-30: foreign ota_version seed flipped OP15 EU to ARB 1."""
+
+    def _history(self):
+        return {"history": [{
+            "version": "CPH2747_17.0.2.301(EX01)", "arb": 0, "major": 3,
+            "minor": 0, "arb_detected": True, "first_seen": "2026-12-01",
+            "last_checked": "2026-12-01", "status": "current",
+            "md5": "f" * 32,
+            "ota_version": "CPH2747_11.C.86_1860_202611250543"}]}
+
+    def test_foreign_seed_does_not_raise_arb(self):
+        history = self._history()
+        update_history_entry(
+            history, "CPH2747_17.0.2.301(EX01)", 1, 3, 0,
+            md5="f" * 32,
+            ota_version="CPH2653_11.H.10_3100_202612081708")
+        entry = history["history"][0]
+        assert entry["arb"] == 0
+        assert entry["ota_version"].startswith("CPH2747")
+
+    def test_foreign_seed_new_entry_is_undetected(self):
+        history = {"history": []}
+        update_history_entry(
+            history, "CPH2747_17.0.2.301(EX01)", 1, 3, 0,
+            ota_version="CPH2653_11.H.10_3100_202612081708")
+        entry = history["history"][0]
+        assert entry["arb"] == -1
+        assert entry["arb_detected"] is False
+        assert "ota_version" not in entry
+
+    def test_own_seed_still_raises_arb(self):
+        # Legit tz-only bump (OP16 style) must still be recorded.
+        history = self._history()
+        update_history_entry(
+            history, "CPH2747_17.0.2.301(EX01)", 1, 3, 0,
+            ota_version="CPH2747_11.C.86_1860_202611250543")
+        assert history["history"][0]["arb"] == 1
+
+    def test_eea_suffix_is_same_model(self):
+        history = {"history": []}
+        update_history_entry(
+            history, "CPH2609_16.0.5.1302(EX01)", 1, 2, 0,
+            ota_version="CPH2609EEA_11.F.34_3400_202612010000")
+        entry = history["history"][0]
+        assert entry["arb"] == 1
+        assert entry["ota_version"].startswith("CPH2609EEA")
