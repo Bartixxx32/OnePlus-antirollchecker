@@ -143,8 +143,10 @@ const getRegionName = (code) => {
  * Render status badge based on ARB value.
  */
 const renderBadge = (v) => {
-    if (v.is_hardcoded) return `<span class="badge badge-hardcode" title="Anti-rollback is present but undetectable by standard tools"><span class="badge-dot"></span>Undetectable ARB</span>`;
-    if (v.arb_detected === false) return `<span class="badge badge-hardcode" title="The package is valid, but no ARB record could be parsed"><span class="badge-dot"></span>Undetectable ARB</span>`;
+    // Undetectable ARB is a manual flag (hardcoded rules) based on
+    // confirmed downgrade-brick reports, never an automatic parser failure.
+    if (v.is_hardcoded) return `<span class="badge badge-hardcode" title="Manually flagged from downgrade-brick reports (hardcoded ARB protection)"><span class="badge-dot"></span>Undetectable ARB</span>`;
+    if (v.arb_detected === false || (typeof v.arb === 'number' && v.arb < 0)) return `<span class="badge badge-safe" title="No ARB record could be parsed; left as Safe"><span class="badge-dot"></span>Safe</span>`;
     if (v.arb === 0) return `<span class="badge badge-safe"><span class="badge-dot"></span>Safe</span>`;
     if (typeof v.arb === 'number' && v.arb > 0) return `<span class="badge badge-danger"><span class="badge-dot"></span>Protected</span>`;
     return `<span class="badge badge-warning"><span class="badge-dot"></span>Unknown</span>`;
@@ -192,7 +194,7 @@ const renderHTML = (devices) => {
                     </td>
                     <td>
                         ${renderBadge(variant)}
-                        <span class="arb-sub">ARB: ${variant.is_hardcoded ? '?' : (variant.arb != null ? variant.arb : '?')}</span>
+                        <span class="arb-sub">ARB: ${variant.is_hardcoded || variant.arb == null || variant.arb < 0 ? '?' : variant.arb}</span>
                         <div class="last-checked-sub">${variant.last_checked || variant.first_seen || 'Unknown'}</div>
                     </td>
                     <td>
@@ -215,7 +217,7 @@ const renderHTML = (devices) => {
                             </td>
                             <td>
                                 ${renderBadge(entry)}
-                                <span class="arb-sub">ARB: ${entry.is_hardcoded ? '?' : (entry.arb != null ? entry.arb : '?')}</span>
+                                <span class="arb-sub">ARB: ${entry.is_hardcoded || entry.arb == null || entry.arb < 0 ? '?' : entry.arb}</span>
                             </td>
                             <td><span class="history-last-seen">${entry.last_checked || entry.first_seen || 'Unknown'}</span></td>
                         </tr>
