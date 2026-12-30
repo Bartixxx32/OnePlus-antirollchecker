@@ -47,7 +47,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| China | PYB110 | PYB110_17.0.2.302(CN01)<br><details><summary>MD5</summary><code>1b344c1a13d36be8841e1303909b2c57</code></details> | **1** | Major: 4, Minor: 0 | 2026-12-21 | ❌ Protected |
+| China | PYB110 | PYB110_17.0.2.302(CN01)<br><details><summary>MD5</summary><code>1b344c1a13d36be8841e1303909b2c57</code></details><br><details><summary>OTA Seed</summary><code>PYB110_11.A.49_0490_202612141916</code></details> | **1** | Major: 4, Minor: 0 | 2026-12-30 | ❌ Protected |
 
 <details>
 <summary>📜 <b>China History</b> (click to expand)</summary>
@@ -3140,4 +3140,4 @@ Prefer a native mobile experience? We have an official Android app on F-Droid! C
 > **Important:** The bot **only** works within this group to prevent spam and ensure availability. DM checks are disabled.
 
 ---
-*Last updated: 2026-12-30 15:34 UTC*
+*Last updated: 2026-12-30 15:39 UTC*

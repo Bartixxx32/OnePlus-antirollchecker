@@ -17424,11 +17424,11 @@
         "major": 4,
         "minor": 0,
         "md5": "1b344c1a13d36be8841e1303909b2c57",
-        "ota_version": null,
+        "ota_version": "PYB110_11.A.49_0490_202612141916",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-12-21",
-        "last_checked": "2026-12-21",
+        "last_checked": "2026-12-30",
         "status": "current",
         "is_hardcoded": false,
         "regions": [
