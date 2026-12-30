@@ -11,8 +11,7 @@
       "status": "current",
       "package_type": "full",
       "md5": "0f806a60891223c1e25e2eedd35a2d09",
-      "seed_status": "not_found",
-      "ota_version": "CPH2747_11.C.86_1860_202611250543"
+      "seed_status": "not_found"
     },
     {
       "version": "CPH2609_15.0.0.870(EX01)",

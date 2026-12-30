@@ -15,8 +15,8 @@
     },
     {
       "version": "PLR110_17.0.2.300(CN01)",
-      "arb": 1,
-      "major": 4,
+      "arb": 0,
+      "major": 3,
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-29",
@@ -24,7 +24,7 @@
       "status": "archived",
       "package_type": "full",
       "md5": "18a70aee901acd1179ad7e9846b13f74",
-      "ota_version": "PYB110_11.A.49_0490_202612141916"
+      "ota_version": "PLR110_11.C.14_1140_202612050034"
     },
     {
       "version": "PLR110_16.0.1.306(CN01)",

@@ -2,8 +2,8 @@
   "history": [
     {
       "version": "PKR110_17.0.0.102(CN01)",
-      "arb": 1,
-      "major": 4,
+      "arb": 0,
+      "major": 3,
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-07",
@@ -11,7 +11,7 @@
       "status": "current",
       "package_type": "full",
       "md5": "c66d40afc2adcbbfbe219bd066832efa",
-      "ota_version": "PYB110_11.A.49_0490_202612141916"
+      "ota_version": "PKR110_11.F.12_2120_202611301944"
     },
     {
       "version": "PKR110_15.0.0.861(CN01)",

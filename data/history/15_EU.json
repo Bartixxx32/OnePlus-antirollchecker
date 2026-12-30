@@ -2,7 +2,7 @@
   "history": [
     {
       "version": "CPH2747_17.0.2.301(EX01)",
-      "arb": 1,
+      "arb": 0,
       "major": 3,
       "minor": 0,
       "arb_detected": true,
@@ -11,7 +11,7 @@
       "status": "current",
       "package_type": "full",
       "md5": "ffb9ad1c98ba20dbdcd5ffc89470cf60",
-      "ota_version": "CPH2653_11.H.10_3100_202612081708"
+      "ota_version": "CPH2747_11.C.86_1860_202611250543"
     },
     {
       "version": "CPH2747_17.0.1.203(EX01)",
