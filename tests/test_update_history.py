@@ -351,3 +351,59 @@ class TestControlledArbDecrease:
         entry = history["history"][0]
         assert entry["arb"] == 0
         assert entry["ota_version"] == "CPH2747_11.C.86_1860_202611250543"
+
+
+class TestCurrentVersionRestoration:
+    def test_archived_newer_version_promoted_on_live_check(self):
+        history = {"history": [
+            {
+                "version": "IN2015_11_F.67", "arb": -1, "major": -1,
+                "minor": -1, "arb_detected": False,
+                "first_seen": "2026-12-30", "last_checked": "2026-12-30",
+                "status": "current",
+            },
+            {
+                "version": "IN2015_13.1.0.593(EX01)", "arb": -1,
+                "major": -1, "minor": -1, "arb_detected": False,
+                "first_seen": "2026-11-09", "last_checked": "2026-12-30",
+                "status": "archived",
+            },
+        ]}
+        update_history_entry(
+            history, "IN2015_13.1.0.593(EX01)", -1, -1, -1)
+        statuses = {e["version"]: e["status"] for e in history["history"]}
+        assert statuses["IN2015_13.1.0.593(EX01)"] == "current"
+        assert statuses["IN2015_11_F.67"] == "archived"
+
+    def test_older_live_version_does_not_demote_current(self):
+        history = {"history": [
+            {
+                "version": "IN2015_13.1.0.593(EX01)", "arb": -1,
+                "major": -1, "minor": -1, "arb_detected": False,
+                "first_seen": "2026-11-09", "last_checked": "2026-12-30",
+                "status": "current",
+            },
+            {
+                "version": "IN2015_11_F.67", "arb": -1, "major": -1,
+                "minor": -1, "arb_detected": False,
+                "first_seen": "2026-12-30", "last_checked": "2026-12-30",
+                "status": "archived",
+            },
+        ]}
+        update_history_entry(history, "IN2015_11_F.67", -1, -1, -1)
+        statuses = {e["version"]: e["status"] for e in history["history"]}
+        assert statuses["IN2015_13.1.0.593(EX01)"] == "current"
+        assert statuses["IN2015_11_F.67"] == "archived"
+
+    def test_older_new_version_is_added_as_archived(self):
+        history = {"history": [{
+            "version": "IN2015_13.1.0.593(EX01)", "arb": -1,
+            "major": -1, "minor": -1, "arb_detected": False,
+            "first_seen": "2026-11-09", "last_checked": "2026-12-30",
+            "status": "current",
+        }]}
+        added = update_history_entry(history, "IN2015_11_F.67", -1, -1, -1)
+        assert added is False
+        statuses = {e["version"]: e["status"] for e in history["history"]}
+        assert statuses["IN2015_13.1.0.593(EX01)"] == "current"
+        assert statuses["IN2015_11_F.67"] == "archived"

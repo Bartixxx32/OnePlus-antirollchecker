@@ -10,6 +10,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Dict
 from config import DEVICE_METADATA, get_display_name, get_model_number
+from hardcode_rules import version_sort_key
 
 def load_history(history_file: Path) -> Dict:
     """Load existing history JSON or create new structure."""
@@ -178,12 +179,41 @@ def update_history_entry(
             elif current_arb < 0:
                 entry['arb_detected'] = False
 
-            # If it's already in history, we don't change its status/position
-            # to avoid demoting a newer 'current' version by re-checking an old one.
+            # If this is a live (non-historical) check of an archived
+            # version, promote it back to current when it is newer than the
+            # current entry. This repairs backfilled/current mismatches (for
+            # example OnePlus 8 NA where the newer incremental was archived)
+            # without demoting a newer current version on an old re-check.
+            if not is_historical and entry.get('status') != 'current':
+                other_current = [
+                    e.get('version', '') for e in history['history']
+                    if e is not entry and e.get('status') == 'current'
+                ]
+                if (not other_current
+                        or version_sort_key(version)
+                        > max(version_sort_key(v) for v in other_current)):
+                    for other in history['history']:
+                        if other.get('status') == 'current':
+                            other['status'] = 'archived'
+                    entry['status'] = 'current'
 
             # Sort before returning
             history['history'].sort(key=lambda x: (x['status'] == 'current', x['first_seen'], x['version']), reverse=True)
             return False
+
+    # A live check only makes this the current version when it is not older
+    # than the existing current entry; an older package must not demote a
+    # newer current version (e.g. OnePlus 8 NA F.67 vs 13.1 incremental).
+    incoming_is_current = not is_historical
+    if not is_historical:
+        current_versions = [
+            e.get('version', '') for e in history['history']
+            if e.get('status') == 'current'
+        ]
+        if (current_versions
+                and version_sort_key(version)
+                < max(version_sort_key(v) for v in current_versions)):
+            incoming_is_current = False
 
     # New version - add it
     new_entry = {
@@ -194,7 +224,7 @@ def update_history_entry(
         "arb_detected": arb_detected,
         "first_seen": today,
         "last_checked": today,
-        "status": "archived" if is_historical else "current"
+        "status": "current" if incoming_is_current else "archived"
     }
 
     if package_type:
@@ -205,18 +235,18 @@ def update_history_entry(
     if ota_version:
         new_entry["ota_version"] = ota_version
     
-    if not is_historical:
+    if incoming_is_current:
         # Mark all existing as archived because we found a NEW current version
         for entry in history['history']:
             entry['status'] = 'archived'
         history['history'].insert(0, new_entry)
     else:
-        # Just append historical to the end, sorting will fix position
+        # Historical/older than current: append, sorting will fix position
         history['history'].append(new_entry)
     
     # Final sorting: status 'current' first, then first_seen DESC, then version DESC
     history['history'].sort(key=lambda x: (x['status'] == 'current', x['first_seen'], x['version']), reverse=True)
-    return not is_historical
+    return incoming_is_current
 
 def main():
     parser = argparse.ArgumentParser(description="Update firmware history JSON.")
