@@ -25,7 +25,10 @@ jobs:
     env:
       BACKFILL_SOURCE: ${{ matrix.source || 'springer' }}
     strategy:
-      max-parallel: 10  # 8 shards x 10 = 80 jobs max vs oosdownloader
+      # 8 shards x 2 = 16 jobs max. oosdownloader has 3 machines x 2
+      # heavy slots = 6 active checks; 16 concurrent jobs saturate it
+      # with a short FIFO queue instead of 80 jobs causing a 429 storm.
+      max-parallel: 2
       fail-fast: false
       matrix: ${{ fromJson(inputs.matrix) }}
 

@@ -108,7 +108,7 @@ def _model_of(version):
     return model[:-3] if model.endswith("EEA") else model
 
 
-def _list_partitions(url, md5=None, session=None, timeout=300):
+def _list_partitions(url, md5=None, session=None, timeout=900):
     """Return partition names present in the package manifest."""
     session = session or requests.Session()
     response = _request_with_retry(
@@ -131,7 +131,7 @@ def _list_partitions(url, md5=None, session=None, timeout=300):
 
 
 def _check_single_partition(url, version, md5=None, partition="xbl_config",
-                            session=None, timeout=300, ota_version=None):
+                            session=None, timeout=900, ota_version=None):
     session = session or requests.Session()
     params = {
         "url": url,
@@ -207,7 +207,7 @@ def _check_single_partition(url, version, md5=None, partition="xbl_config",
 
 
 def check_arb_via_api(url, version, md5=None, partition="xbl_config",
-                      session=None, timeout=300, ota_version=None):
+                      session=None, timeout=900, ota_version=None):
     """Return an ARB result dict, or raise on API/parse/identity failure.
 
     For xbl_config, checks every candidate partition present in the
@@ -270,7 +270,7 @@ def check_arb_via_api(url, version, md5=None, partition="xbl_config",
 
 
 def check_arb_via_v2(device_short, variant, version, url=None, md5=None,
-                     ota_version=None, session=None, timeout=300):
+                     ota_version=None, session=None, timeout=900):
     """POST /api/v2/arb; oosdownloader resolves and checks server-side."""
     session = session or requests.Session()
     base = OOS_API_URL.rstrip("/")
