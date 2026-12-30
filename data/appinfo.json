@@ -15,8 +15,8 @@
     {
       "id": "alert_20261230_154250",
       "type": "danger",
-      "title": "OnePlus 16 (PYB110) ARB = 1",
-      "message": "Correction: PYB110_17.0.2.302(CN01) is ARB-protected. The fuse was raised only in the tz partition (tz ARB 1), while xbl_config still shows ARB 0, so this build was previously shown as Safe. Do not downgrade from 17.0.2.302 - it can brick the device. The checker now takes the maximum ARB across bootloader partitions, including tz.",
+      "title": "OnePlus 16 ARB 1",
+      "message": "⚠️ OnePlus 16 CN 17.0.2.302 — ARB 1 (tz). Downgrade may brick your device.",
       "device": "PYB110"
     }
   ]
