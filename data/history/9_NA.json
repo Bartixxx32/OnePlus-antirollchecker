@@ -2,10 +2,10 @@
   "history": [
     {
       "version": "LE2115_14.0.0.1902(EX01)",
-      "arb": -1,
-      "major": -1,
-      "minor": -1,
-      "arb_detected": false,
+      "arb": 0,
+      "major": 0,
+      "minor": 0,
+      "arb_detected": true,
       "first_seen": "2026-11-09",
       "last_checked": "2026-12-30",
       "status": "current",
