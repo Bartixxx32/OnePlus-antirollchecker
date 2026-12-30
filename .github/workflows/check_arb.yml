@@ -235,7 +235,7 @@ jobs:
               rc=$?
             fi
             rm -f result.json
-            if [[ "${{ matrix.variant }}" == "CN" ]] && [ "$rc" -eq 75 ] && [ "$attempt" -lt "$MAX_ATTEMPTS" ]; then
+            if [ "$rc" -eq 75 ] && [ "$attempt" -lt "$MAX_ATTEMPTS" ]; then
               WAIT=$(( attempt * 30 + RANDOM % 30 ))
               echo "oosdownloader transient failure (attempt $attempt/$MAX_ATTEMPTS), retrying in ${WAIT}s"
               sleep "$WAIT"
