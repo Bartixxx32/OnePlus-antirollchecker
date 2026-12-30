@@ -100,7 +100,7 @@ jobs:
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     strategy:
       fail-fast: false
-      # oosdownloader is 2 small Fly machines; uncapped matrix (~200
+      # oosdownloader is small Fly machines; uncapped matrix (~200
       # jobs) hammered /info + extract-partition into 503/timeouts.
       max-parallel: 20
       matrix: ${{ fromJson(needs.setup-matrix.outputs.matrix) }}
@@ -155,6 +155,7 @@ jobs:
           URL=$(python3 -c "import sys, json; print(json.load(open('fw_info.json'))['url'])")
           VERSION=$(python3 -c "import sys, json; print(json.load(open('fw_info.json'))['version'])")
           MD5=$(python3 -c "import sys, json; data=json.load(open('fw_info.json')); print(data.get('md5') or '')")
+          OTA_VERSION=$(python3 -c "import sys, json; data=json.load(open('fw_info.json')); print(data.get('ota_version') or '')")
           
           echo "Device: ${{ matrix.device_name }}"
           echo "Variant: ${{ matrix.variant }}"
@@ -165,6 +166,7 @@ jobs:
           echo "url=$URL" >> $GITHUB_OUTPUT
           echo "version=$VERSION" >> $GITHUB_OUTPUT
           echo "md5=$MD5" >> $GITHUB_OUTPUT
+          echo "ota_version=$OTA_VERSION" >> $GITHUB_OUTPUT
           echo "device_short=${{ matrix.device_short }}" >> $GITHUB_OUTPUT
           echo "device_name=${{ matrix.device_name }}" >> $GITHUB_OUTPUT
           echo "variant=${{ matrix.variant }}" >> $GITHUB_OUTPUT
@@ -177,109 +179,62 @@ jobs:
             || echo '{"package_type": null}' > package_type.json
           cat package_type.json
 
-      - name: Cache ARB Data
+      # Cache the max-over-partitions result, not a lone xbl_config.img:
+      # ARB can bump in tz alone (OnePlus 16 17.0.2.302: xbl_config 0,
+      # tz 1), so the old arb-v10 xbl_config cache could report "safe"
+      # for a protected build. Bump the key whenever ARB logic changes.
+      - name: Cache ARB Result
         id: cache-arb
         if: github.event.inputs.force_recheck != 'true'
-        uses: actions/cache@v5
+        uses: actions/cache/restore@v5
         with:
-          path: firmware_data/
-          key: arb-v10-${{ matrix.device }}-${{ matrix.variant }}-${{ steps.get_details.outputs.version }}-${{ steps.get_details.outputs.md5 }}
+          path: result.json
+          key: arb-v11-maxpart-${{ matrix.device }}-${{ matrix.variant }}-${{ steps.get_details.outputs.version }}-${{ steps.get_details.outputs.md5 }}
 
-      - name: Download xbl_config via OOS Downloader v2
-        id: download_xbl
+      - name: Check ARB via OOS Downloader /api/v2/arb (max over partitions)
+        id: api_arb
         if: steps.cache-arb.outputs.cache-hit != 'true'
         run: |
-          URL="${{ steps.get_details.outputs.url }}"
           VERSION="${{ steps.get_details.outputs.version }}"
-          FW_MD5="${{ steps.get_details.outputs.md5 }}"
-
-          if [[ "$URL" == "" || "$URL" == "null" ]]; then
-             echo "No URL found."
+          if [[ "$VERSION" == "" || "$VERSION" == "null" ]]; then
+             echo "No firmware version found."
              touch skip_check.txt
+             echo "ok=false" >> $GITHUB_OUTPUT
              exit 0
           fi
 
-          API_BASE="https://oosdownloader-gui.fly.dev/api"
-
-          ENC_URL=$(python3 -c "import urllib.parse; print(urllib.parse.quote('$URL', safe=''))")
-
-          echo "Downloading xbl_config from OOS Downloader v2 API using URL from fetch_firmware..."
-          mkdir -p firmware_data
-          curl -sS -w "\n%{http_code}" --max-time 300 \
-            --retry 3 --retry-delay 5 \
-            -D /tmp/xbl_headers.txt \
-            "${API_BASE}/ota/v2/extract-partition?url=${ENC_URL}&md5=${FW_MD5}&version=${VERSION}&partition=xbl_config" \
-            -o firmware_data/xbl_config.img \
-            > /tmp/xbl_status.txt
-
-          HTTP_CODE=$(tail -1 /tmp/xbl_status.txt)
-          if [[ "$HTTP_CODE" != "200" ]]; then
-            echo "Failed to download xbl_config (HTTP $HTTP_CODE)"
-            echo "Falling back to direct download..."
+          # Primary path: POST /api/v2/arb. oosdownloader range-requests
+          # every signed bootloader partition (xbl_config, tz, xbl, abl,
+          # uefi, hyp, keymaster, xbl_ramdump) and returns the maximum
+          # ARB. Never report xbl_config alone: a tz-only bump marked
+          # OnePlus 16 17.0.2.302 safe and a downgrade bricked a device.
+          # check_arb_via_api.py falls back to extract-partition
+          # (xbl_config + tz) if the v2 endpoint itself fails.
+          if python3 check_arb_via_api.py \
+              --device-short "${{ steps.get_details.outputs.device_short }}" \
+              --variant "${{ matrix.variant }}" \
+              --version "$VERSION" \
+              --url "${{ steps.get_details.outputs.url }}" \
+              --md5 "${{ steps.get_details.outputs.md5 }}" \
+              --ota-version "${{ steps.get_details.outputs.ota_version }}" \
+              --json > result.json; then
+            cat result.json
+            echo "ok=true" >> $GITHUB_OUTPUT
+          else
+            echo "API ARB check failed, falling back to full download"
+            rm -f result.json
             touch skip_check.txt
-            exit 0
+            echo "ok=false" >> $GITHUB_OUTPUT
           fi
 
-          PART_MD5=$(grep -i '^X-Md5:' /tmp/xbl_headers.txt | awk '{print $2}' | tr -d '\r\n')
-          FW_API_MD5=$(grep -i '^X-Fw-Md5:' /tmp/xbl_headers.txt | awk '{print $2}' | tr -d '\r\n')
-          API_VERSION=$(grep -i '^X-Version:' /tmp/xbl_headers.txt | awk '{print $2}' | tr -d '\r\n')
-          PART_SIZE=$(grep -i '^X-Partition-Size:' /tmp/xbl_headers.txt | awk '{print $2}' | tr -d '\r\n')
-
-          echo "API returned version: $API_VERSION"
-          echo "Partition size: $PART_SIZE bytes"
-          echo "Partition MD5: $PART_MD5"
-          echo "Firmware MD5 (from API): $FW_API_MD5"
-
-          if [[ "$API_VERSION" != "" && "$API_VERSION" != "$VERSION" ]]; then
-            echo "WARNING: API returned version $API_VERSION, expected $VERSION"
-          fi
-
-          CALC_MD5=$(md5sum firmware_data/xbl_config.img | awk '{print $1}')
-          if [[ "$PART_MD5" != "" && "$CALC_MD5" != "$PART_MD5" ]]; then
-            echo "ERROR: MD5 mismatch! Computed: $CALC_MD5, Expected: $PART_MD5"
-            rm -f firmware_data/xbl_config.img
-            touch skip_check.txt
-            exit 0
-          fi
-          echo "Transfer verified (MD5 match: $CALC_MD5)"
-
-          echo "part_md5=$PART_MD5" >> $GITHUB_OUTPUT
-
-
-      - name: Check ARB (Direct from v2)
-        if: steps.cache-arb.outputs.cache-hit != 'true' && hashFiles('skip_check.txt') == ''
-        run: |
-          echo "Checking ARB on xbl_config.img..."
-          set +e
-          ARB_OUTPUT=$(python3 arb_parser.py firmware_data/xbl_config.img 2>&1)
-          PARSE_STATUS=$?
-          set -e
-          echo "$ARB_OUTPUT"
-
-          ARB_INDEX=$(echo "$ARB_OUTPUT" | grep "ARB (Anti-Rollback)" | awk -F':' '{print $2}' | tr -d ' ')
-          MAJOR=$(echo "$ARB_OUTPUT" | grep "Major Version" | awk -F':' '{print $2}' | tr -d ' ')
-          MINOR=$(echo "$ARB_OUTPUT" | grep "Minor Version" | awk -F':' '{print $2}' | tr -d ' ')
-          ARB_DETECTED=true
-
-          if [ "$PARSE_STATUS" -ne 0 ] || [ -z "$ARB_INDEX" ]; then
-            echo "ARB metadata cannot be parsed for this package; recording it as undetectable."
-            ARB_INDEX="-1"
-            MAJOR="-1"
-            MINOR="-1"
-            ARB_DETECTED=false
-          fi
-
-          cat > result.json << EOF
-          {
-            "arb_index": "$ARB_INDEX",
-            "arb_detected": $ARB_DETECTED,
-            "major": "$MAJOR",
-            "minor": "$MINOR",
-            "md5": "${{ steps.get_details.outputs.md5 }}"
-          }
-          EOF
-
-          cat result.json
+      # Only cache the API max-over-partitions result. The aria2c
+      # fallback below must never poison this cache.
+      - name: Save ARB Result Cache
+        if: steps.api_arb.outputs.ok == 'true' && github.event.inputs.force_recheck != 'true'
+        uses: actions/cache/save@v5
+        with:
+          path: result.json
+          key: arb-v11-maxpart-${{ matrix.device }}-${{ matrix.variant }}-${{ steps.get_details.outputs.version }}-${{ steps.get_details.outputs.md5 }}
 
       - name: Fallback - Download with aria2c
         if: steps.cache-arb.outputs.cache-hit != 'true' && hashFiles('skip_check.txt') != ''
@@ -335,46 +290,50 @@ jobs:
             --allow-unknown \
             --json > result.json
 
+          # analyze_firmware.py only parses xbl_config. Extract tz too
+          # and take the max, otherwise this fallback could repeat the
+          # tz-only-bump false "safe" (OnePlus 16 17.0.2.302).
+          mkdir -p extracted_tz
+          tools/otaripper firmware.zip -p tz -o extracted_tz -n \
+            || tools/payload-dumper-go -p tz -o extracted_tz firmware.zip \
+            || echo "tz extraction failed (partition may not exist)"
+          python3 - <<'PYEOF'
+          import glob, json
+          from arb_parser import parse_elf64_arb
+          try:
+              result = json.load(open('result.json'))
+          except Exception:
+              result = None
+          tz_files = glob.glob('extracted_tz/**/*tz*.img', recursive=True)
+          if result is not None and tz_files:
+              parsed = None
+              try:
+                  parsed = parse_elf64_arb(open(tz_files[0], 'rb').read())
+              except Exception as exc:
+                  print(f"tz parse failed: {exc}")
+              if parsed is None:
+                  # tz present but unparsable: undetectable, not safe.
+                  result.update(arb_index='-1', arb_detected=False,
+                                major='-1', minor='-1', partition='tz')
+              else:
+                  partitions = result.get('partitions') or {}
+                  try:
+                      partitions['xbl_config'] = int(result.get('arb_index', -1))
+                  except (TypeError, ValueError):
+                      pass
+                  partitions['tz'] = int(parsed['arb'])
+                  result['partitions'] = partitions
+                  if int(parsed['arb']) > int(result.get('arb_index', -1)):
+                      result.update(arb_index=str(parsed['arb']),
+                                    arb_detected=True,
+                                    major=str(parsed['major']),
+                                    minor=str(parsed['minor']),
+                                    partition='tz')
+              json.dump(result, open('result.json', 'w'))
+              print(json.dumps(result))
+          PYEOF
+
           rm -f skip_check.txt
-
-      - name: Extract ARB from Cached Image
-        if: steps.cache-arb.outputs.cache-hit == 'true' && hashFiles('firmware_data/xbl_config.img') != ''
-        run: |
-          echo "Cache hit! Extracting ARB from cached xbl_config.img..."
-          
-          # Run local ARB parser and capture output
-          set +e
-          ARB_OUTPUT=$(python3 arb_parser.py firmware_data/xbl_config.img 2>&1)
-          PARSE_STATUS=$?
-          set -e
-          echo "$ARB_OUTPUT"
-          
-          # Parse the output and create JSON
-          ARB_INDEX=$(echo "$ARB_OUTPUT" | grep "ARB (Anti-Rollback)" | awk -F':' '{print $2}' | tr -d ' ')
-          MAJOR=$(echo "$ARB_OUTPUT" | grep "Major Version" | awk -F':' '{print $2}' | tr -d ' ')
-          MINOR=$(echo "$ARB_OUTPUT" | grep "Minor Version" | awk -F':' '{print $2}' | tr -d ' ')
-          ARB_DETECTED=true
-
-          if [ "$PARSE_STATUS" -ne 0 ] || [ -z "$ARB_INDEX" ]; then
-            echo "ARB metadata cannot be parsed for this package; recording it as undetectable."
-            ARB_INDEX="-1"
-            MAJOR="-1"
-            MINOR="-1"
-            ARB_DETECTED=false
-          fi
-          
-          # Create result.json
-          cat > result.json << EOF
-          {
-            "arb_index": "$ARB_INDEX",
-            "arb_detected": $ARB_DETECTED,
-            "major": "$MAJOR",
-            "minor": "$MINOR",
-            "md5": "${{ steps.get_details.outputs.md5 }}"
-          }
-          EOF
-          
-          cat result.json
 
       - name: Merge Package Type
         if: hashFiles('result.json') != '' && hashFiles('package_type.json') != ''
@@ -469,7 +428,7 @@ jobs:
 
       - name: Cleanup
         if: always()
-        run: rm -f firmware.zip firmware_data/xbl_config.img
+        run: rm -rf firmware.zip firmware_data extracted extracted_tz
 
   update-readme:
     needs: check-variant
