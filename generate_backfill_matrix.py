@@ -78,9 +78,23 @@ def filter_checked_entries(entries, history_dir=HISTORY_DIR):
     return kept
 
 
+def select_unchecked_versions(versions, checked, max_versions):
+    """Newest N versions not already checked.
+
+    Filtering must happen before selecting: otherwise a region whose
+    newest N versions are in history but older ones are missing would
+    generate zero jobs and never reach the missing older versions.
+    max_versions therefore means "N missing versions", not "N newest".
+    """
+    return select_versions(
+        [version for version in versions if version not in checked],
+        max_versions,
+    )
+
+
 def build_backfill_entries(
     target_device="", target_variant="", max_versions=DEFAULT_MAX_VERSIONS,
-    session=None, skip_checked=True,
+    session=None, skip_checked=True, history_dir=HISTORY_DIR,
 ):
     """Build the list of backfill jobs without touching GitHub Actions."""
     include_list = []
@@ -102,6 +116,20 @@ def build_backfill_entries(
                 print(f"Checking Oxygen Updater NA history for {device_id}...")
                 packages = get_na_packages(device_id, session=session)
                 print(f"  found {len(packages)} version(s)")
+                if skip_checked:
+                    checked = load_checked_versions(
+                        device_id, region, history_dir=history_dir
+                    )
+                    before = len(packages)
+                    packages = [
+                        package for package in packages
+                        if package["version"] not in checked
+                    ]
+                    if before != len(packages):
+                        print(
+                            f"  skipping {before - len(packages)} version(s) "
+                            "already checked in history"
+                        )
                 include_list.extend(
                     build_ou_matrix_entries(
                         device_id,
@@ -122,8 +150,26 @@ def build_backfill_entries(
 
             versions, _ = res
 
-            # Springer lists newest first. MAX_VERSIONS controls how many we take.
-            target_versions = select_versions(versions, max_versions)
+            # Springer lists newest first. Filter checked versions before
+            # selecting so MAX_VERSIONS counts missing versions and older
+            # gaps are reached even when the newest ones are in history.
+            if skip_checked:
+                checked = load_checked_versions(
+                    device_id, region, history_dir=history_dir
+                )
+                target_versions = select_unchecked_versions(
+                    versions, checked, max_versions
+                )
+                skipped = len(versions) - len(
+                    [v for v in versions if v not in checked]
+                )
+                if skipped:
+                    print(
+                        f"  skipping {skipped} version(s) "
+                        "already checked in history"
+                    )
+            else:
+                target_versions = select_versions(versions, max_versions)
 
             for version in target_versions:
                 # We need to extract the version string carefully
@@ -139,13 +185,6 @@ def build_backfill_entries(
                     "source": "springer",
                 })
 
-    if skip_checked:
-        before = len(include_list)
-        include_list = filter_checked_entries(include_list)
-        print(
-            f"Skipping {before - len(include_list)} version(s) "
-            "already checked in history"
-        )
     return include_list
 
 
