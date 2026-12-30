@@ -843,24 +843,24 @@
         "is_incremental": true,
         "first_seen": "2026-11-09",
         "last_checked": "2026-12-30",
-        "status": "archived",
+        "status": "current",
         "is_hardcoded": false,
         "regions": [
           "NA"
         ]
       },
-      "CPH2417_11_C.46": {
-        "arb": -1,
-        "arb_detected": false,
-        "major": -1,
-        "minor": -1,
+      "CPH2417_13.1.0.587(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
         "md5": "c0fe595ca50e4db92c009f49273c5c9a",
         "ota_version": "CPH2417_11.C.46_1460_202310091501",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-12-30",
         "last_checked": "2026-12-30",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "NA"
@@ -5131,7 +5131,7 @@
         "is_incremental": true,
         "first_seen": "2026-12-13",
         "last_checked": "2026-12-30",
-        "status": "archived",
+        "status": "current",
         "is_hardcoded": false,
         "regions": [
           "NA"
@@ -5154,18 +5154,18 @@
           "NA"
         ]
       },
-      "CPH2611_11_A.65": {
-        "arb": -1,
-        "arb_detected": false,
-        "major": -1,
-        "minor": -1,
+      "CPH2611_14.0.0.701(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 2,
+        "minor": 0,
         "md5": "a16a2f0dbbd5eeaff10041299f4d1508",
         "ota_version": "CPH2611_11.A.65_0650_202404240231",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-12-30",
         "last_checked": "2026-12-30",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "NA"
@@ -11471,24 +11471,24 @@
         "is_incremental": true,
         "first_seen": "2026-11-09",
         "last_checked": "2026-12-30",
-        "status": "archived",
+        "status": "current",
         "is_hardcoded": false,
         "regions": [
           "NA"
         ]
       },
-      "LE2115_11_F.30": {
-        "arb": -1,
-        "arb_detected": false,
-        "major": -1,
-        "minor": -1,
+      "LE2115_13.1.0.592(EX01)": {
+        "arb": 0,
+        "arb_detected": true,
+        "major": 0,
+        "minor": 0,
         "md5": "7f497eba018cba18d4a57c720a2120eb",
         "ota_version": "LE2115_11.F.30_2300_202311031509",
         "package_type": "full",
         "is_incremental": false,
         "first_seen": "2026-12-30",
         "last_checked": "2026-12-30",
-        "status": "current",
+        "status": "archived",
         "is_hardcoded": false,
         "regions": [
           "NA"
