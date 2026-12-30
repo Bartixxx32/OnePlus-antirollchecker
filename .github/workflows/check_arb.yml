@@ -224,9 +224,13 @@ jobs:
             cat result.json
             echo "ok=true" >> $GITHUB_OUTPUT
           else
-            echo "API ARB check failed, falling back to full download"
+            if [[ "${{ matrix.variant }}" == "CN" ]]; then
+              echo "API ARB check failed; CN uses API range checks only, no full firmware download fallback"
+            else
+              echo "API ARB check failed, falling back to full download"
+              touch skip_check.txt
+            fi
             rm -f result.json
-            touch skip_check.txt
             echo "ok=false" >> $GITHUB_OUTPUT
           fi
 
@@ -239,8 +243,12 @@ jobs:
           path: result.json
           key: arb-v12-maxpart-${{ matrix.device }}-${{ matrix.variant }}-${{ steps.get_details.outputs.version }}-${{ steps.get_details.outputs.md5 }}
 
+      # CN firmware can be ~10 GB from a slow China CDN: a full aria2c
+      # download takes ~30 min, so CN variants must stay on API range
+      # requests and never fall back to downloading the whole package.
+      # GLO/EU/etc. mirrors are fast enough for this fallback.
       - name: Fallback - Download with aria2c
-        if: steps.cache-arb.outputs.cache-hit != 'true' && hashFiles('skip_check.txt') != ''
+        if: steps.cache-arb.outputs.cache-hit != 'true' && hashFiles('skip_check.txt') != '' && matrix.variant != 'CN'
         run: |
           URL="${{ steps.get_details.outputs.url }}"
           VERSION="${{ steps.get_details.outputs.version }}"

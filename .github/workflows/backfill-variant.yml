@@ -90,7 +90,8 @@ jobs:
         run: |
           # Range-extract xbl_config through our oosdownloader API instead
           # of downloading the whole package (CN builds are several GB
-          # from a slow China CDN). Full download below is the fallback.
+          # from a slow China CDN). Full download below is the fallback
+          # for fast mirrors only; CN never falls back to full download.
           if python3 check_arb_via_api.py \
               --device-short "${{ matrix.device_short }}" \
               --variant "${{ matrix.variant }}" \
@@ -102,7 +103,11 @@ jobs:
             cat result.json
             echo "ok=true" >> $GITHUB_OUTPUT
           else
-            echo "API range check failed, falling back to full download"
+            if [[ "${{ matrix.variant }}" == "CN" ]]; then
+              echo "API range check failed; CN uses API only, no full firmware download fallback"
+            else
+              echo "API range check failed, falling back to full download"
+            fi
             rm -f result.json
             echo "ok=false" >> $GITHUB_OUTPUT
           fi
@@ -117,7 +122,7 @@ jobs:
           key: arb-v12-maxpart-${{ matrix.device }}-${{ matrix.variant }}-${{ steps.get_details.outputs.version }}-${{ steps.get_details.outputs.md5 }}
 
       - name: Download Firmware
-        if: steps.cache-arb.outputs.cache-hit != 'true' && steps.api_arb.outputs.ok != 'true' && (matrix.source || 'springer') == 'springer'
+        if: steps.cache-arb.outputs.cache-hit != 'true' && steps.api_arb.outputs.ok != 'true' && (matrix.source || 'springer') == 'springer' && matrix.variant != 'CN'
         run: |
           URL="${{ steps.get_details.outputs.url }}"
           VERSION="${{ steps.get_details.outputs.version }}"
