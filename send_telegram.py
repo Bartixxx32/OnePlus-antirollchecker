@@ -176,19 +176,26 @@ def main():
         # standard ARB is typically integer string "0" or "1"
         arb_val = int(args.arb.strip())
         if arb_val < 0:
+            # Auto parser failure: not manually flagged. Leave it as Safe
+            # without falsely displaying a detected ARB index.
             arb_display = "?"
-            arb_emoji = "⚠️"
-            arb_suffix = "Undetectable ARB"
+            arb_emoji = "✅"
+            arb_suffix = "Safe"
         elif arb_val > 0:
             arb_emoji = "❌" # Should probably be warning/error
         else:
             arb_emoji = "✅"
     except:
-        # If it's "Error" or "Unknown" or "?", show warning
-        if "error" in args.arb.lower() or args.arb.strip() in ("?", "unknown"):
+        # Only the explicit manual marker "?" means Undetectable ARB
+        # (workflow sets ARB="?" for hardcoded rules).
+        if args.arb.strip() == "?":
             arb_emoji = "⚠️"
             arb_display = "?"
             arb_suffix = "Undetectable ARB"
+        elif "error" in args.arb.lower() or args.arb.strip() in ("unknown",):
+            arb_emoji = "✅"
+            arb_display = "?"
+            arb_suffix = "Safe"
         pass
 
     message += f"🛡️ *ARB Index:* {arb_display} {arb_emoji}"

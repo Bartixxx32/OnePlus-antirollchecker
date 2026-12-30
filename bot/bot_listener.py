@@ -433,10 +433,16 @@ async def status_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
                 is_hardcoded = v_det.get('is_hardcoded', False)
                 arb_detected = v_det.get('arb_detected', True)
                 arb_note = ""
-                if is_hardcoded or arb_detected is False:
+                if is_hardcoded:
                     arb_display = "?"
                     status_icon = "⚠️"
                     arb_note = " (Undetectable ARB)"
+                elif arb_detected is False or (isinstance(v_det.get('arb'), (int, float)) and v_det.get('arb') < 0):
+                    # Parser could not read an ARB record: left as Safe;
+                    # Undetectable ARB is reserved for manual hardcoded flags.
+                    arb_display = "?"
+                    status_icon = "🟢"
+                    arb_note = " (Safe)"
                 else:
                     arb = v_det.get('arb', '?')
                     arb_display = arb
@@ -490,10 +496,14 @@ async def latest(update: Update, context: ContextTypes.DEFAULT_TYPE, is_callback
         is_hardcoded = v_det.get('is_hardcoded', False)
         arb_detected = v_det.get('arb_detected', True)
         arb_note = ""
-        if is_hardcoded or arb_detected is False:
+        if is_hardcoded:
             arb_display = "?"
             status_icon = "⚠️"
             arb_note = " (Undetectable ARB)"
+        elif arb_detected is False or (isinstance(v_det.get('arb'), (int, float)) and v_det.get('arb') < 0):
+            arb_display = "?"
+            status_icon = "🟢"
+            arb_note = " (Safe)"
         else:
             arb = v_det.get('arb', '?')
             arb_display = arb

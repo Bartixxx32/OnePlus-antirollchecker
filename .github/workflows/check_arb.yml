@@ -326,10 +326,11 @@ jobs:
             --md5 "$MD5" \
             --url "$URL" \
             --json > result.json; then
-            # Fail-closed check could not verify every present signed
-            # partition: record undetectable (-1), never safe, and do
-            # not fail the whole matrix job for one package.
-            echo "Local ARB check unverifiable, recording undetectable"
+            # Local check could not verify every present signed partition:
+            # record arb_detected=false / arb=-1 (no index parsed). Display
+            # treats non-hardcoded parse failures as Safe; Undetectable ARB
+            # is only set manually via hardcode_rules. Never fail the matrix.
+            echo "Local ARB check unverifiable, recording no parsed ARB index"
             VERSION="$VERSION" MD5="$MD5" OTA_VERSION="$OTA_VERSION" URL="$URL" python3 - <<'PYEOF'
           import json, os
           json.dump({

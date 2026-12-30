@@ -89,10 +89,12 @@ def generate_device_section(device_id: str, device_name: str, history_data: Dict
             model = data.get('model', 'Unknown')
             
             # Status icon and text (matching website badges)
+            # Undetectable ARB is a manual hardcoded flag; parser failures
+            # are left as Safe instead of being surfaced as Undetectable.
             if is_hardcoded:
                 safe_icon = "⚠️ Undetectable ARB"
-            elif current_entry.get("arb_detected") is False:
-                safe_icon = "⚠️ Undetectable ARB"
+            elif current_entry.get("arb_detected") is False or (isinstance(arb, int) and arb < 0):
+                safe_icon = "✅ Safe"
             elif arb == 0:
                 safe_icon = "✅ Safe"
             elif isinstance(arb, int) and arb > 0:
@@ -156,8 +158,8 @@ def generate_device_section(device_id: str, device_name: str, history_data: Dict
                     
                     if hist_is_hardcoded:
                         s_icon = "⚠️ Undetectable ARB"
-                    elif entry.get("arb_detected") is False:
-                        s_icon = "⚠️ Undetectable ARB"
+                    elif entry.get("arb_detected") is False or (isinstance(a, int) and a < 0):
+                        s_icon = "✅ Safe"
                     elif a == 0:
                         s_icon = "✅ Safe"
                     elif isinstance(a, int) and a > 0:
@@ -207,7 +209,7 @@ def generate_readme(history_data: Dict) -> str:
         '',
         'Automated ARB (Anti-Rollback) index tracker for OnePlus devices. This repository monitors firmware updates and tracks ARB changes over time.',
         '',
-        '> A `?` / **Undetectable ARB** result means the package is valid but no ARB record could be parsed from it. Treat it as unknown, not as safe.',
+        '> **Undetectable ARB** is a manual flag set from confirmed downgrade-brick reports (hardcoded protection), shown with a `?` ARB value. When the script cannot parse an ARB record automatically, the package is left as **Safe** with a `?` value.',
         '',
         '**🌐 ARB Info Website:** [https://oparb.pages.dev/](https://oparb.pages.dev/)',
         '',
