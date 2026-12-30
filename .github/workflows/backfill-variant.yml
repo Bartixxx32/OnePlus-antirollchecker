@@ -210,8 +210,11 @@ jobs:
             --md5 "${{ steps.get_details.outputs.md5 }}" \
             --url "${{ steps.get_details.outputs.url }}" \
             --json > result.json; then
-            # Unverifiable package: undetectable (-1), never safe.
-            echo "Local ARB check unverifiable, recording undetectable"
+            # Local check could not verify every present signed partition:
+            # record arb_detected=false / arb=-1 (no parsed index). Display
+            # treats non-hardcoded parse failures as Safe; Undetectable ARB
+            # is only set manually via hardcode_rules.
+            echo "Local ARB check unverifiable, recording no parsed ARB index"
             VERSION="${{ steps.get_details.outputs.version }}" MD5="${{ steps.get_details.outputs.md5 }}" OTA_VERSION="${{ steps.get_details.outputs.ota_version }}" URL="${{ steps.get_details.outputs.url }}" python3 - <<'PYEOF'
           import json, os
           json.dump({

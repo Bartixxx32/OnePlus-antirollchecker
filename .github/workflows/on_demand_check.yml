@@ -186,66 +186,9 @@ jobs:
         id: check_hardcode
         run: |
           if [ -f result.json ]; then
-              python3 << 'EOF'
-          import json
-          import os
-          
-          # Load result.json
-          with open('result.json', 'r') as f:
-              result = json.load(f)
-          
-          print(f"DEBUG: result.json contents: {json.dumps(result, indent=2)}")
-          
-          # Extract model from metadata - use product_name for database lookup
-          meta = result.get('ota_metadata', {})
-          model = meta.get('product_name', '')
-          if not model:
-              # Fallback to pre-device if product_name not available
-              model = meta.get('pre-device', '')
-          print(f"DEBUG: Extracted model (product_name): '{model}'")
-          
-          is_hardcoded = False
-          
-          if model:
-              # Fetch database.json from GitHub Pages
-              import urllib.request
-              try:
-                  # Create request with User-Agent to avoid 403
-                  req = urllib.request.Request(
-                      'https://oparb.pages.dev/database.json',
-                      headers={'User-Agent': 'Mozilla/5.0 (compatible; OnePlus-ARB-Checker/1.0)'}
-                  )
-                  with urllib.request.urlopen(req, timeout=10) as response:
-                      database = json.loads(response.read().decode())
-                  
-                  print(f"DEBUG: Database loaded, {len(database)} models available")
-                  
-                  # Check if model exists and is hardcoded
-                  if model in database:
-                      versions = database[model].get('versions', {})
-                      print(f"DEBUG: Found {len(versions)} versions for {model}")
-                      # Check current versions for is_hardcoded flag
-                      is_hardcoded = any(v.get('is_hardcoded', False) for v in versions.values())
-                      if is_hardcoded:
-                          print(f"Device {model} is hardcoded - ARB will be displayed as '?'")
-                      else:
-                          print("is_hardcoded=false")
-                  else:
-                      print(f"Model '{model}' not found in database. Available models: {list(database.keys())[:10]}")
-                      print("is_hardcoded=false")
-              except Exception as e:
-                  print(f"Error checking hardcoded status: {e}")
-                  print("is_hardcoded=false")
-          else:
-              print("No model extracted from metadata, is_hardcoded=false")
-          
-          # Write output to GitHub Actions output file
-          with open(os.environ.get('GITHUB_OUTPUT', '/dev/null'), 'a') as f:
-              f.write(f"is_hardcoded={str(is_hardcoded).lower()}\n")
-          
-          EOF
+            python3 check_hardcode.py result.json >> "$GITHUB_OUTPUT" || echo "is_hardcoded=false" >> "$GITHUB_OUTPUT"
           else
-              echo "is_hardcoded=false"
+            echo "is_hardcoded=false" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Generate Final Report
@@ -270,14 +213,25 @@ jobs:
                   meta = res.get('ota_metadata', {})
                   is_img_check = not meta
                   
-                  # Check if device is hardcoded
+                  # Undetectable ARB is only the manual hardcode flag.
+                  # A parser miss (arb -1 / arb_detected=false) stays Safe
+                  # and must not claim an ARB index was detected.
+                  arb_detected = res.get('arb_detected')
+                  arb_text = str(arb).strip()
+                  unknown_arb = (
+                      arb_detected is False
+                      or arb_text.lower() in ('', '-1', '?', 'unknown', 'none', 'error', 'n/a')
+                  )
                   is_hardcoded = os.environ.get('IS_HARDCODED', 'false') == 'true'
                   if is_hardcoded:
                       arb_display = "?"
                       status = '? ⚠️ **Undetectable ARB**'
+                  elif unknown_arb:
+                      arb_display = "?"
+                      status = '✅ **Safe to flash/roll back**'
                   else:
                       arb_display = arb
-                      status = '✅ **Safe to flash/roll back**' if arb == '0' else '⚠️ **Anti-Rollback Active!**'
+                      status = '✅ **Safe to flash/roll back**' if arb_text == '0' else '⚠️ **Anti-Rollback Active!**'
                   
                   # Get user handle or default for manual
                   user = os.environ.get('ISSUE_USER')

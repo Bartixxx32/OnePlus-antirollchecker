@@ -176,56 +176,10 @@ jobs:
         if: always()
         id: check_hardcode
         run: |
-          is_hardcoded=false
-          
           if [ -f result.json ]; then
-              python3 << 'EOF'
-          import json
-          import os
-          
-          is_hardcoded = False
-          
-          try:
-              # Load result.json
-              with open('result.json', 'r') as f:
-                  result = json.load(f)
-              
-              # Extract model from metadata - use product_name for database lookup
-              meta = result.get('ota_metadata', {})
-              model = meta.get('product_name', '')
-              if not model:
-                  # Fallback to pre-device if product_name not available
-                  model = meta.get('pre-device', '')
-              
-              if model:
-                  # Fetch database.json from GitHub Pages
-                  import urllib.request
-                  try:
-                      # Create request with User-Agent to avoid 403
-                      req = urllib.request.Request(
-                          'https://oparb.pages.dev/database.json',
-                          headers={'User-Agent': 'Mozilla/5.0 (compatible; OnePlus-ARB-Checker/1.0)'}
-                      )
-                      with urllib.request.urlopen(req, timeout=10) as response:
-                          database = json.loads(response.read().decode())
-                      
-                      # Check if model exists and is hardcoded
-                      if model in database:
-                          versions = database[model].get('versions', {})
-                          # Check current versions for is_hardcoded flag
-                          is_hardcoded = any(v.get('is_hardcoded', False) for v in versions.values())
-                  except Exception as e:
-                      print(f"Error checking hardcoded status: {e}")
-          except json.JSONDecodeError:
-              print("result.json is empty or invalid, skipping hardcoded check")
-          except Exception as e:
-              print(f"Unexpected error: {e}")
-          
-          # Write output to GitHub Actions output file
-          with open(os.environ.get('GITHUB_OUTPUT', '/dev/null'), 'a') as f:
-              f.write(f"is_hardcoded={str(is_hardcoded).lower()}\n")
-          
-          EOF
+            python3 check_hardcode.py result.json >> "$GITHUB_OUTPUT" || echo "is_hardcoded=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "is_hardcoded=false" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Send Telegram Reply
