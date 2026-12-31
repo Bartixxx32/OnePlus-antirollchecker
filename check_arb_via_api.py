@@ -522,6 +522,9 @@ def main():
     if not result or not str(result.get("ota_version") or "").strip():
         logger.error("ARB result has no verified OTA build seed")
         return 1
+    if not result.get("arb_detected", True):
+        logger.error("ARB could not be read from this package")
+        return 1
 
     result.update({
         "device_short": args.device_short,
