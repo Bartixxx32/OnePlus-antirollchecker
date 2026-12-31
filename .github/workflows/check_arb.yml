@@ -244,6 +244,7 @@ jobs:
             fi
             if [[ "${{ matrix.variant }}" == "CN" ]]; then
               echo "API ARB check failed after $attempt attempt(s); CN uses API range checks only, no full firmware download fallback"
+              exit 1
             else
               echo "API ARB check failed, falling back to full download"
               touch skip_check.txt
@@ -304,13 +305,13 @@ jobs:
 
           if [ $SUCCESS -eq 0 ]; then
             echo "aria2c download failed after $MAX_RETRIES attempts."
-            exit 0
+            exit 1
           fi
 
           if [[ "$(xxd -l 2 -p firmware.zip)" != "504b" ]]; then
             echo "Downloaded file is not a valid ZIP (magic: $(xxd -l 4 -p firmware.zip))"
             rm -f firmware.zip
-            exit 0
+            exit 1
           fi
 
           echo "Downloaded full firmware. Checking ARB across all 8 signed partitions..."
@@ -326,24 +327,9 @@ jobs:
             --md5 "$MD5" \
             --url "$URL" \
             --json > result.json; then
-            # Local check could not verify every present signed partition:
-            # record arb_detected=false / arb=-1 (no index parsed). Display
-            # treats non-hardcoded parse failures as Safe; Undetectable ARB
-            # is only set manually via hardcode_rules. Never fail the matrix.
-            echo "Local ARB check unverifiable, recording no parsed ARB index"
-            VERSION="$VERSION" MD5="$MD5" OTA_VERSION="$OTA_VERSION" URL="$URL" python3 - <<'PYEOF'
-          import json, os
-          json.dump({
-              "arb_index": "-1", "arb_detected": False,
-              "major": "-1", "minor": "-1", "partition": None,
-              "partitions": {}, "package_type": "full",
-              "version": os.environ.get("VERSION") or None,
-              "md5": os.environ.get("MD5") or None,
-              "ota_version": os.environ.get("OTA_VERSION") or None,
-              "ota_metadata": {"url": os.environ.get("URL"),
-                               "ota_version": os.environ.get("OTA_VERSION") or None},
-          }, open("result.json", "w"))
-          PYEOF
+            echo "::error::Local ARB check unverifiable, failing the job"
+            rm -f result.json
+            exit 1
           fi
 
           rm -f skip_check.txt
@@ -445,6 +431,7 @@ jobs:
 
   update-readme:
     needs: check-variant
+    if: ${{ !cancelled() && needs.check-variant.result != 'skipped' }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repo

@@ -210,24 +210,9 @@ jobs:
             --md5 "${{ steps.get_details.outputs.md5 }}" \
             --url "${{ steps.get_details.outputs.url }}" \
             --json > result.json; then
-            # Local check could not verify every present signed partition:
-            # record arb_detected=false / arb=-1 (no parsed index). Display
-            # treats non-hardcoded parse failures as Safe; Undetectable ARB
-            # is only set manually via hardcode_rules.
-            echo "Local ARB check unverifiable, recording no parsed ARB index"
-            VERSION="${{ steps.get_details.outputs.version }}" MD5="${{ steps.get_details.outputs.md5 }}" OTA_VERSION="${{ steps.get_details.outputs.ota_version }}" URL="${{ steps.get_details.outputs.url }}" python3 - <<'PYEOF'
-          import json, os
-          json.dump({
-              "arb_index": "-1", "arb_detected": False,
-              "major": "-1", "minor": "-1", "partition": None,
-              "partitions": {}, "package_type": "full",
-              "version": os.environ.get("VERSION") or None,
-              "md5": os.environ.get("MD5") or None,
-              "ota_version": os.environ.get("OTA_VERSION") or None,
-              "ota_metadata": {"url": os.environ.get("URL"),
-                               "ota_version": os.environ.get("OTA_VERSION") or None},
-          }, open("result.json", "w"))
-          PYEOF
+            echo "::error::Local ARB check unverifiable, failing the job"
+            rm -f result.json
+            exit 1
           fi
 
       - name: Check ARB via HTTP Range (OU)
