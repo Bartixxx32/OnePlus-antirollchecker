@@ -36,6 +36,15 @@
       "device": "all",
       "display": "notification",
       "icon": "fireworks"
+    },
+    {
+      "id": "alert_20261231_222955",
+      "type": "info",
+      "title": "🎄 Happy New Year!",
+      "message": "Merry Christmas and a Happy New Year to all ARB Checker users! Thanks for using the app — may your bootloaders stay unlocked and your ARB stay at 0 in 2027. 🎆",
+      "device": "all",
+      "display": "notification",
+      "icon": "fireworks"
     }
   ]
 }
