@@ -20,11 +20,12 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-13",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-31",
       "status": "archived",
       "package_type": "full",
       "md5": "2ce5267bfbc2e407ec46fdab090111e9",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "CPH2645_11.H.31_3310_202610211519"
     },
     {
       "version": "CPH2645_15.0.0.840(EX01)",
