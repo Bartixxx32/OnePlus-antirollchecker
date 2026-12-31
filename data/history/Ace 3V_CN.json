@@ -1,18 +1,6 @@
 {
   "history": [
     {
-      "version": "PJF110_16.0.5.1301(CN01)",
-      "arb": 0,
-      "major": 3,
-      "minor": 0,
-      "first_seen": "2026-10-23",
-      "last_checked": "2026-12-29",
-      "status": "current",
-      "md5": "ed5ace3cdc7b71351599c542ce077099",
-      "package_type": "full",
-      "ota_version": "PJF110_11.F.16_2160_202610141722"
-    },
-    {
       "version": "PJF110_17.0.1.200(CN01)",
       "arb": 0,
       "major": 3,
@@ -24,6 +12,18 @@
       "package_type": "full",
       "md5": "aaab87845db757fe0b4c2cc7fd72cd73",
       "ota_version": "PJF110_11.F.08_3080_202611252044"
+    },
+    {
+      "version": "PJF110_16.0.5.1301(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "first_seen": "2026-10-23",
+      "last_checked": "2026-12-29",
+      "status": "current",
+      "md5": "ed5ace3cdc7b71351599c542ce077099",
+      "package_type": "full",
+      "ota_version": "PJF110_11.F.16_2160_202610141722"
     },
     {
       "version": "PJF110_16.0.5.1001(CN01)",
@@ -75,10 +75,11 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-04-20",
+      "last_checked": "2026-12-31",
       "status": "archived",
       "md5": "a1331494ba071363e8b2fba9138258e1",
-      "ota_version": "PJF110_11.A.47_0470_202410131502"
+      "ota_version": "PJF110_11.A.47_0470_202410131502",
+      "package_type": "full"
     }
   ],
   "device": "OnePlus Ace 3V",

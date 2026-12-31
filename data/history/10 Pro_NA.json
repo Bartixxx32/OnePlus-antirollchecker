@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "version": "NE2215_15.0.0.1302(EX01)",
-      "arb": 0,
-      "major": 2,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-11-09",
-      "last_checked": "2026-12-31",
-      "status": "current",
-      "package_type": "incremental",
-      "md5": "d6c7913b2ae5dc9e4d7d9d619c0d5217",
-      "ota_version": "NE2215_11.H.88_3880_202511060041"
-    },
-    {
       "version": "NE2215_15.0.0.401(EX01)",
       "arb": 0,
       "major": 2,
@@ -25,6 +12,19 @@
       "package_type": "full",
       "md5": "203d379328732fae89f3134e3b808304",
       "ota_version": "NE2215_11.H.82_3820_202501070153"
+    },
+    {
+      "version": "NE2215_15.0.0.1302(EX01)",
+      "arb": 0,
+      "major": 2,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-11-09",
+      "last_checked": "2026-12-31",
+      "status": "current",
+      "package_type": "incremental",
+      "md5": "d6c7913b2ae5dc9e4d7d9d619c0d5217",
+      "ota_version": "NE2215_11.H.88_3880_202511060041"
     }
   ],
   "device": "OnePlus 10 Pro",

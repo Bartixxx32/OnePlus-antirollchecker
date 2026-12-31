@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "version": "NE2210_16.0.3.530(CN01)",
-      "arb": 0,
-      "major": 2,
-      "minor": 0,
-      "first_seen": "2026-06-16",
-      "last_checked": "2026-12-31",
-      "status": "current",
-      "md5": "53e8751e9ce8ad0f1a1fafa289ee53ac",
-      "ota_version": "NE2210_11.J.94_4940_202606031902",
-      "package_type": "full",
-      "arb_detected": true
-    },
-    {
       "version": "NE2210_13.1.0.196(CN01)",
       "arb": 0,
       "major": 2,
@@ -53,6 +40,19 @@
       "ota_version": "NE2210_11.A.19_0190_202210202243"
     },
     {
+      "version": "NE2210_16.0.3.530(CN01)",
+      "arb": 0,
+      "major": 2,
+      "minor": 0,
+      "first_seen": "2026-06-16",
+      "last_checked": "2026-12-31",
+      "status": "current",
+      "md5": "53e8751e9ce8ad0f1a1fafa289ee53ac",
+      "ota_version": "NE2210_11.J.94_4940_202606031902",
+      "package_type": "full",
+      "arb_detected": true
+    },
+    {
       "version": "NE2210_16.0.3.520(CN01)",
       "arb": 0,
       "major": 2,
@@ -70,10 +70,11 @@
       "major": 2,
       "minor": 0,
       "first_seen": "2026-02-13",
-      "last_checked": "2026-03-18",
+      "last_checked": "2026-12-31",
       "status": "archived",
       "md5": "58d3a22b4a1e05194d5ce7374fe58282",
-      "ota_version": "NE2210_11.F.80_2800_202412131718"
+      "ota_version": "NE2210_11.F.80_2800_202412131718",
+      "package_type": "full"
     },
     {
       "version": "NE2210_14.0.0.300(CN01)",

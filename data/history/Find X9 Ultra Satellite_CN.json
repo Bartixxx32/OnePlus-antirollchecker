@@ -33,11 +33,11 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-29",
-      "last_checked": "2026-12-29",
+      "last_checked": "2026-12-31",
       "status": "archived",
       "package_type": "full",
-      "md5": "253c41ac4d02bdebc3d1270c2b2a2667",
-      "ota_version": "PMA120_11.C.21_1210_202611040031"
+      "md5": "354435acdb140b6026aa4ce5e1acdbf0",
+      "ota_version": "PMA120_11.C.20_1200_202610051631"
     },
     {
       "version": "PMA120_17.0.0.105(CN01)",

@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "version": "PLZ110_17.0.2.301(CN01)",
-      "arb": 0,
-      "major": 3,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-12-10",
-      "last_checked": "2026-12-31",
-      "status": "current",
-      "package_type": "full",
-      "md5": "27c8854e1a265a74ac94b1d735328900",
-      "ota_version": "PLZ110_11.C.25_1250_202612042338"
-    },
-    {
       "version": "PLZ110_17.0.1.200(CN01)",
       "arb": 0,
       "major": 3,
@@ -25,6 +12,19 @@
       "package_type": "full",
       "md5": "9c879889fc0cabba20982922b528c0e2",
       "ota_version": "PLZ110_11.C.18_1180_202611040742"
+    },
+    {
+      "version": "PLZ110_17.0.2.301(CN01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-31",
+      "status": "current",
+      "package_type": "full",
+      "md5": "27c8854e1a265a74ac94b1d735328900",
+      "ota_version": "PLZ110_11.C.25_1250_202612042338"
     },
     {
       "version": "PLZ110_17.0.0.107(CN01)",
@@ -54,7 +54,7 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-08-08",
-      "last_checked": "2026-12-29",
+      "last_checked": "2026-12-31",
       "status": "archived",
       "md5": "c613b61ceaf628f331eefc5856f3d88f",
       "ota_version": "PLZ110_11.A.37_0370_202607300001",

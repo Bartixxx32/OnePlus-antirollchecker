@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "version": "NE2213_16.0.3.530(EX01)",
-      "arb": 0,
-      "major": 2,
-      "minor": 0,
-      "first_seen": "2026-07-04",
-      "last_checked": "2026-12-31",
-      "status": "current",
-      "md5": "99740e725992488be490b2686c0bddc6",
-      "package_type": "full",
-      "ota_version": "NE2213_11.J.94_4940_202606122010",
-      "arb_detected": true
-    },
-    {
       "version": "NE2213_11_C.26",
       "arb": 0,
       "major": 2,
@@ -32,7 +19,7 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-29",
-      "last_checked": "2026-12-29",
+      "last_checked": "2026-12-31",
       "status": "archived",
       "package_type": "full",
       "ota_version": "NE2213_11.A.17_0170_202209131500"
@@ -48,6 +35,19 @@
       "md5": "d8750ca653d212843cb40c8292e1eb70",
       "package_type": "full",
       "seed_status": "not_found"
+    },
+    {
+      "version": "NE2213_16.0.3.530(EX01)",
+      "arb": 0,
+      "major": 2,
+      "minor": 0,
+      "first_seen": "2026-07-04",
+      "last_checked": "2026-12-31",
+      "status": "current",
+      "md5": "99740e725992488be490b2686c0bddc6",
+      "package_type": "full",
+      "ota_version": "NE2213_11.J.94_4940_202606122010",
+      "arb_detected": true
     },
     {
       "version": "NE2213_16.0.3.520(EX01)",

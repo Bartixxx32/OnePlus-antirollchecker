@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "version": "CPH2417_15.0.0.1603(EX01)",
-      "arb": 0,
-      "major": 2,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-11-09",
-      "last_checked": "2026-12-31",
-      "status": "current",
-      "package_type": "incremental",
-      "md5": "edfa7fa9d888399b2149617dbdcb9e70",
-      "ota_version": "CPH2417_11.H.83_3830_202601271336"
-    },
-    {
       "version": "CPH2417_13.1.0.587(EX01)",
       "arb": 0,
       "major": 2,
@@ -25,6 +12,19 @@
       "package_type": "full",
       "md5": "c0fe595ca50e4db92c009f49273c5c9a",
       "ota_version": "CPH2417_11.C.46_1460_202310091501"
+    },
+    {
+      "version": "CPH2417_15.0.0.1603(EX01)",
+      "arb": 0,
+      "major": 2,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-11-09",
+      "last_checked": "2026-12-31",
+      "status": "current",
+      "package_type": "incremental",
+      "md5": "edfa7fa9d888399b2149617dbdcb9e70",
+      "ota_version": "CPH2417_11.H.83_3830_202601271336"
     }
   ],
   "device": "OnePlus 10T",

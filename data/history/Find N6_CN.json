@@ -59,11 +59,11 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-29",
-      "last_checked": "2026-12-29",
+      "last_checked": "2026-12-31",
       "status": "archived",
       "package_type": "full",
-      "md5": "06d4c15bf656b0a31b115365eb02ab16",
-      "ota_version": "PLP120_11.C.41_1410_202610051652"
+      "md5": "33ba71c280c17f97bef82e75e6df9d18",
+      "ota_version": "PLP110_11.A.40_0400_202607292358"
     }
   ],
   "device": "Oppo Find N6",

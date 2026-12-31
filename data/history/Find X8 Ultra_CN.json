@@ -190,10 +190,10 @@
       "major": 3,
       "minor": 0,
       "first_seen": "2026-11-08",
-      "last_checked": "2026-12-29",
+      "last_checked": "2026-12-31",
       "status": "archived",
-      "md5": "1c2187afca7c8df58488aacffe8c6ee4",
-      "ota_version": "PKU110_11.F.27_2270_202610072351",
+      "md5": "313ec4efe613405542a0f7ea407bd7c5",
+      "ota_version": "PKJ110_11.C.72_1720_202607071040",
       "package_type": "full"
     },
     {
