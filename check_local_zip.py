@@ -38,6 +38,39 @@ class LocalArbError(RuntimeError):
     """Fail-closed local ARB verification error."""
 
 
+_SEED_RE = re.compile(r"^(.+_11\.)[A-Z](\..+)$")
+
+
+_LEGACY_SEED_RE = re.compile(
+    r"^(.+?(?:Oxygen|Hydrogen))_(\d+)\.[A-Z]\.(\d+)_([A-Z]{2,3})_"
+    r"(\d+)_(\d{10}|\d{12})$")
+_MODERN_SEED_RE = re.compile(r"^(.+)_11\.[A-Z]\.(\d+)_(\d+)_(\d{12})$")
+
+
+def _parse_seed(seed):
+    """(kind, prefix, minor, build, timestamp12) or None.
+
+    Modern: GM1905_11.H.41_4410_202303231755
+    Legacy: OnePlus7Oxygen_14.P.41_GLO_4410_2303231755
+    (legacy timestamp is YYMMDDHHMM, normalized to 20YYMMDDHHMM).
+    """
+    m = _LEGACY_SEED_RE.match(seed)
+    if m:
+        prefix, _major, minor, region, build, ts = m.groups()
+        if len(ts) == 10:
+            ts = "20" + ts
+        return ("legacy", f"{prefix}_{region}", minor, build, ts)
+    m = _MODERN_SEED_RE.match(seed)
+    if m:
+        model, minor, build, ts = m.groups()
+        return ("modern", model, minor, build, ts)
+    return None
+
+
+def is_legacy_seed(seed):
+    return bool(_LEGACY_SEED_RE.match(str(seed or "").strip()))
+
+
 def seeds_equivalent(a, b):
     """True when two OTA seeds name the same build.
 
@@ -45,9 +78,16 @@ def seeds_equivalent(a, b):
     Springer lists Find X9 Ultra 17.0.0.101 as CPH2841_11.A.10_1100_
     202610181148 while the package metadata (same MD5) carries
     CPH2841_11.C.10_1100_202610181148. Model, build and timestamp
-    identical with only the letter differing is the same build;
-    anything else (foreign model/build/timestamp) is not. The MD5
-    check stays exact wherever an MD5 is requested.
+    identical with only the letter differing is the same build.
+
+    Legacy Oxygen packages carry a pre-11 seed format for the same
+    build: OnePlus 7 GLO is GM1905_11.H.41_4410_202303231755 in
+    Springer but OnePlus7Oxygen_14.P.41_GLO_4410_2303231755 in the
+    package metadata (same MD5). A legacy seed equals a modern one
+    only when minor, build and normalized timestamp all match --
+    that fingerprint plus the exact MD5 check wherever an MD5 is
+    requested is the identity proof; a different build/timestamp
+    (foreign package) is never equivalent.
     """
     a = str(a or "").strip()
     b = str(b or "").strip()
@@ -55,9 +95,16 @@ def seeds_equivalent(a, b):
         return False
     if a == b:
         return True
-    ma = re.match(r"^(.+_11\.)[A-Z](\..+)$", a)
-    mb = re.match(r"^(.+_11\.)[A-Z](\..+)$", b)
-    return bool(ma and mb and ma.groups() == mb.groups())
+    ma, mb = _SEED_RE.match(a), _SEED_RE.match(b)
+    if ma and mb and ma.groups() == mb.groups():
+        return True
+    pa, pb = _parse_seed(a), _parse_seed(b)
+    if not pa or not pb or pa[2:] != pb[2:]:
+        return False
+    # Same minor/build/timestamp. Cross-format (legacy vs modern)
+    # cannot compare the model prefix, so the fingerprint decides;
+    # same-format seeds must also share the prefix/model.
+    return pa[0] != pb[0] or pa[1] == pb[1]
 
 
 def model_of(value):
@@ -92,7 +139,13 @@ def validate_metadata(metadata, version=None, expected_ota=None):
         raise LocalArbError(
             f"Package identity mismatch: seed {seed} != {expected_ota}")
     version_name = str((metadata or {}).get("version_name") or "").strip()
-    if version:
+    # Legacy Oxygen seed (OnePlus7Oxygen_14.P.41_GLO_...) fingerprint-
+    # matching the expected modern seed is the identity proof; its
+    # prefix is not a model, so model/version_name checks do not apply.
+    legacy_alias = bool(
+        expected_ota and seeds_equivalent(seed, expected_ota)
+        and is_legacy_seed(seed) != is_legacy_seed(expected_ota))
+    if version and not legacy_alias:
         version = str(version).strip()
         if version_name and version_name != version:
             raise LocalArbError(

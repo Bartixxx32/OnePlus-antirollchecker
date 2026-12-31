@@ -511,3 +511,25 @@ def test_main_deterministic_fallback_failure_is_not_transient(monkeypatch):
 
     rc, calls = _run_main(monkeypatch, v2, fallback)
     assert rc == 1 and len(calls) == 1
+
+
+def test_seeds_equivalent_legacy_oxygen_alias():
+    # OnePlus 7 GLO: Springer modern seed vs legacy Oxygen seed in
+    # package metadata, same MD5/minor/build/timestamp (YYMMDDHHMM).
+    modern = "GM1905_11.H.41_4410_202303231755"
+    legacy = "OnePlus7Oxygen_14.P.41_GLO_4410_2303231755"
+    assert mod._seeds_equivalent(legacy, modern)
+    assert mod._seeds_equivalent(modern, legacy)
+    assert not mod._seeds_equivalent(
+        "OnePlus7Oxygen_14.P.41_GLO_4411_2303231755", modern)
+    assert not mod._seeds_equivalent(
+        "OnePlus7Oxygen_14.P.41_GLO_4410_2303231756", modern)
+
+
+def test_v2_accepts_legacy_oxygen_seed_alias():
+    session = FakeSession([v2_ok(
+        ota_version="OnePlus7Oxygen_14.P.41_GLO_4410_2303231755")])
+    result = mod.check_arb_via_v2(
+        "7", "GLO", "GM1905_11_H.41", md5=MD5,
+        ota_version="GM1905_11.H.41_4410_202303231755", session=session)
+    assert result["ota_version"].startswith("OnePlus7Oxygen")

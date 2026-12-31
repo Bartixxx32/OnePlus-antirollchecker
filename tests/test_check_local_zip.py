@@ -203,3 +203,20 @@ def test_expected_ota_channel_letter_alias_accepted():
         version="CPH2841_17.0.0.101(EX01)",
         expected_ota="CPH2841_11.A.10_1100_202610181148")
     assert seed == "CPH2841_11.C.10_1100_202610181148"
+
+
+def test_validate_metadata_legacy_oxygen_seed_alias():
+    # OnePlus 7 GLO full-download fallback: package metadata carries
+    # the legacy Oxygen seed, Springer the modern one, same build.
+    metadata = {
+        "ota_version": "OnePlus7Oxygen_14.P.41_GLO_4410_2303231755",
+        "version_name": "GM1905_11_H.41",
+    }
+    seed = mod.validate_metadata(
+        metadata, version="GM1905_11_H.41",
+        expected_ota="GM1905_11.H.41_4410_202303231755")
+    assert seed.startswith("OnePlus7Oxygen")
+    with pytest.raises(mod.LocalArbError, match="identity mismatch"):
+        mod.validate_metadata(
+            metadata, version="GM1905_11_H.41",
+            expected_ota="GM1905_11.H.40_4400_202302010000")
