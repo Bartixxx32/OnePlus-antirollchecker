@@ -17,7 +17,7 @@ import zlib
 
 import requests
 
-from arb_parser import parse_elf64_arb
+from arb_parser import parse_elf64_arb, xbl_only
 from ota_proto import update_metadata_pb2
 from package_type import classify_package
 
@@ -398,6 +398,9 @@ def check_arb(download_url):
 
     results = {}
     for name in PARTITION_CANDIDATES:
+        if name != "xbl_config" and xbl_only(
+                package["metadata"].get("ota_version")):
+            continue
         partition = partitions.get(name)
         if partition is None:
             continue

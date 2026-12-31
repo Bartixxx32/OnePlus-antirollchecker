@@ -92,12 +92,11 @@ def test_known_unparseable_abl_and_xbl_config_skipped(tmp_path, monkeypatch):
     assert result["partitions"] == {"tz": 1}
 
 
-def test_tz_present_unparseable_is_skipped(tmp_path, monkeypatch):
-    result, _ = run_analyze(
+def test_tz_present_unparseable_fails_closed(tmp_path, monkeypatch):
+    with pytest.raises(mod.LocalArbError):
+        run_analyze(
         tmp_path, monkeypatch, ["xbl_config", "tz"],
-        {"xbl_config": b"xbl0", "tz": b"junk"})
-    assert result["arb_index"] == "0"
-    assert result["partitions"] == {"xbl_config": 0}
+            {"xbl_config": b"xbl0", "tz": b"junk"})
 
 
 def test_other_present_unparseable_is_skipped(tmp_path, monkeypatch):
@@ -108,16 +107,15 @@ def test_other_present_unparseable_is_skipped(tmp_path, monkeypatch):
     assert result["partitions"] == {"xbl_config": 0}
 
 
-def test_extraction_failure_is_skipped(tmp_path, monkeypatch):
-    result, _ = run_analyze(
+def test_extraction_failure_fails_closed(tmp_path, monkeypatch):
+    with pytest.raises(mod.LocalArbError):
+        run_analyze(
         tmp_path, monkeypatch, ["xbl_config", "tz"],
-        {"xbl_config": b"xbl0", "tz": b"tz1"}, fail=["tz"])
-    assert result["arb_index"] == "0"
-    assert result["partitions"] == {"xbl_config": 0}
+            {"xbl_config": b"xbl0", "tz": b"tz1"}, fail=["tz"])
 
 
 def test_all_extractions_failing_fails_closed(tmp_path, monkeypatch):
-    with pytest.raises(mod.LocalArbError, match="any candidate"):
+    with pytest.raises(mod.LocalArbError, match="Could not extract"):
         run_analyze(tmp_path, monkeypatch, ["xbl_config", "tz"],
                     {"xbl_config": b"xbl0", "tz": b"tz1"},
                     fail=["xbl_config", "tz"])
@@ -220,3 +218,9 @@ def test_validate_metadata_legacy_oxygen_seed_alias():
         mod.validate_metadata(
             metadata, version="GM1905_11_H.41",
             expected_ota="GM1905_11.H.40_4400_202302010000")
+
+
+def test_dead_models_check_xbl_config_only():
+    from arb_parser import xbl_only
+    assert xbl_only("KB2005_14.0.0.603(EX01)")
+    assert not xbl_only("CPH2747_17.0.2.301(EX01)")

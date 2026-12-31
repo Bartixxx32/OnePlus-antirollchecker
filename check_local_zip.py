@@ -21,7 +21,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-from arb_parser import parse_elf64_arb
+from arb_parser import parse_elf64_arb, xbl_only
 from ota_arb import PARTITION_CANDIDATES
 from package_type import classify_package, manifest_from_zip
 
@@ -238,6 +238,8 @@ def analyze_zip(zip_path, tools_dir, output_dir, version=None,
         raise LocalArbError("payload.bin manifest unavailable")
     names = {partition.partition_name for partition in manifest.partitions}
     present = [name for name in PARTITION_CANDIDATES if name in names]
+    if xbl_only(version or seed):
+        present = [n for n in present if n == "xbl_config"]
     if not present:
         raise LocalArbError("No ARB candidate partitions in payload manifest")
 
@@ -245,14 +247,14 @@ def analyze_zip(zip_path, tools_dir, output_dir, version=None,
     for name in present:
         try:
             image = extract_partition(zip_path, tools_dir, output_dir, name)
-        except Exception as exc:  # noqa: BLE001 - try the other partitions
-            logger.warning(
-                "Could not extract present partition %s: %s; skipping",
-                name, exc)
-            continue
+        except Exception as exc:  # noqa: BLE001 - fail closed
+            raise LocalArbError(
+                f"Could not extract present partition {name}: {exc}") from exc
         parsed = parse_elf64_arb(image.read_bytes())
         if parsed:
             results[name] = parsed
+        elif name == "tz":
+            raise LocalArbError("tz present but ARB unparseable")
         elif name in PARSE_UNSUPPORTED:
             logger.info("Skipping known-unparseable %s", name)
         else:

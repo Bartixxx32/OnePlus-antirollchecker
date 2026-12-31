@@ -22,7 +22,7 @@ import time
 
 import requests
 
-from arb_parser import parse_elf64_arb
+from arb_parser import parse_elf64_arb, xbl_only
 from config import OOS_API_URL, USER_AGENT
 from ota_arb import PARTITION_CANDIDATES as ARB_PARTITION_CANDIDATES
 
@@ -310,6 +310,8 @@ def check_arb_via_api(url, version, md5=None, partition="xbl_config",
     session = session or requests.Session()
     names = _list_partitions(url, md5=md5, session=session, timeout=timeout)
     present = [n for n in ARB_PARTITION_CANDIDATES if n in set(names)]
+    if xbl_only(version):
+        present = [n for n in present if n == "xbl_config"]
     if not present:
         raise ArbValidationError(
             "No ARB candidate partitions found in manifest")

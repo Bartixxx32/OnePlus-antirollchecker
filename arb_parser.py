@@ -140,6 +140,15 @@ def _parse_single_elf64_arb(data: bytes):
     return None
 
 
+# Maintainer decision: dead models (8 / 8 Pro / 8T NA, no more updates)
+# are checked on xbl_config only.
+XBL_ONLY_MODELS = {"IN2015", "IN2025", "KB2005"}
+
+
+def xbl_only(version) -> bool:
+    return str(version or "").split("_", 1)[0].upper() in XBL_ONLY_MODELS
+
+
 def parse_elf64_arb(data: bytes):
     """Extract the max ARB metadata from a partition image.
 
