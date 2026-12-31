@@ -7,10 +7,11 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-24",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "status": "current",
       "package_type": "full",
-      "md5": "1e88978c2edd904925252f1291091fe6"
+      "md5": "1e88978c2edd904925252f1291091fe6",
+      "ota_version": "CPH2581_11.H.15_3150_202612130023"
     },
     {
       "version": "CPH2581_17.0.0.100(EX01)",

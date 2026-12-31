@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "version": "CPH2865_16.0.10.601(EX01)",
+      "arb": 0,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-31",
+      "status": "current",
+      "package_type": "incremental",
+      "md5": "4aa3c9eccf13d46d43a5721ca4780c16",
+      "ota_version": "CPH2865_11.A.42_0420_202609082022"
+    },
+    {
       "version": "CPH2865_16.0.9.400(EX01)",
       "arb": 0,
       "major": 3,
@@ -12,19 +25,6 @@
       "package_type": "full",
       "md5": "f77450dc1e19f7772f28430784865416",
       "ota_version": "CPH2865_11.A.36_0360_202607080013"
-    },
-    {
-      "version": "CPH2865_16.0.10.601(EX01)",
-      "arb": 0,
-      "major": 3,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-12-29",
-      "last_checked": "2026-12-30",
-      "status": "archived",
-      "package_type": "full",
-      "md5": "29c0f18c78cc2c99b5aac737a09be1da",
-      "ota_version": "CPH2865_11.A.42_0420_202609082022"
     },
     {
       "version": "CPH2865_16.0.10.501(EX01)",

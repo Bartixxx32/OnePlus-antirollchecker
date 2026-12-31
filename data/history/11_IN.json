@@ -7,11 +7,11 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-18",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "status": "current",
       "package_type": "full",
       "md5": "cc172536c959f27e858c9a6a3f2c0893",
-      "ota_version": "CPH2447_11.J.11_4110_202612032033"
+      "ota_version": "CPH2447_11.H.11_4110_202612032033"
     },
     {
       "version": "CPH2447_13.1.0.596(EX01)",

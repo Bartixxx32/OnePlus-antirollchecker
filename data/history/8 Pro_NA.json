@@ -1,18 +1,17 @@
 {
   "history": [
     {
-      "version": "IN2025_11_F.67",
-      "arb": 0,
-      "major": 0,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-11-09",
-      "last_checked": "2026-12-30",
+      "version": "IN2025_13.1.0.590(EX01)",
+      "arb": -1,
+      "major": -1,
+      "minor": -1,
+      "arb_detected": false,
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
       "status": "current",
-      "package_type": "full",
-      "md5": "9262c4d8d4591ac891d13bf2e3bc9c04",
-      "seed_status": "not_found",
-      "ota_version": "IN2025_11.F.67_2670_202306141208"
+      "package_type": "incremental",
+      "md5": "b09f406cd9375319e36908e7d43e3c3b",
+      "ota_version": "IN2025_11.F.73_2730_202406112248"
     },
     {
       "version": "IN2025_11_F.73",
@@ -26,6 +25,20 @@
       "package_type": "incremental",
       "md5": "b09f406cd9375319e36908e7d43e3c3b",
       "ota_version": "IN2025_11.F.73_2730_202406112248"
+    },
+    {
+      "version": "IN2025_11_F.67",
+      "arb": 0,
+      "major": 0,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-11-09",
+      "last_checked": "2026-12-30",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "9262c4d8d4591ac891d13bf2e3bc9c04",
+      "seed_status": "not_found",
+      "ota_version": "IN2025_11.F.67_2670_202306141208"
     }
   ],
   "device": "OnePlus 8 Pro",

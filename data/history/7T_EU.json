@@ -6,11 +6,11 @@
       "major": 0,
       "minor": 120,
       "first_seen": "2026-02-04",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "status": "current",
-      "md5": "03f0b0432ad0b1420fecdcbc5de9a6ed",
+      "md5": "99859fc81c76b95480ff917f37002b46",
       "seed_status": "not_found",
-      "package_type": "full",
+      "package_type": "incremental",
       "ota_version": "HD1903_11.F.22_3220_202303231808"
     }
   ],

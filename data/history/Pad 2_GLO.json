@@ -7,10 +7,10 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-30",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "status": "current",
-      "package_type": "full",
-      "md5": "31388efcbd4bad150a64a2e9eb07ceb5",
+      "package_type": "incremental",
+      "md5": "7ab85cf6a02cccdf37901bb244a1d04d",
       "ota_version": "OPD2403_11.H.10_3100_202611231802"
     },
     {

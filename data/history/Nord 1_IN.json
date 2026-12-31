@@ -19,11 +19,12 @@
       "major": 0,
       "minor": 120,
       "first_seen": "2026-09-30",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-31",
       "status": "archived",
       "md5": "f1ddf020e1f2fdf73dc3af5e2c80f4fb",
       "package_type": "full",
-      "seed_status": "not_found"
+      "seed_status": "not_found",
+      "ota_version": "AC2001_11.F.23_2230_202312291504"
     },
     {
       "version": "AC2001_11_F.24",

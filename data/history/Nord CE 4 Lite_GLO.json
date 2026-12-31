@@ -7,10 +7,10 @@
       "minor": 120,
       "arb_detected": true,
       "first_seen": "2026-11-14",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "status": "current",
-      "package_type": "full",
-      "md5": "caa73ec88e1426af2023e93fa258af5c",
+      "package_type": "incremental",
+      "md5": "a34dabeed4a3f06e11304afc0ca8c0cb",
       "seed_status": "not_found",
       "ota_version": "CPH2621_11.F.85_2850_202610312027"
     },

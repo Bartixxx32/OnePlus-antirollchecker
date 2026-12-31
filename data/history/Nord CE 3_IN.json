@@ -7,10 +7,10 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-14",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "status": "current",
-      "package_type": "full",
-      "md5": "06e297bb6243d48c196cb9dfda5752ee",
+      "package_type": "incremental",
+      "md5": "e9b788bc17d5b5286e4aa1bde3c7dfad",
       "ota_version": "CPH2569_11.F.51_2510_202612021750"
     },
     {

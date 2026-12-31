@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "version": "OPD2403_17.0.0.101(EX01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-13",
+      "last_checked": "2026-12-31",
+      "status": "current",
+      "package_type": "full",
+      "md5": "96e8ee88ae3befac4251996d8cf7fa67",
+      "ota_version": "OPD2403_11.F.10_3100_202611231802"
+    },
+    {
       "version": "OPD2403_16.0.5.1302(EX01)",
       "arb": 1,
       "major": 3,
@@ -8,23 +21,10 @@
       "arb_detected": true,
       "first_seen": "2026-11-26",
       "last_checked": "2026-11-26",
-      "status": "current",
+      "status": "archived",
       "package_type": "full",
       "md5": "f5d02ceab982344a728b201550566d9a",
       "ota_version": "OPD2403_11.F.33_2330_202611102228"
-    },
-    {
-      "version": "OPD2403_17.0.0.101(EX01)",
-      "arb": 1,
-      "major": 3,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-12-13",
-      "last_checked": "2026-12-30",
-      "status": "archived",
-      "package_type": "full",
-      "md5": "96e8ee88ae3befac4251996d8cf7fa67",
-      "ota_version": "OPD2403_11.H.10_3100_202611231802"
     },
     {
       "version": "OPD2403_16.0.5.1301(EX01)",
