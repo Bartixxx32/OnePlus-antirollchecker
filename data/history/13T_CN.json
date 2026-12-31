@@ -1,6 +1,19 @@
 {
   "history": [
     {
+      "version": "PKX110_17.0.2.300(CN01)",
+      "arb": 1,
+      "major": 3,
+      "minor": 0,
+      "arb_detected": true,
+      "first_seen": "2026-12-15",
+      "last_checked": "2026-12-31",
+      "status": "current",
+      "package_type": "full",
+      "md5": "fba5f43fc8d5323f6bb1d3a42d867986",
+      "ota_version": "PKX110_11.F.19_2190_202612072358"
+    },
+    {
       "version": "PKX110_15.0.2.601(CN01)",
       "arb": 0,
       "major": 3,
@@ -38,19 +51,6 @@
       "package_type": "full",
       "md5": "ab462b2c3e44b5b880b314f112656429",
       "ota_version": "PKX110_11.A.50_0500_202507291332"
-    },
-    {
-      "version": "PKX110_17.0.2.300(CN01)",
-      "arb": 1,
-      "major": 3,
-      "minor": 0,
-      "arb_detected": true,
-      "first_seen": "2026-12-15",
-      "last_checked": "2026-12-31",
-      "status": "current",
-      "package_type": "full",
-      "md5": "fba5f43fc8d5323f6bb1d3a42d867986",
-      "ota_version": "PKX110_11.F.19_2190_202612072358"
     },
     {
       "version": "PKX110_17.0.1.201(CN01)",

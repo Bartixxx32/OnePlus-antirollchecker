@@ -9,7 +9,7 @@
       "last_checked": "2026-12-31",
       "status": "current",
       "md5": "87a2d003e867c131ff0d0b5829f9d91a",
-      "package_type": "full",
+      "package_type": "incremental",
       "seed_status": "not_found",
       "ota_version": "HD1905_11.F.22_3220_202303231811"
     }

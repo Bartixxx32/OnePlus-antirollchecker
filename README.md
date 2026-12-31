@@ -16,7 +16,7 @@ A huge thank you to everyone who starred this repository! Your support, feedback
 
 Automated ARB (Anti-Rollback) index tracker for OnePlus devices. This repository monitors firmware updates and tracks ARB changes over time.
 
-> **Undetectable ARB** is a manual flag set from confirmed downgrade-brick reports (hardcoded protection), shown with a `?` ARB value. When the script cannot parse an ARB record automatically, the package is left as **Safe** with a `?` value.
+> **Undetectable ARB** is a manual flag set from confirmed downgrade-brick reports (hardcoded protection), shown with a `?` ARB value. When the script cannot parse an ARB record automatically, the package is shown as **Unknown** with a `?` value.
 
 **🌐 ARB Info Website:** [https://oparb.pages.dev/](https://oparb.pages.dev/)
 
@@ -298,7 +298,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Europe | CPH2653 | CPH2653_17.0.2.300(EX01)<br><details><summary>MD5</summary><code>ead491fac4bbda37ac82e615da2e522f</code></details><br><details><summary>OTA Seed</summary><code>CPH2653_11.H.10_3100_202612081708</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-30 | ❌ Protected |
 | India | CPH2649 | CPH2649_17.0.2.300(EX01)<br><details><summary>MD5</summary><code>47be82faccfaa93c46a403defb1886e3</code></details><br><details><summary>OTA Seed</summary><code>CPH2649_11.H.10_3100_202612081707</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 | North America | CPH2655 | CPH2655_17.0.1.203(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>a96b4cf47bfa9e135fab09cbeaf9673a</code></details><br><details><summary>OTA Seed</summary><code>CPH2655_11.H.09_3090_202611241126</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
-| China | PJZ110 | PJZ110_17.0.2.300(CN01)<br><details><summary>MD5</summary><code>4f38212d4878d254bc9fe1cc0fb55db4</code></details><br><details><summary>OTA Seed</summary><code>PJZ110_11.F.11_2110_202612081718</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-30 | ❌ Protected |
+| China | PJZ110 | PJZ110_17.0.2.300(CN01)<br><details><summary>MD5</summary><code>4f38212d4878d254bc9fe1cc0fb55db4</code></details><br><details><summary>OTA Seed</summary><code>PJZ110_11.F.11_2110_202612081718</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
@@ -431,7 +431,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
 | Global | CPH2645 | CPH2645_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>432c55b4412695cd14754bfad2399b98</code></details><br><details><summary>OTA Seed</summary><code>CPH2645_11.H.35_3350_202612080030</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
-| Europe | CPH2645 | CPH2645_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>56ca5964601ae9b8e30ed02dcae7462c</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-30 | ❌ Protected |
+| Europe | CPH2645 | CPH2645_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>56ca5964601ae9b8e30ed02dcae7462c</code></details><br><details><summary>OTA Seed</summary><code>CPH2645_11.H.35_3350_202612080030</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 | India | CPH2691 | CPH2691_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>7bb920129447df62cc86cd1086e88193</code></details><br><details><summary>OTA Seed</summary><code>CPH2691_11.H.35_3350_202612080029</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 | North America | CPH2647 | CPH2647_17.0.0.106(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>013a3c52a66d9fac8da69c35b759bedc</code></details><br><details><summary>OTA Seed</summary><code>CPH2647_11.H.34_3340_202611042036</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 
@@ -643,7 +643,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Global | CPH2581 | CPH2581_17.0.2.300(EX01)<br><details><summary>MD5</summary><code>1e88978c2edd904925252f1291091fe6</code></details><br><details><summary>OTA Seed</summary><code>CPH2581_11.H.15_3150_202612130023</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 | Europe | CPH2581 | CPH2581_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>4376be9dd4f95595b47dcce26a432ce2</code></details><br><details><summary>OTA Seed</summary><code>CPH2581_11.H.11_3110_202610302141</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 | India | CPH2573 | CPH2573_17.0.2.300(EX01)<br><details><summary>MD5</summary><code>81a9de55fc9bc7ff1a3b3fe17fd1cc8f</code></details><br><details><summary>OTA Seed</summary><code>CPH2573_11.H.15_3150_202612130025</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
-| North America | CPH2583 | CPH2583_17.0.0.101(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>746a182958982c795f4d62676270b29a</code></details><br><details><summary>OTA Seed</summary><code>CPH2583_11.H.14_3140_202611271038</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
+| North America | CPH2583 | CPH2583_17.0.0.101(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>f04aa7fa4c0105716f923b266692924a</code></details><br><details><summary>OTA Seed</summary><code>CPH2583_11.H.14_3140_202611271038</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 | China | PJD110 | PJD110_17.0.2.300(CN01)<br><details><summary>MD5</summary><code>8664c3551edf633ec0560ff72fbb26e4</code></details><br><details><summary>OTA Seed</summary><code>PJD110_11.H.15_3150_202612130024</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 
 <details>
@@ -690,7 +690,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| CPH2573_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>ebd7b67af83b58bb785870896c1b2036</code></details><br><details><summary>OTA Seed</summary><code>CPH2573_11.F.11_3110_202610302140</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
+| CPH2573_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>ebd7b67af83b58bb785870896c1b2036</code></details><br><details><summary>OTA Seed</summary><code>CPH2573_11.H.11_3110_202610302140</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 | CPH2573_16.0.10.601(EX01)<br><details><summary>MD5</summary><code>fbcae7dce301894b58311b1382ee70d4</code></details><br><details><summary>OTA Seed</summary><code>CPH2573_11.F.58_2580_202610081610</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 | CPH2573_16.0.10.501(EX01)<br><details><summary>MD5</summary><code>70f517062350e61dbc1d4a843f568056</code></details><br><details><summary>OTA Seed</summary><code>CPH2573_11.F.57_2570_202608111406</code></details> | 1 | Major: 3, Minor: 0 | 2026-09-09 | ❌ Protected |
 | CPH2573_16.0.9.400(EX01)<br><details><summary>MD5</summary><code>17af17165e4d01ab2293d56725775ac2</code></details><br><details><summary>OTA Seed</summary><code>CPH2573_11.F.56_2560_202607110203</code></details> | 1 | Major: 3, Minor: 0 | 2026-08-24 | ❌ Protected |
@@ -756,7 +756,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Global | CPH2609 | CPH2609_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>0f806a60891223c1e25e2eedd35a2d09</code></details><br><details><summary>OTA Seed</summary><code>CPH2609_11.F.34_2340_202611060039</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-31 | ✅ Safe |
+| Global | CPH2609 | CPH2609_16.0.5.1302(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>759996a58f044bc0f6f687a3033121ea</code></details><br><details><summary>OTA Seed</summary><code>CPH2609_11.F.34_2340_202611060039</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Europe | CPH2609 | CPH2609_16.0.5.1302(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>a9783e958404ef4b56a12ccc8e658002</code></details><br><details><summary>OTA Seed</summary><code>CPH2609_11.F.34_2340_202611060039</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-31 | ✅ Safe |
 | India | CPH2585 | CPH2585_17.0.1.200(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>a08d9f236bc25a420e9b26290390a098</code></details><br><details><summary>OTA Seed</summary><code>CPH2585_11.H.21_3210_202611231134</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-31 | ✅ Safe |
 | North America | CPH2611 | CPH2611_16.0.5.1302(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>12851da78eadc2a9efb874af80b8abb3</code></details><br><details><summary>OTA Seed</summary><code>CPH2611_11.F.34_2340_202611060038</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-31 | ✅ Safe |
@@ -834,7 +834,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 |:---|:---|:---|:---|:---|:---|:---|
 | Global | CPH2449 | CPH2449_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>14d71951cc6f8db3618106e3da5ebc54</code></details><br><details><summary>OTA Seed</summary><code>CPH2449_11.J.11_4110_202612032034</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Europe | CPH2449 | CPH2449_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>f560b16e973c85ba0877bbd76234e6ce</code></details><br><details><summary>OTA Seed</summary><code>CPH2449_11.J.11_4110_202612032034</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-31 | ✅ Safe |
-| India | CPH2447 | CPH2447_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>cc172536c959f27e858c9a6a3f2c0893</code></details><br><details><summary>OTA Seed</summary><code>CPH2447_11.H.11_4110_202612032033</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-31 | ✅ Safe |
+| India | CPH2447 | CPH2447_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>cc172536c959f27e858c9a6a3f2c0893</code></details><br><details><summary>OTA Seed</summary><code>CPH2447_11.J.11_4110_202612032033</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-31 | ✅ Safe |
 | North America | CPH2451 | CPH2451_16.0.5.1302(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>fbe512155399ea642b2cfc3b84b46c0e</code></details><br><details><summary>OTA Seed</summary><code>CPH2451_11.H.17_3170_202611170007</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-31 | ✅ Safe |
 
 <details>
@@ -862,7 +862,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| CPH2449_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>860d61d87b234ce72246ca7be7bf22f8</code></details><br><details><summary>OTA Seed</summary><code>CPH2449_11.H.17_3170_202611170008</code></details> | 0 | Major: 2, Minor: 0 | 2026-12-29 | ✅ Safe |
+| CPH2449_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>860d61d87b234ce72246ca7be7bf22f8</code></details><br><details><summary>OTA Seed</summary><code>CPH2449_11.H.17_3170_202611170008</code></details> | 0 | Major: 2, Minor: 0 | 2026-12-31 | ✅ Safe |
 | CPH2449_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>773328d0982fd4576d00caf0efe17b40</code></details><br><details><summary>OTA Seed</summary><code>CPH2449_11.H.16_3160_202609101959</code></details> | 0 | Major: 2, Minor: 0 | 2026-10-28 | ✅ Safe |
 | CPH2449_16.0.5.1002(EX01)<br><details><summary>MD5</summary><code>15e2d68a9e5324ee838a38b97052a105</code></details><br><details><summary>OTA Seed</summary><code>CPH2449_11.H.15_3150_202607172114</code></details> | 0 | Major: 2, Minor: 0 | 2026-11-08 | ✅ Safe |
 | CPH2449_16.0.5.702(EX01)<br><details><summary>MD5</summary><code>c54333bf7dabad17649dbea39fb56fd6</code></details><br><details><summary>OTA Seed</summary><code>CPH2449_11.H.13_3130_202605081226</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-27 | ✅ Safe |
@@ -1179,7 +1179,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
 | Europe | KB2003 | KB2003_14.0.0.1311(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>69dc34105a36e1807ccf64346dd41f91</code></details><br><details><summary>OTA Seed</summary><code>KB2003_11.H.27_3270_202509301526</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
-| North America | KB2005 | KB2005_14.0.0.603(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>87d85da1c6f67561034d2f712350a774</code></details><br><details><summary>OTA Seed</summary><code>KB2005_11.H.26_3260_202409291636</code></details> | **?** | Major: -1, Minor: -1 | 2026-12-31 | ✅ Safe |
+| North America | KB2005 | KB2005_14.0.0.603(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>87d85da1c6f67561034d2f712350a774</code></details><br><details><summary>OTA Seed</summary><code>KB2005_11.H.26_3260_202409291636</code></details> | **?** | Major: -1, Minor: -1 | 2026-12-31 | ❓ Unknown |
 
 <details>
 <summary>📜 <b>North America History</b> (click to expand)</summary>
@@ -1187,7 +1187,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
 | KB2005_11_F.67<br><details><summary>MD5</summary><code>68134307caa39d9f0f07cbb107619dee</code></details><br><details><summary>OTA Seed</summary><code>KB2005_11.F.67_2670_202306131758</code></details> | 0 | Major: 0, Minor: 120 | 2026-12-30 | ✅ Safe |
-| KB2005_11_H.26 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>87d85da1c6f67561034d2f712350a774</code></details><br><details><summary>OTA Seed</summary><code>KB2005_11.H.26_3260_202409291636</code></details> | ? | Major: 0, Minor: 0 | 2026-12-31 | ✅ Safe |
+| KB2005_11_H.26 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>87d85da1c6f67561034d2f712350a774</code></details><br><details><summary>OTA Seed</summary><code>KB2005_11.H.26_3260_202409291636</code></details> | ? | Major: 0, Minor: 0 | 2026-12-31 | ❓ Unknown |
 
 </details>
 
@@ -1200,7 +1200,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 |:---|:---|:---|:---|:---|:---|:---|
 | Europe | IN2023 | IN2023_13.1.0.591(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>c91ce7dba7fb398f13808cf31852161d</code></details><br><details><summary>OTA Seed</summary><code>IN2023_11.F.74_2740_202510111735</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
 | India | IN2021 | IN2021_13.1.0.590(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>3a43d35413864a078c58e020f378edb1</code></details><br><details><summary>OTA Seed</summary><code>IN2021_11.F.73_2730_202406060047</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
-| North America | IN2025 | IN2025_13.1.0.590(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>b09f406cd9375319e36908e7d43e3c3b</code></details><br><details><summary>OTA Seed</summary><code>IN2025_11.F.73_2730_202406112248</code></details> | **?** | Major: -1, Minor: -1 | 2026-12-31 | ✅ Safe |
+| North America | IN2025 | IN2025_13.1.0.590(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>b09f406cd9375319e36908e7d43e3c3b</code></details><br><details><summary>OTA Seed</summary><code>IN2025_11.F.73_2730_202406112248</code></details> | **?** | Major: -1, Minor: -1 | 2026-12-31 | ❓ Unknown |
 
 <details>
 <summary>📜 <b>Europe History</b> (click to expand)</summary>
@@ -1216,7 +1216,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| IN2025_11_F.73 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>b09f406cd9375319e36908e7d43e3c3b</code></details><br><details><summary>OTA Seed</summary><code>IN2025_11.F.73_2730_202406112248</code></details> | ? | Major: 0, Minor: 0 | 2026-12-31 | ✅ Safe |
+| IN2025_11_F.73 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>b09f406cd9375319e36908e7d43e3c3b</code></details><br><details><summary>OTA Seed</summary><code>IN2025_11.F.73_2730_202406112248</code></details> | ? | Major: 0, Minor: 0 | 2026-12-31 | ❓ Unknown |
 | IN2025_11_F.67<br><details><summary>MD5</summary><code>9262c4d8d4591ac891d13bf2e3bc9c04</code></details><br><details><summary>OTA Seed</summary><code>IN2025_11.F.67_2670_202306141208</code></details> | 0 | Major: 0, Minor: 0 | 2026-12-30 | ✅ Safe |
 
 </details>
@@ -1230,14 +1230,14 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 |:---|:---|:---|:---|:---|:---|:---|
 | Europe | IN2013 | IN2013_13.1.0.593(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>9e89ae10933c6554a1d801de90f53a89</code></details><br><details><summary>OTA Seed</summary><code>IN2013_11.F.75_2750_202511041637</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
 | India | IN2011 | IN2011_13.1.0.590(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>383d118727008cc58049a01358b658a9</code></details><br><details><summary>OTA Seed</summary><code>IN2011_11.F.73_2730_202406060046</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
-| North America | IN2015 | IN2015_13.1.0.593(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>490322d1aabe9feea3d68b88433ae61b</code></details><br><details><summary>OTA Seed</summary><code>IN2015_11.F.75_2750_202511041649</code></details> | **?** | Major: -1, Minor: -1 | 2026-12-31 | ✅ Safe |
+| North America | IN2015 | IN2015_13.1.0.593(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>490322d1aabe9feea3d68b88433ae61b</code></details><br><details><summary>OTA Seed</summary><code>IN2015_11.F.75_2750_202511041649</code></details> | **?** | Major: -1, Minor: -1 | 2026-12-31 | ❓ Unknown |
 
 <details>
 <summary>📜 <b>North America History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| IN2015_11_F.67<br><details><summary>MD5</summary><code>38f9e3ee0be3b595e5b3f4ccf244aca0</code></details><br><details><summary>OTA Seed</summary><code>IN2015_11.F.67_2670_202306141209</code></details> | ? | Major: -1, Minor: -1 | 2026-12-30 | ✅ Safe |
+| IN2015_11_F.67<br><details><summary>MD5</summary><code>38f9e3ee0be3b595e5b3f4ccf244aca0</code></details><br><details><summary>OTA Seed</summary><code>IN2015_11.F.67_2670_202306141209</code></details> | ? | Major: -1, Minor: -1 | 2026-12-30 | ❓ Unknown |
 
 </details>
 
@@ -1249,7 +1249,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
 | Global | HD1913 | HD1917_11_F.22<br><details><summary>MD5</summary><code>8a679edbc0762f42a23cb2b4ebe64b01</code></details><br><details><summary>OTA Seed</summary><code>HD1917_11.F.22_3220_202303231815</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
-| Europe | HD1913 | HD1913_11_F.22<br><details><summary>MD5</summary><code>e6681e6d8c0e0e903c514bd5f29b8c7a</code></details><br><details><summary>OTA Seed</summary><code>HD1913_11.F.22_3220_202303231820</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
+| Europe | HD1913 | HD1913_11_F.22 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>e6681e6d8c0e0e903c514bd5f29b8c7a</code></details><br><details><summary>OTA Seed</summary><code>HD1913_11.F.22_3220_202303231820</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
 | India | HD1911 | HD1911_11_F.22 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>0a0b3998b98780cd0601ffe279f5557b</code></details><br><details><summary>OTA Seed</summary><code>HD1911_11.F.22_3220_202303231815</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
 
 ---
@@ -1258,7 +1258,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Global | HD1903 | HD1905_11_F.22<br><details><summary>MD5</summary><code>87a2d003e867c131ff0d0b5829f9d91a</code></details><br><details><summary>OTA Seed</summary><code>HD1905_11.F.22_3220_202303231811</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
+| Global | HD1903 | HD1905_11_F.22 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>87a2d003e867c131ff0d0b5829f9d91a</code></details><br><details><summary>OTA Seed</summary><code>HD1905_11.F.22_3220_202303231811</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
 | Europe | HD1903 | HD1903_11_F.22 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>99859fc81c76b95480ff917f37002b46</code></details><br><details><summary>OTA Seed</summary><code>HD1903_11.F.22_3220_202303231808</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
 | India | HD1901 | HD1901_11_F.22 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>3ea133cbfd69f0f7027ce3991290d4e4</code></details><br><details><summary>OTA Seed</summary><code>HD1901_11.F.22_3220_202303231811</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
 
@@ -1278,8 +1278,8 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Global | GM1905 | GM1905_11_H.41<br><details><summary>MD5</summary><code>49eb65dde1179f77ad92c5035a51c4ae</code></details><br><details><summary>OTA Seed</summary><code>GM1905_11.H.41_4410_202303231755</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
-| Europe | GM1903 | GM1903_11_H.40<br><details><summary>MD5</summary><code>6bb15c264956576babcd5ded2eae55d0</code></details><br><details><summary>OTA Seed</summary><code>GM1903_11.H.40_4400_202303231750</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
+| Global | GM1905 | GM1905_11_H.41 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>49eb65dde1179f77ad92c5035a51c4ae</code></details><br><details><summary>OTA Seed</summary><code>GM1905_11.H.41_4410_202303231755</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
+| Europe | GM1903 | GM1903_11_H.40 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>6bb15c264956576babcd5ded2eae55d0</code></details><br><details><summary>OTA Seed</summary><code>GM1903_11.H.40_4400_202303231750</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
 | India | GM1901 | GM1901_11_H.40 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>6f9dee08481935f0dde9e16a8d29b020</code></details><br><details><summary>OTA Seed</summary><code>GM1901_11.H.40_4400_202303231752</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
 
 ---
@@ -1288,8 +1288,8 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Global | CPH2807 | CPH2807_17.0.0.101(EX01)<br><details><summary>MD5</summary><code>78415d7697cc10259caa49816e0182ef</code></details><br><details><summary>OTA Seed</summary><code>CPH2807_11.A.11_1110_202611041135</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
-| India | CPH2805 | CPH2805_17.0.0.101(EX01)<br><details><summary>MD5</summary><code>d9e86a1905fb1eff1d5da9a9555f6418</code></details><br><details><summary>OTA Seed</summary><code>CPH2805_11.A.11_1110_202611041134</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
+| Global | CPH2807 | CPH2807_17.0.0.101(EX01)<br><details><summary>MD5</summary><code>78415d7697cc10259caa49816e0182ef</code></details><br><details><summary>OTA Seed</summary><code>CPH2807_11.C.11_1110_202611041135</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
+| India | CPH2805 | CPH2805_17.0.0.101(EX01)<br><details><summary>MD5</summary><code>d9e86a1905fb1eff1d5da9a9555f6418</code></details><br><details><summary>OTA Seed</summary><code>CPH2805_11.C.11_1110_202611041134</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
@@ -1320,14 +1320,14 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
 | Global | CPH2795 | CPH2795_17.0.0.110(EX01)<br><details><summary>MD5</summary><code>5976d407920a5b9837aeeb21beb2e986</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-30 | ✅ Safe |
-| India | CPH2793 | CPH2793_17.0.0.110(EX01)<br><details><summary>MD5</summary><code>d9e30d9a6ffc784ef5aa19a719566cc0</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-30 | ✅ Safe |
+| India | CPH2793 | CPH2793_17.0.0.110(EX01)<br><details><summary>MD5</summary><code>d9e30d9a6ffc784ef5aa19a719566cc0</code></details><br><details><summary>OTA Seed</summary><code>CPH2793_11.C.19_1190_202612121616</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| CPH2795_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>da9445814fa46bd143b9b928eb012a26</code></details><br><details><summary>OTA Seed</summary><code>CPH2795_11.A.13_1130_202611111816</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
+| CPH2795_17.0.0.100(EX01)<br><details><summary>MD5</summary><code>da9445814fa46bd143b9b928eb012a26</code></details><br><details><summary>OTA Seed</summary><code>CPH2795_11.C.13_1130_202611111816</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | CPH2795_16.0.5.1300(EX01)<br><details><summary>MD5</summary><code>e782d2512ec86e9eb4009e8f2735318a</code></details><br><details><summary>OTA Seed</summary><code>CPH2795_11.A.23_0230_202610122111</code></details> | 0 | Major: 3, Minor: 0 | 2026-10-27 | ✅ Safe |
 | CPH2795_16.0.5.1200(EX01)<br><details><summary>MD5</summary><code>f8c056c2b3a30078cb075d34a4a7d27b</code></details><br><details><summary>OTA Seed</summary><code>CPH2795_11.A.22_0220_202608072001</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | CPH2795_16.0.5.1000(EX01)<br><details><summary>MD5</summary><code>f0e18b986114a272fe3997826793f0da</code></details><br><details><summary>OTA Seed</summary><code>CPH2795_11.A.21_0210_202606131711</code></details> | 0 | Major: 3, Minor: 0 | 2026-07-28 | ✅ Safe |
@@ -1361,7 +1361,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 |:---|:---|:---|:---|:---|:---|:---|
 | Global | CPH2709 | CPH2709_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>0453db335cfd6407ea835758166dddc6</code></details><br><details><summary>OTA Seed</summary><code>CPH2709_11.F.08_2080_202611271651</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Europe | CPH2709 | CPH2709_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>d8a3f5dc538dc2c26e144a731e6f676b</code></details><br><details><summary>OTA Seed</summary><code>CPH2709_11.C.26_1260_202611172139</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-30 | ✅ Safe |
-| India | CPH2707 | CPH2707_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>6561a3c4059d4d784580e2e41c9c9aaf</code></details><br><details><summary>OTA Seed</summary><code>CPH2707_11.C.08_2080_202611271650</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
+| India | CPH2707 | CPH2707_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>6561a3c4059d4d784580e2e41c9c9aaf</code></details><br><details><summary>OTA Seed</summary><code>CPH2707_11.F.08_2080_202611271650</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
@@ -1480,7 +1480,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
 | Global | CPH2619 | CPH2621_16.0.5.1301(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>a34dabeed4a3f06e11304afc0ca8c0cb</code></details><br><details><summary>OTA Seed</summary><code>CPH2621_11.F.85_2850_202610312027</code></details> | **?** | Major: 0, Minor: 120 | 2026-12-31 | ⚠️ Undetectable ARB |
-| Europe | CPH2619 | CPH2621_16.0.5.1301(EX01)<br><details><summary>MD5</summary><code>c57e6cf9f53efd7dd32b6cd2b93b4a39</code></details><br><details><summary>OTA Seed</summary><code>CPH2621_11.F.85_2850_202610312027</code></details> | **?** | Major: 0, Minor: 0 | 2026-12-31 | ⚠️ Undetectable ARB |
+| Europe | CPH2619 | CPH2621_16.0.5.1301(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>cd06ed8bae935a6cddd95d1432d93c3b</code></details><br><details><summary>OTA Seed</summary><code>CPH2621_11.F.85_2850_202610312027</code></details> | **?** | Major: 0, Minor: 0 | 2026-12-31 | ⚠️ Undetectable ARB |
 | India | CPH2619 | CPH2619_16.0.5.1301(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>7a72731b8d581d1130f2d0f85ebd2455</code></details><br><details><summary>OTA Seed</summary><code>CPH2619_11.F.85_2850_202610312026</code></details> | **?** | Major: 0, Minor: 120 | 2026-12-31 | ⚠️ Undetectable ARB |
 
 <details>
@@ -1710,14 +1710,14 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
 | Europe | AC2003 | CPH2663_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>44c5539eb7898facff28e2c39222f8cb</code></details><br><details><summary>OTA Seed</summary><code>CPH2663_11.F.18_2180_202611132025</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
-| India | AC2001 | CPH2661_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>5e9ad416931b2a16b0fb193a51ca2e5d</code></details><br><details><summary>OTA Seed</summary><code>CPH2661_11.F.18_2180_202611132024</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-30 | ✅ Safe |
+| India | AC2001 | CPH2661_16.0.5.1302(EX01)<br><details><summary>MD5</summary><code>5e9ad416931b2a16b0fb193a51ca2e5d</code></details><br><details><summary>OTA Seed</summary><code>CPH2661_11.F.18_2180_202611132024</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Europe History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| AC2003_11_F.24<br><details><summary>MD5</summary><code>c704f8b99a545a5a53b3bbe141bfb0ec</code></details><br><details><summary>OTA Seed</summary><code>AC2003_11.F.24_2240_202510131906</code></details> | 0 | Major: 0, Minor: 120 | 2026-12-30 | ✅ Safe |
+| AC2003_11_F.24<br><details><summary>MD5</summary><code>c704f8b99a545a5a53b3bbe141bfb0ec</code></details><br><details><summary>OTA Seed</summary><code>AC2003_11.F.24_2240_202510131906</code></details> | 0 | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
 
 </details>
 
@@ -1886,14 +1886,14 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| China | PJX110 | PJX110_16.0.5.1301(CN01)<br><details><summary>MD5</summary><code>085e8b4d31677c1f4232480631533c67</code></details><br><details><summary>OTA Seed</summary><code>PJX110_11.F.18_2180_202610152246</code></details> | **1** | Major: 3, Minor: 0 | 2026-10-26 | ❌ Protected |
+| China | PJX110 | PJX110_17.0.1.200(CN01)<br><details><summary>MD5</summary><code>981bc64cd529498fe5eb0f7684fc3340</code></details><br><details><summary>OTA Seed</summary><code>PJX110_11.H.11_3110_202611252004</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 
 <details>
 <summary>📜 <b>China History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| PJX110_17.0.1.200(CN01)<br><details><summary>MD5</summary><code>981bc64cd529498fe5eb0f7684fc3340</code></details><br><details><summary>OTA Seed</summary><code>PJX110_11.H.11_3110_202611252004</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
+| PJX110_16.0.5.1301(CN01)<br><details><summary>MD5</summary><code>085e8b4d31677c1f4232480631533c67</code></details><br><details><summary>OTA Seed</summary><code>PJX110_11.F.18_2180_202610152246</code></details> | 1 | Major: 3, Minor: 0 | 2026-10-26 | ❌ Protected |
 | PJX110_16.0.5.1001(CN01)<br><details><summary>MD5</summary><code>12acd5d1b01dc3a03fec06a9a4f1a9c3</code></details><br><details><summary>OTA Seed</summary><code>PJX110_11.F.17_2170_202607201354</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-13 | ❌ Protected |
 | PJX110_16.0.5.701(CN01)<br><details><summary>MD5</summary><code>7730a2a0baf2376a6bb857d9e9767c93</code></details><br><details><summary>OTA Seed</summary><code>PJX110_11.F.16_2160_202604131742</code></details> | 1 | Major: 3, Minor: 0 | 2026-08-06 | ❌ Protected |
 | PJX110_16.0.1.301(CN01)<br><details><summary>MD5</summary><code>171c22c558cc25e3624419a11a80a420</code></details><br><details><summary>OTA Seed</summary><code>PJX110_11.F.12_2120_202511161234</code></details> | 0 | Major: 3, Minor: 0 | 2026-11-08 | ✅ Safe |
@@ -1910,14 +1910,14 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| China | PJF110 | PJF110_16.0.5.1301(CN01)<br><details><summary>MD5</summary><code>ed5ace3cdc7b71351599c542ce077099</code></details><br><details><summary>OTA Seed</summary><code>PJF110_11.F.16_2160_202610141722</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
+| China | PJF110 | PJF110_17.0.1.200(CN01)<br><details><summary>MD5</summary><code>aaab87845db757fe0b4c2cc7fd72cd73</code></details><br><details><summary>OTA Seed</summary><code>PJF110_11.H.08_3080_202611252044</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 
 <details>
 <summary>📜 <b>China History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| PJF110_17.0.1.200(CN01)<br><details><summary>MD5</summary><code>aaab87845db757fe0b4c2cc7fd72cd73</code></details><br><details><summary>OTA Seed</summary><code>PJF110_11.F.08_3080_202611252044</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-30 | ✅ Safe |
+| PJF110_16.0.5.1301(CN01)<br><details><summary>MD5</summary><code>ed5ace3cdc7b71351599c542ce077099</code></details><br><details><summary>OTA Seed</summary><code>PJF110_11.F.16_2160_202610141722</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
 | PJF110_16.0.5.1001(CN01)<br><details><summary>MD5</summary><code>0539d2c86f1cdf01ed5c0d63d5f30498</code></details><br><details><summary>OTA Seed</summary><code>PJF110_11.F.15_2150_202607271340</code></details> | 0 | Major: 3, Minor: 0 | 2026-08-14 | ✅ Safe |
 | PJF110_16.0.5.701(CN01)<br><details><summary>MD5</summary><code>da7644a47989fb00e21c13015af886a8</code></details><br><details><summary>OTA Seed</summary><code>PJF110_11.F.14_2140_202604141734</code></details> | 0 | Major: 3, Minor: 0 | 2026-11-08 | ✅ Safe |
 | PJF110_16.0.1.301(CN01)<br><details><summary>MD5</summary><code>856a520469ed78dce30155893f413617</code></details><br><details><summary>OTA Seed</summary><code>PJF110_11.F.10_2100_202511171630</code></details> | 0 | Major: 3, Minor: 0 | 2026-05-22 | ✅ Safe |
@@ -1933,14 +1933,14 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| China | PJE110 | PJE110_16.0.5.1301(CN01)<br><details><summary>MD5</summary><code>e24f761bbadffeab86ecf56ce42b1434</code></details><br><details><summary>OTA Seed</summary><code>PJE110_11.F.32_2320_202610191534</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-30 | ✅ Safe |
+| China | PJE110 | PJE110_17.0.1.200(CN01)<br><details><summary>MD5</summary><code>79b6018bda18016377577a6af4269785</code></details><br><details><summary>OTA Seed</summary><code>PJE110_11.H.21_3210_202611231131</code></details> | **0** | Major: 2, Minor: 0 | 2026-12-31 | ✅ Safe |
 
 <details>
 <summary>📜 <b>China History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| PJE110_17.0.1.200(CN01)<br><details><summary>MD5</summary><code>79b6018bda18016377577a6af4269785</code></details><br><details><summary>OTA Seed</summary><code>PJE110_11.F.21_3210_202611231131</code></details> | 0 | Major: 2, Minor: 0 | 2026-12-30 | ✅ Safe |
+| PJE110_16.0.5.1301(CN01)<br><details><summary>MD5</summary><code>e24f761bbadffeab86ecf56ce42b1434</code></details><br><details><summary>OTA Seed</summary><code>PJE110_11.F.32_2320_202610191534</code></details> | 0 | Major: 2, Minor: 0 | 2026-12-30 | ✅ Safe |
 | PJE110_16.0.5.1002(CN01)<br><details><summary>MD5</summary><code>fd1b0301a17e416e4eab063ec082ac68</code></details><br><details><summary>OTA Seed</summary><code>PJE110_11.F.31_2310_202607172126</code></details> | 0 | Major: 2, Minor: 0 | 2026-07-31 | ✅ Safe |
 | PJE110_16.0.5.701(CN01)<br><details><summary>MD5</summary><code>20e0b3d0af30642118e358cb3cbf6bc8</code></details><br><details><summary>OTA Seed</summary><code>PJE110_11.F.29_2290_202604091628</code></details> | 0 | Major: 2, Minor: 0 | 2026-11-08 | ✅ Safe |
 | PJE110_16.0.1.300(CN01)<br><details><summary>MD5</summary><code>2133450d657b8accda00dcd97101de80</code></details><br><details><summary>OTA Seed</summary><code>PJE110_11.F.25_2250_202511171936</code></details> | 0 | Major: 2, Minor: 0 | 2026-05-22 | ✅ Safe |
@@ -1988,7 +1988,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| PLY110_17.0.0.101(CN01)<br><details><summary>MD5</summary><code>193a66505fa12bbd7ae2562afcf62fdc</code></details><br><details><summary>OTA Seed</summary><code>PLY110_11.C.11_1110_202611041133</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-30 | ❌ Protected |
+| PLY110_17.0.0.101(CN01)<br><details><summary>MD5</summary><code>193a66505fa12bbd7ae2562afcf62fdc</code></details><br><details><summary>OTA Seed</summary><code>PLY110_11.C.11_1110_202611041133</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 | PLY110_16.0.10.600(CN01)<br><details><summary>MD5</summary><code>845125087b6a56b9784a8a6b6c891b54</code></details><br><details><summary>OTA Seed</summary><code>PLY110_11.A.45_0450_202609082024</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-29 | ❌ Protected |
 | PLY110_16.0.9.401(CN01)<br><details><summary>MD5</summary><code>da284303471f4f79303431c50a7f81b1</code></details><br><details><summary>OTA Seed</summary><code>PLY110_11.A.39_0390_202607101221</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 | PLY110_16.0.8.300(CN01)<br><details><summary>MD5</summary><code>0d93b028999bae8db9b8137a57e8c440</code></details><br><details><summary>OTA Seed</summary><code>PLY110_11.A.37_0370_202606032110</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-29 | ❌ Protected |
@@ -2005,7 +2005,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
 | Global | OPD2514 | OPD2514_17.0.1.200(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>7f7c57230b3c285012e08dd5e408d7a5</code></details><br><details><summary>OTA Seed</summary><code>OPD2514_11.C.09_1090_202611202013</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
-| India | OPD2514 | OPD2514_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>96e0e4357c2a86a802e65f3d4d9862be</code></details><br><details><summary>OTA Seed</summary><code>OPD2514_11.C.09_1090_202611202012</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
+| India | OPD2514 | OPD2514_17.0.1.200(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>6d84e0cc639cbcd45cc78699bd9297d9</code></details><br><details><summary>OTA Seed</summary><code>OPD2514_11.C.09_1090_202611202012</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Global History</b> (click to expand)</summary>
@@ -2069,7 +2069,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| OPD2415_17.0.0.103(EX01)<br><details><summary>MD5</summary><code>66e5d6c21f45c5db17b8bb81d4e6c799</code></details><br><details><summary>OTA Seed</summary><code>OPD2415_11.C.33_2330_202611050110</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
+| OPD2415_17.0.0.103(EX01)<br><details><summary>MD5</summary><code>66e5d6c21f45c5db17b8bb81d4e6c799</code></details><br><details><summary>OTA Seed</summary><code>OPD2415_11.F.33_2330_202611050110</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 | OPD2415_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>15ec42387ec4224a61abe2af8cf832fb</code></details><br><details><summary>OTA Seed</summary><code>OPD2415_11.C.28_1280_202609120012</code></details> | 1 | Major: 3, Minor: 0 | 2026-09-25 | ❌ Protected |
 | OPD2415_16.0.9.400(EX01)<br><details><summary>MD5</summary><code>b902215b77048e5d2f28d8166a4f7257</code></details><br><details><summary>OTA Seed</summary><code>OPD2415_11.C.27_1270_202607101144</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-28 | ❌ Protected |
 | OPD2415_16.0.7.200(EX01)<br><details><summary>MD5</summary><code>b51854906b227c5ce7cda13d52cdbda4</code></details><br><details><summary>OTA Seed</summary><code>OPD2415_11.C.26_1260_202605071540</code></details> | 1 | Major: 3, Minor: 0 | 2026-07-24 | ❌ Protected |
@@ -2085,7 +2085,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| OPD2415_17.0.0.103(EX01)<br><details><summary>MD5</summary><code>fde88e17629a02718ad9933503ee8c23</code></details><br><details><summary>OTA Seed</summary><code>OPD2415_11.C.33_2330_202611050110</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
+| OPD2415_17.0.0.103(EX01)<br><details><summary>MD5</summary><code>fde88e17629a02718ad9933503ee8c23</code></details><br><details><summary>OTA Seed</summary><code>OPD2415_11.F.33_2330_202611050110</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 | OPD2415_16.0.10.600(EX01)<br><details><summary>MD5</summary><code>b4c760ac5af28253d8bf5e46eee61ae7</code></details><br><details><summary>OTA Seed</summary><code>OPD2415_11.C.28_1280_202609120012</code></details> | 1 | Major: 3, Minor: 0 | 2026-09-25 | ❌ Protected |
 | OPD2415_16.0.9.400(EX01)<br><details><summary>MD5</summary><code>ff553091027315b3409c3e434cfad4bd</code></details><br><details><summary>OTA Seed</summary><code>OPD2415_11.C.27_1270_202607101144</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
 | OPD2415_16.0.7.200(EX01)<br><details><summary>MD5</summary><code>6cb0ddd39d3488f1cb35f0cda85bfdbf</code></details><br><details><summary>OTA Seed</summary><code>OPD2415_11.C.26_1260_202605071540</code></details> | 1 | Major: 3, Minor: 0 | 2026-11-08 | ❌ Protected |
@@ -2157,8 +2157,8 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
 | Global | OPD2403 | OPD2403_17.0.0.101(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>7ab85cf6a02cccdf37901bb244a1d04d</code></details><br><details><summary>OTA Seed</summary><code>OPD2403_11.H.10_3100_202611231802</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
-| Europe | OPD2403 | OPD2403_17.0.0.101(EX01)<br><details><summary>MD5</summary><code>96e8ee88ae3befac4251996d8cf7fa67</code></details><br><details><summary>OTA Seed</summary><code>OPD2403_11.F.10_3100_202611231802</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
-| India | OPD2403 | OPD2403_17.0.0.101(EX01)<br><details><summary>MD5</summary><code>127695bcd96d7a30783a4f3dfac4ef98</code></details><br><details><summary>OTA Seed</summary><code>OPD2403_11.F.10_3100_202611231801</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
+| Europe | OPD2403 | OPD2403_17.0.0.101(EX01)<br><details><summary>MD5</summary><code>96e8ee88ae3befac4251996d8cf7fa67</code></details><br><details><summary>OTA Seed</summary><code>OPD2403_11.H.10_3100_202611231802</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
+| India | OPD2403 | OPD2403_17.0.0.101(EX01)<br><details><summary>MD5</summary><code>127695bcd96d7a30783a4f3dfac4ef98</code></details><br><details><summary>OTA Seed</summary><code>OPD2403_11.H.10_3100_202611231801</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 | North America | OPD2403 | OPD2403_16.0.5.1302(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>b68bfee3ddfaec6473e60f3a21ac105a</code></details><br><details><summary>OTA Seed</summary><code>OPD2403_11.F.33_2330_202611102229</code></details> | **1** | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 
 <details>
@@ -2229,7 +2229,6 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| OPD2404_17.0.0.101(CN01)<br><details><summary>MD5</summary><code>168a20aea0a1ad09d5248e59241396f4</code></details><br><details><summary>OTA Seed</summary><code>OPD2404_11.H.10_3100_202611231838</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-31 | ❌ Protected |
 | OPD2404_16.0.5.1201(CN01)<br><details><summary>MD5</summary><code>a9f6605437808910dbd2b5119e664f0d</code></details><br><details><summary>OTA Seed</summary><code>OPD2404_11.F.30_2300_202608140040</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-29 | ❌ Protected |
 | OPD2404_16.0.5.702(CN01)<br><details><summary>MD5</summary><code>8fd88112ddef5b87ccc4b1d46cf4823e</code></details><br><details><summary>OTA Seed</summary><code>OPD2404_11.F.29_2290_202605081156</code></details> | 1 | Major: 3, Minor: 0 | 2026-12-29 | ❌ Protected |
 
@@ -2242,7 +2241,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Region | Model | Firmware Version | ARB Index | OEM Version | Last Checked | Safe |
 |:---|:---|:---|:---|:---|:---|:---|
-| Europe | CPH2865 | CPH2865_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>7a2ac3acf71d5e1403b3181eb6062e32</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.26_1260_202611062155</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
+| Europe | CPH2865 | CPH2865_17.0.1.200(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>8e030a59393a54ffcbbe8b640105f788</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.26_1260_202611062155</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | India | CPH2865 | CPH2865_17.0.2.300(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>90f29d8cf2dbf4547b910a692262e81c</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.28_1280_202612120652</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Singapore | CPH2865 | CPH2865_16.0.10.601(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>4aa3c9eccf13d46d43a5721ca4780c16</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.A.42_0420_202609082022</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Taiwan | CPH2865 | CPH2865_17.0.1.200(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>3b4ffcdd7f8cb148c8dc7085e388172a</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.26_1260_202611062154</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
@@ -2254,12 +2253,12 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Egypt | CPH2865 | CPH2865_17.0.2.300(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>05fdc4f65eecb38e304e6e2a5ce0328a</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.28_1280_202612120652</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Saudi Arabia | CPH2865 | CPH2865_17.0.2.300(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>3a5e3c391c13f8f801151cdfdd5c3691</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.28_1280_202612120652</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Mexico | CPH2865 | CPH2865_17.0.1.200(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>2844983d9ab7d2f32141e2c59bbeb536</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.26_1260_202611062154</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
+| Philippines | CPH2865 | CPH2865_17.0.1.200(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>cdb0e5e67fd590f7540af27bac3a3f63</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.26_1260_202611062154</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Middle East | CPH2865 | CPH2865_17.0.1.200(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>b8bbe2bc89f87a8a70cf7bc1c921b33a</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.26_1260_202611062154</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
-| Turkey | CPH2865 | CPH2865_17.0.2.300(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>7046e58ac79e6810855cc92b78542726</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.28_1280_202612120653</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
+| Sri Lanka | CPH2865 | CPH2865_17.0.2.300(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>43434016d34cc38cdd271eaf44162a52</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.28_1280_202612120652</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Brazil | CPH2865 | CPH2865_17.0.1.200(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>0f80f0e8cd36aa9cf9d26e849b6df029</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.26_1260_202611062154</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Russia | CPH2865 | CPH2865_17.0.2.300(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>86e1d431c42bdd2b656570fe8cc056c5</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.28_1280_202612120652</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
-| Philippines | CPH2865 | CPH2865_17.0.1.200(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>cdb0e5e67fd590f7540af27bac3a3f63</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.26_1260_202611062154</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
-| Sri Lanka | CPH2865 | CPH2865_17.0.2.300(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>43434016d34cc38cdd271eaf44162a52</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.28_1280_202612120652</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
+| Turkey | CPH2865 | CPH2865_17.0.2.300(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>7046e58ac79e6810855cc92b78542726</code></details><br><details><summary>OTA Seed</summary><code>CPH2865_11.C.28_1280_202612120653</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Europe History</b> (click to expand)</summary>
@@ -2368,8 +2367,8 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Asia Pacific | CPH2525 | CPH2525_15.0.0.1910(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>562afe2cdfa095f89e203564fc659fbb</code></details><br><details><summary>OTA Seed</summary><code>CPH2525_11.F.72_2720_202607311259</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
 | Oceania | CPH2525OCA | CPH2525_15.0.0.1910(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>784df19225a168a7df9c393b6c02abbf</code></details><br><details><summary>OTA Seed</summary><code>CPH2525_11.F.72_2720_202607311259</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
 | Saudi Arabia | CPH2525SA | CPH2525_15.0.0.1910(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>9f0a4ea6b5563be7741524dde1c5b729</code></details><br><details><summary>OTA Seed</summary><code>CPH2525_11.F.72_2720_202607311259</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
-| Middle East | CPH2525MEA | CPH2525_15.0.0.1910(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>1598a17dcc9df66ab0d586af0e010aac</code></details><br><details><summary>OTA Seed</summary><code>CPH2525_11.F.72_2720_202607311259</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
 | Philippines | CPH2525PH | CPH2525_15.0.0.1910(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>b63a7f55f39ea351c36a8bdca9432f66</code></details><br><details><summary>OTA Seed</summary><code>CPH2525_11.F.72_2720_202607311259</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
+| Middle East | CPH2525MEA | CPH2525_15.0.0.1910(EX01) 🧩 **ARB checked from incremental**<br><details><summary>MD5</summary><code>1598a17dcc9df66ab0d586af0e010aac</code></details><br><details><summary>OTA Seed</summary><code>CPH2525_11.F.72_2720_202607311259</code></details> | **0** | Major: 0, Minor: 120 | 2026-12-31 | ✅ Safe |
 
 <details>
 <summary>📜 <b>Singapore History</b> (click to expand)</summary>
@@ -2478,18 +2477,6 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 </details>
 
 <details>
-<summary>📜 <b>Middle East History</b> (click to expand)</summary>
-
-| Firmware Version | ARB | OEM Version | Last Seen | Safe |
-|:---|:---|:---|:---|:---|
-| CPH2525_15.0.0.1901(EX01)<br><details><summary>MD5</summary><code>666e479b07fe7e4443e58a5c1e61b1e5</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-28 | ✅ Safe |
-| CPH2525_15.0.0.1801(EX01)<br><details><summary>MD5</summary><code>d6c541a6a7cbc905257da9f2c89370bf</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-15 | ✅ Safe |
-| CPH2525_15.0.0.1603(EX01)<br><details><summary>MD5</summary><code>ae1e910b70f736368c2aec048b8f1d99</code></details> | 0 | Major: 0, Minor: 120 | 2026-05-28 | ✅ Safe |
-| CPH2525_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>d75e6df459ee8ed050e99e143a9ffe1c</code></details> | 0 | Major: 0, Minor: 120 | 2026-03-27 | ✅ Safe |
-
-</details>
-
-<details>
 <summary>📜 <b>Philippines History</b> (click to expand)</summary>
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
@@ -2498,6 +2485,18 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | CPH2525_15.0.0.1801(EX01)<br><details><summary>MD5</summary><code>0ebdf90eae9d86caa8d112ba68565ed1</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-01 | ✅ Safe |
 | CPH2525_15.0.0.1603(EX01)<br><details><summary>MD5</summary><code>8b682eb6bda3ae1adb3a75bbe4cea3ee</code></details> | 0 | Major: 0, Minor: 120 | 2026-05-25 | ✅ Safe |
 | CPH2525_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>1f6e08b4926652d580b2fce0839b95f4</code></details> | 0 | Major: 0, Minor: 120 | 2026-03-25 | ✅ Safe |
+
+</details>
+
+<details>
+<summary>📜 <b>Middle East History</b> (click to expand)</summary>
+
+| Firmware Version | ARB | OEM Version | Last Seen | Safe |
+|:---|:---|:---|:---|:---|
+| CPH2525_15.0.0.1901(EX01)<br><details><summary>MD5</summary><code>666e479b07fe7e4443e58a5c1e61b1e5</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-28 | ✅ Safe |
+| CPH2525_15.0.0.1801(EX01)<br><details><summary>MD5</summary><code>d6c541a6a7cbc905257da9f2c89370bf</code></details> | 0 | Major: 0, Minor: 120 | 2026-07-15 | ✅ Safe |
+| CPH2525_15.0.0.1603(EX01)<br><details><summary>MD5</summary><code>ae1e910b70f736368c2aec048b8f1d99</code></details> | 0 | Major: 0, Minor: 120 | 2026-05-28 | ✅ Safe |
+| CPH2525_15.0.0.1600(EX01)<br><details><summary>MD5</summary><code>d75e6df459ee8ed050e99e143a9ffe1c</code></details> | 0 | Major: 0, Minor: 120 | 2026-03-27 | ✅ Safe |
 
 </details>
 
@@ -2511,12 +2510,12 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 | Europe | CPH2841 | CPH2841_17.0.2.300(EX01)<br><details><summary>MD5</summary><code>53860ca3239b4198f4e9012cdbf2db2f</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.C.14_1140_202612060039</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-30 | ✅ Safe |
 | India | CPH2841 | CPH2841_17.0.2.300(EX01)<br><details><summary>MD5</summary><code>71091514ff812f47fb8c47d3fb320a25</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.C.14_1140_202612060038</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Singapore | CPH2841 | CPH2841_17.0.2.300(EX01)<br><details><summary>MD5</summary><code>8f6b5abf2abd036e1b13238616d9f7f5</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.C.14_1140_202612060038</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-30 | ✅ Safe |
-| Taiwan | CPH2841 | CPH2841_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>461151bdb4f38d7a7a589fd05beff99b</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.C.12_1120_202611051008</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-30 | ✅ Safe |
+| Taiwan | CPH2841 | CPH2841_17.0.1.200(EX01)<br><details><summary>MD5</summary><code>461151bdb4f38d7a7a589fd05beff99b</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.C.12_1120_202611051008</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Malaysia | CPH2841 | CPH2841_17.0.2.300(EX01)<br><details><summary>MD5</summary><code>c8abab2ea4d09a97aa32f33f080c2ee0</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.C.14_1140_202612060038</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Indonesia | CPH2841 | CPH2841_17.0.2.300(EX01)<br><details><summary>MD5</summary><code>13382c9dd7a76300fd129d6251429ccf</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.C.14_1140_202612060038</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Thailand | CPH2841 | CPH2841_17.0.2.300(EX01)<br><details><summary>MD5</summary><code>46a0518357ebb41b617d087a572cc904</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-30 | ✅ Safe |
 | Vietnam | CPH2841 | CPH2841_17.0.2.300(EX01)<br><details><summary>MD5</summary><code>83d3fc461cc3b51fc0673fe178b61669</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.C.14_1140_202612060038</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-30 | ✅ Safe |
-| Japan | CPH2841 | CPH2841_17.0.2.300(EX01)<br><details><summary>MD5</summary><code>3aabec5f833901def79c6395930c72cd</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-30 | ✅ Safe |
+| Japan | CPH2841 | CPH2841_17.0.2.300(EX01)<br><details><summary>MD5</summary><code>3aabec5f833901def79c6395930c72cd</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.C.14_1140_202612060038</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Asia Pacific | CPH2841 | CPH2841_16.0.10.500(EX01)<br><details><summary>MD5</summary><code>46984d809bb946e82b800a087f339151</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.A.63_0630_202607311128</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | Mexico | CPH2841 | CPH2841_17.0.2.300(EX01)<br><details><summary>MD5</summary><code>6be4426bbe82ac4972e0f5229d554948</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.C.14_1140_202612060038</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | China | PMA110 | PMA110_17.0.2.300(CN01)<br><details><summary>MD5</summary><code>65fae734e6bb245c196b2a9aa84da43f</code></details><br><details><summary>OTA Seed</summary><code>PMA110_11.C.23_1230_202612022314</code></details> | **0** | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
@@ -2551,7 +2550,7 @@ If you find this tool helpful, consider buying me a beer! Your support keeps the
 
 | Firmware Version | ARB | OEM Version | Last Seen | Safe |
 |:---|:---|:---|:---|:---|
-| CPH2841_17.0.0.101(EX01)<br><details><summary>MD5</summary><code>a6f4522ea19b3277f34d848d0c98574f</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.A.10_1100_202610181148</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
+| CPH2841_17.0.0.101(EX01)<br><details><summary>MD5</summary><code>a6f4522ea19b3277f34d848d0c98574f</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.C.10_1100_202610181148</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 | CPH2841_16.0.10.500(EX01)<br><details><summary>MD5</summary><code>226637711504856c0a4ffe167a30afb1</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.A.63_0630_202607311128</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-29 | ✅ Safe |
 | CPH2841_16.0.9.403(EX01)<br><details><summary>MD5</summary><code>966b8594d1596809cced4ff1736a77d7</code></details><br><details><summary>OTA Seed</summary><code>CPH2841_11.A.61_0610_202607061820</code></details> | 0 | Major: 3, Minor: 0 | 2026-12-31 | ✅ Safe |
 
@@ -3194,4 +3193,4 @@ Prefer a native mobile experience? We have an official Android app on F-Droid! C
 > **Important:** The bot **only** works within this group to prevent spam and ensure availability. DM checks are disabled.
 
 ---
-*Last updated: 2026-12-31 01:36 UTC*
+*Last updated: 2026-12-31 02:26 UTC*

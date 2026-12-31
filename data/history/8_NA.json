@@ -1,19 +1,6 @@
 {
   "history": [
     {
-      "version": "IN2015_11_F.67",
-      "arb": -1,
-      "major": -1,
-      "minor": -1,
-      "arb_detected": false,
-      "first_seen": "2026-12-30",
-      "last_checked": "2026-12-30",
-      "status": "archived",
-      "package_type": "full",
-      "md5": "38f9e3ee0be3b595e5b3f4ccf244aca0",
-      "ota_version": "IN2015_11.F.67_2670_202306141209"
-    },
-    {
       "version": "IN2015_13.1.0.593(EX01)",
       "arb": -1,
       "major": -1,
@@ -25,6 +12,19 @@
       "package_type": "incremental",
       "md5": "490322d1aabe9feea3d68b88433ae61b",
       "ota_version": "IN2015_11.F.75_2750_202511041649"
+    },
+    {
+      "version": "IN2015_11_F.67",
+      "arb": -1,
+      "major": -1,
+      "minor": -1,
+      "arb_detected": false,
+      "first_seen": "2026-12-30",
+      "last_checked": "2026-12-30",
+      "status": "archived",
+      "package_type": "full",
+      "md5": "38f9e3ee0be3b595e5b3f4ccf244aca0",
+      "ota_version": "IN2015_11.F.67_2670_202306141209"
     }
   ],
   "device": "OnePlus 8",

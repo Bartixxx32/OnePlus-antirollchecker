@@ -9,8 +9,8 @@
       "first_seen": "2026-11-14",
       "last_checked": "2026-12-31",
       "status": "current",
-      "package_type": "full",
-      "md5": "c57e6cf9f53efd7dd32b6cd2b93b4a39",
+      "package_type": "incremental",
+      "md5": "cd06ed8bae935a6cddd95d1432d93c3b",
       "seed_status": "not_found",
       "ota_version": "CPH2621_11.F.85_2850_202610312027"
     },

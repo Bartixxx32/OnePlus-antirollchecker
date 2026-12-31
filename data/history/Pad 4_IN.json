@@ -9,8 +9,8 @@
       "first_seen": "2026-12-29",
       "last_checked": "2026-12-31",
       "status": "current",
-      "package_type": "full",
-      "md5": "96e0e4357c2a86a802e65f3d4d9862be",
+      "package_type": "incremental",
+      "md5": "6d84e0cc639cbcd45cc78699bd9297d9",
       "ota_version": "OPD2514_11.C.09_1090_202611202012"
     },
     {

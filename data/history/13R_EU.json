@@ -7,10 +7,11 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-22",
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "status": "current",
       "package_type": "full",
-      "md5": "56ca5964601ae9b8e30ed02dcae7462c"
+      "md5": "56ca5964601ae9b8e30ed02dcae7462c",
+      "ota_version": "CPH2645_11.H.35_3350_202612080030"
     },
     {
       "version": "CPH2645_17.0.0.105(EX01)",
