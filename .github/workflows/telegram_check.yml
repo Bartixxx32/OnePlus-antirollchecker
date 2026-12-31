@@ -37,8 +37,10 @@ jobs:
     steps:
       - name: Parse Chat ID
         id: parse_chat
+        env:
+          REQ_CHAT: ${{ github.event.inputs.request_chat_id }}
         run: |
-          FULL_CHAT_ID="${{ github.event.inputs.request_chat_id }}"
+          FULL_CHAT_ID="${REQ_CHAT}"
           # Extract raw chat_id (before underscore, if present)
           RAW_CHAT_ID=$(echo "$FULL_CHAT_ID" | cut -d'_' -f1)
           echo "raw_chat_id=$RAW_CHAT_ID" >> $GITHUB_OUTPUT
@@ -96,17 +98,21 @@ jobs:
         run: chmod +x tools/* || true
 
       - name: Update Status - Downloading
+        env:
+          RAW_CHAT: ${{ steps.parse_chat.outputs.raw_chat_id }}
         run: |
           curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/editMessageText" \
-            -d "chat_id=${{ steps.parse_chat.outputs.raw_chat_id }}" \
+            -d "chat_id=${RAW_CHAT}" \
             -d "message_id=${STATUS_MSG_ID}" \
             -d "text=⏳ Downloading firmware..." || true
 
       - name: Download Firmware
         id: download
         continue-on-error: true
+        env:
+          IN_URL: ${{ github.event.inputs.firmware_url }}
         run: |
-          URL="${{ github.event.inputs.firmware_url }}"
+          URL="${IN_URL}"
           echo "Downloading firmware from $URL..."
           
           if [[ "$URL" == *.img ]]; then
@@ -127,9 +133,11 @@ jobs:
 
       - name: Update Status - Analyzing
         if: steps.download.outcome == 'success'
+        env:
+          RAW_CHAT: ${{ steps.parse_chat.outputs.raw_chat_id }}
         run: |
           curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/editMessageText" \
-            -d "chat_id=${{ steps.parse_chat.outputs.raw_chat_id }}" \
+            -d "chat_id=${RAW_CHAT}" \
             -d "message_id=${STATUS_MSG_ID}" \
             -d "text=🔬 Analyzing firmware..." || true
 
@@ -166,9 +174,11 @@ jobs:
 
       - name: Update Status - Preparing Results
         if: always()
+        env:
+          RAW_CHAT: ${{ steps.parse_chat.outputs.raw_chat_id }}
         run: |
           curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/editMessageText" \
-            -d "chat_id=${{ steps.parse_chat.outputs.raw_chat_id }}" \
+            -d "chat_id=${RAW_CHAT}" \
             -d "message_id=${STATUS_MSG_ID}" \
             -d "text=📤 Preparing results..." || true
 
@@ -184,6 +194,12 @@ jobs:
 
       - name: Send Telegram Reply
         if: always()
+        env:
+          REQ_CHAT: ${{ github.event.inputs.request_chat_id }}
+          IN_URL: ${{ github.event.inputs.firmware_url }}
+          REQ_USER: ${{ github.event.inputs.request_user_name }}
+          REQ_STATUS: ${{ github.event.inputs.request_status_message_id }}
+          REQ_MSG: ${{ github.event.inputs.request_message_id }}
         run: |
           ERROR_MSG=""
           DETECTED_PACKAGE_TYPE="unknown"
@@ -225,7 +241,7 @@ jobs:
                
                python3 send_telegram.py \
                  --token "$TELEGRAM_BOT_TOKEN" \
-                 --chat-id "${{ github.event.inputs.request_chat_id }}" \
+                 --chat-id "${REQ_CHAT}" \
                  --device "$DETECTED_DEVICE" \
                  --product "$DETECTED_PRODUCT" \
                  --version "$DETECTED_VERSION" \
@@ -233,21 +249,21 @@ jobs:
                  --build-id "$DETECTED_BUILD" \
                  --arb "$DETECTED_ARB" \
                  --package-type "$DETECTED_PACKAGE_TYPE" \
-                 --url "${{ github.event.inputs.firmware_url }}" \
-                 --user-mention "${{ github.event.inputs.request_user_name }}" \
-                 --delete-message-id "${{ github.event.inputs.request_status_message_id }}" \
-                 --delete-user-message-id "${{ github.event.inputs.request_message_id }}" \
+                 --url "${IN_URL}" \
+                 --user-mention "${REQ_USER}" \
+                 --delete-message-id "${REQ_STATUS}" \
+                 --delete-user-message-id "${REQ_MSG}" \
                  $IMG_FLAG
           else
               # Send error notification
               python3 send_telegram.py \
                 --token "$TELEGRAM_BOT_TOKEN" \
-                --chat-id "${{ github.event.inputs.request_chat_id }}" \
+                --chat-id "${REQ_CHAT}" \
                 --device "Error" \
                 --version "Error" \
                 --arb "Error" \
                 --error "$ERROR_MSG" \
-                --user-mention "${{ github.event.inputs.request_user_name }}" \
-                --delete-message-id "${{ github.event.inputs.request_status_message_id }}" \
-                --delete-user-message-id "${{ github.event.inputs.request_message_id }}"
+                --user-mention "${REQ_USER}" \
+                --delete-message-id "${REQ_STATUS}" \
+                --delete-user-message-id "${REQ_MSG}"
           fi

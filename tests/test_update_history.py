@@ -407,3 +407,21 @@ class TestCurrentVersionRestoration:
         statuses = {e["version"]: e["status"] for e in history["history"]}
         assert statuses["IN2015_13.1.0.593(EX01)"] == "current"
         assert statuses["IN2015_11_F.67"] == "archived"
+
+
+def test_foreign_seed_does_not_touch_md5():
+    history = {"history": [{"version": "ABC1_1", "arb": 1, "md5": "good",
+                            "status": "current", "first_seen": "2026-01-01"}]}
+    update_history_entry(history, "ABC1_1", 0, 3, 0,
+                         ota_version="ZZZ9_11.A.1", md5="foreign")
+    assert history["history"][0]["md5"] == "good"
+
+
+def test_legacy_oxygen_seed_records_arb():
+    history = {"history": []}
+    update_history_entry(
+        history, "GM1905_11_H.41", 1, 3, 0, md5="a" * 32,
+        ota_version="OnePlus7Oxygen_14.P.41_GLO_4410_2303231755")
+    entry = history["history"][0]
+    assert entry["arb"] == 1
+    assert "ota_version" not in entry

@@ -287,13 +287,12 @@ def test_present_uefi_unparseable_is_skipped():
     assert result["partitions"] == {"xbl_config": 0}
 
 
-def test_unparsable_tz_is_skipped():
+def test_unparsable_tz_fails_closed():
     session = session_for({"xbl_config": b"xbl0", "tz": b"junk"})
     with patch.object(mod, "parse_elf64_arb", fake_parse):
-        result = mod.check_arb_via_api(
-            "u", VERSION, ota_version=SEED, session=session)
-    assert result["arb_index"] == "0"
-    assert result["partitions"] == {"xbl_config": 0}
+        with pytest.raises(Exception):
+            mod.check_arb_via_api(
+                "u", VERSION, ota_version=SEED, session=session)
 
 
 def test_both_unparsable_raises():
@@ -304,21 +303,20 @@ def test_both_unparsable_raises():
                 "u", VERSION, ota_version=SEED, session=session)
 
 
-def test_present_partition_extraction_failure_is_skipped():
+def test_present_partition_extraction_failure_fails_closed():
     session = session_for({"xbl_config": b"xbl0", "tz": b"tz1"},
                           fail_for=["tz"])
     with patch.object(mod, "parse_elf64_arb", fake_parse):
-        result = mod.check_arb_via_api(
-            "u", VERSION, ota_version=SEED, session=session)
-    assert result["arb_index"] == "0"
-    assert result["partitions"] == {"xbl_config": 0}
+        with pytest.raises(Exception):
+            mod.check_arb_via_api(
+                "u", VERSION, ota_version=SEED, session=session)
 
 
 def test_all_partition_extraction_failures_raise():
     session = session_for({"xbl_config": b"xbl0", "tz": b"tz1"},
                           fail_for=["xbl_config", "tz"])
     with patch.object(mod, "parse_elf64_arb", fake_parse):
-        with pytest.raises(ValueError, match="any candidate"):
+        with pytest.raises(Exception):
             mod.check_arb_via_api(
                 "u", VERSION, ota_version=SEED, session=session)
 

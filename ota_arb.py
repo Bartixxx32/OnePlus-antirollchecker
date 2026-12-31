@@ -405,16 +405,10 @@ def check_arb(download_url):
         try:
             data = _extract_partition(url, partition, blob_data_start)
         except Exception as exc:  # noqa: BLE001
-            if name == "tz":
-                raise ArbUndetectableError(
-                    f"tz present but extraction failed: {exc}") from exc
-            logger.warning("Could not extract %s: %s", name, exc)
-            continue
+            raise ArbUndetectableError(
+                f"{name} present but extraction failed: {exc}") from exc
         if not data or len(data) > MAX_PARTITION_SIZE:
-            if name == "tz":
-                raise ArbUndetectableError("tz present but unusable")
-            logger.warning("Could not extract %s", name)
-            continue
+            raise ArbUndetectableError(f"{name} present but unusable")
         result = parse_elf64_arb(data)
         if result:
             result["partition"] = name

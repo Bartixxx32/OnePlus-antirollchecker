@@ -11,6 +11,7 @@ from pathlib import Path
 from typing import Dict
 from config import DEVICE_METADATA, get_display_name, get_model_number
 from hardcode_rules import version_sort_key
+from check_arb_via_api import _is_legacy_seed
 
 def load_history(history_file: Path) -> Dict:
     """Load existing history JSON or create new structure."""
@@ -105,6 +106,13 @@ def update_history_entry(
     # must have a model prefix and agree with the version's model; a
     # missing/malformed/foreign seed is not evidence about this package.
     # Never store such a seed and never change ARB from it.
+    # Legacy Oxygen/Hydrogen seeds carry no model code. The checker has
+    # already matched them to the expected seed; require the package MD5
+    # and no conflict with a stored one. They are not stored.
+    if ota_version and _is_legacy_seed(ota_version) and md5 and all(
+            e.get('md5') in (None, '', md5)
+            for e in history['history'] if e['version'] == version):
+        ota_version = None
     invalid_seed = bool(
         ota_version and not _seed_valid_for_version(ota_version, version))
     if invalid_seed:
@@ -113,6 +121,9 @@ def update_history_entry(
         ota_version = None
         arb_detected = False
         arb = -1
+        # Nor may its MD5 be stored, or the entry become current.
+        md5 = None
+        is_historical = True
 
     # Check if version already exists
     for entry in history['history']:

@@ -325,19 +325,14 @@ def check_arb_via_api(url, version, md5=None, partition="xbl_config",
             # another partition - fail closed immediately.
             raise
         except ArbParseError as exc:
+            if name == "tz":
+                raise ArbValidationError(f"tz present but {exc}") from exc
             if name in PARSE_UNSUPPORTED:
                 logger.info("Skipping known-unparseable %s: %s", name, exc)
             else:
                 logger.warning("Skipping unparseable %s: %s", name, exc)
-            continue
-        except requests.HTTPError as exc:
-            logger.warning(
-                "Could not check partition %s: %s; skipping", name, exc)
-            continue
-        except Exception as exc:  # noqa: BLE001 - try the other partitions
-            logger.warning(
-                "Could not extract partition %s: %s; skipping", name, exc)
-            continue
+        # Any other failure (HTTP, network, empty body) propagates: a max
+        # over a partial set could report a protected build as ARB 0.
 
     if not results:
         raise ArbValidationError(

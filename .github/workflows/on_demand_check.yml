@@ -30,11 +30,14 @@ jobs:
 
       - name: Determine URL & Mode
         id: setup
+        env:
+          IN_URL: ${{ inputs.firmware_url }}
+          ISSUE_BODY_RAW: ${{ github.event.issue.body }}
         run: |
           if [ "${{ github.event_name }}" == "workflow_dispatch" ]; then
             echo "mode=manual" >> $GITHUB_OUTPUT
-            echo "url=${{ inputs.firmware_url }}" >> $GITHUB_OUTPUT
-            echo "URL from Manual Input: ${{ inputs.firmware_url }}"
+            printf 'url=%s\n' "$(printf %s "$IN_URL" | tr -d '\r\n')" >> "$GITHUB_OUTPUT"
+            echo "URL from Manual Input: ${IN_URL}"
           else
             echo "mode=issue" >> $GITHUB_OUTPUT
             # Extract URL from Issue Body
@@ -46,7 +49,7 @@ jobs:
             links = re.findall(r'(https?://[^\s]+\.zip(?:[^\s"\'\(\)\[\]]*)?)', body)
             if links: print(links[0])
           EOF
-            URL=$(ISSUE_BODY="${{ github.event.issue.body }}" python3 extract_url.py)
+            URL=$(ISSUE_BODY="$ISSUE_BODY_RAW" python3 extract_url.py)
             rm extract_url.py
             echo "url=$URL" >> $GITHUB_OUTPUT
           fi
@@ -69,13 +72,14 @@ jobs:
         id: init_issue
         if: steps.setup.outputs.mode == 'issue' && steps.setup.outputs.url != ''
         env:
+          FW_URL: ${{ steps.setup.outputs.url }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           # 1. Add Label
           gh issue edit ${{ github.event.issue.number }} --add-label "checker"
           
           # 2. Fast Response (Before Tools)
-          COMMENT_BODY="🤖 **Request Received!**\n\n- [ ] Setting up tools...\n- [ ] Downloading firmware...\n- [ ] Analyzing ARB index...\n\n**URL**: \`${{ steps.setup.outputs.url }}\`"
+          COMMENT_BODY="🤖 **Request Received!**\n\n- [ ] Setting up tools...\n- [ ] Downloading firmware...\n- [ ] Analyzing ARB index...\n\n**URL**: \`${FW_URL}\`"
           # Use gh api to create comment and get its ID
           COMMENT_ID=$(gh api -X POST /repos/${{ github.repository }}/issues/${{ github.event.issue.number }}/comments -f body="$COMMENT_BODY" --jq '.id')
           echo "comment_id=$COMMENT_ID" >> $GITHUB_OUTPUT
@@ -83,9 +87,10 @@ jobs:
       - name: Update Progress (Setup)
         if: steps.setup.outputs.mode == 'issue' && steps.setup.outputs.url != '' && success()
         env:
+          FW_URL: ${{ steps.setup.outputs.url }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh api -X PATCH "/repos/${{ github.repository }}/issues/comments/${{ steps.init_issue.outputs.comment_id }}" -f body=$'🤖 **Processing...**\n\n- [x] Setting up tools...\n- [/] Downloading firmware...\n- [ ] Analyzing ARB index...\n\n**URL**: `${{ steps.setup.outputs.url }}`'
+          gh api -X PATCH "/repos/${{ github.repository }}/issues/comments/${{ steps.init_issue.outputs.comment_id }}" -f body=$'🤖 **Processing...**\n\n- [x] Setting up tools...\n- [/] Downloading firmware...\n- [ ] Analyzing ARB index...\n\n**URL**: `'"${FW_URL}"$'`'
 
       - name: Cache APT Packages
         if: steps.setup.outputs.url != ''
@@ -133,8 +138,10 @@ jobs:
 
       - name: Download Firmware
         if: steps.setup.outputs.url != ''
+        env:
+          FW_URL: ${{ steps.setup.outputs.url }}
         run: |
-          URL="${{ steps.setup.outputs.url }}"
+          URL="${FW_URL}"
           if [[ "$URL" == *.img ]]; then
             mkdir -p firmware_data
             aria2c -x16 -s16 -k1M -o firmware_data/xbl_config.img "$URL"
@@ -147,9 +154,10 @@ jobs:
       - name: Update Progress (Analysing)
         if: steps.setup.outputs.mode == 'issue' && steps.setup.outputs.url != '' && success()
         env:
+          FW_URL: ${{ steps.setup.outputs.url }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh api -X PATCH "/repos/${{ github.repository }}/issues/comments/${{ steps.init_issue.outputs.comment_id }}" -f body=$'🤖 **Processing...**\n\n- [x] Setting up tools...\n- [x] Downloading firmware...\n- [/] Analyzing ARB index...\n\n**URL**: `${{ steps.setup.outputs.url }}`'
+          gh api -X PATCH "/repos/${{ github.repository }}/issues/comments/${{ steps.init_issue.outputs.comment_id }}" -f body=$'🤖 **Processing...**\n\n- [x] Setting up tools...\n- [x] Downloading firmware...\n- [/] Analyzing ARB index...\n\n**URL**: `'"${FW_URL}"$'`'
 
       - name: Analyze Firmware
         id: analyze
