@@ -174,8 +174,10 @@ jobs:
       - name: Classify Package Type
         id: classify
         if: steps.get_details.outputs.url != '' && steps.get_details.outputs.url != 'null'
+        env:
+          FW_URL: ${{ steps.get_details.outputs.url }}
         run: |
-          python3 classify_package.py "${{ steps.get_details.outputs.url }}" --json > package_type.json \
+          python3 classify_package.py "${FW_URL}" --json > package_type.json \
             || echo '{"package_type": null}' > package_type.json
           cat package_type.json
 
@@ -196,8 +198,14 @@ jobs:
       - name: Check ARB via OOS Downloader /api/v2/arb (max over partitions)
         id: api_arb
         if: steps.cache-arb.outputs.cache-hit != 'true'
+        env:
+          FW_VERSION: ${{ steps.get_details.outputs.version }}
+          FW_DEVICE_SHORT: ${{ steps.get_details.outputs.device_short }}
+          FW_URL: ${{ steps.get_details.outputs.url }}
+          FW_MD5: ${{ steps.get_details.outputs.md5 }}
+          FW_OTA_VERSION: ${{ steps.get_details.outputs.ota_version }}
         run: |
-          VERSION="${{ steps.get_details.outputs.version }}"
+          VERSION="${FW_VERSION}"
           if [[ "$VERSION" == "" || "$VERSION" == "null" ]]; then
              echo "No firmware version found."
              touch skip_check.txt
@@ -221,12 +229,12 @@ jobs:
           attempt=1
           while true; do
             if python3 check_arb_via_api.py \
-                --device-short "${{ steps.get_details.outputs.device_short }}" \
+                --device-short "${FW_DEVICE_SHORT}" \
                 --variant "${{ matrix.variant }}" \
                 --version "$VERSION" \
-                --url "${{ steps.get_details.outputs.url }}" \
-                --md5 "${{ steps.get_details.outputs.md5 }}" \
-                --ota-version "${{ steps.get_details.outputs.ota_version }}" \
+                --url "${FW_URL}" \
+                --md5 "${FW_MD5}" \
+                --ota-version "${FW_OTA_VERSION}" \
                 --json > result.json; then
               cat result.json
               echo "ok=true" >> $GITHUB_OUTPUT
@@ -268,11 +276,16 @@ jobs:
       # GLO/EU/etc. mirrors are fast enough for this fallback.
       - name: Fallback - Download with aria2c
         if: steps.cache-arb.outputs.cache-hit != 'true' && hashFiles('skip_check.txt') != '' && matrix.variant != 'CN'
+        env:
+          FW_URL: ${{ steps.get_details.outputs.url }}
+          FW_VERSION: ${{ steps.get_details.outputs.version }}
+          FW_MD5: ${{ steps.get_details.outputs.md5 }}
+          FW_OTA_VERSION: ${{ steps.get_details.outputs.ota_version }}
         run: |
-          URL="${{ steps.get_details.outputs.url }}"
-          VERSION="${{ steps.get_details.outputs.version }}"
-          MD5="${{ steps.get_details.outputs.md5 }}"
-          OTA_VERSION="${{ steps.get_details.outputs.ota_version }}"
+          URL="${FW_URL}"
+          VERSION="${FW_VERSION}"
+          MD5="${FW_MD5}"
+          OTA_VERSION="${FW_OTA_VERSION}"
           if [[ "$URL" == "" || "$URL" == "null" ]]; then
              exit 0
           fi
@@ -363,13 +376,17 @@ jobs:
       - name: Update JSON History (Current Version)
         id: update_history
         if: hashFiles('result.json') != ''
+        env:
+          FW_DEVICE_SHORT: ${{ steps.get_details.outputs.device_short }}
+          FW_VERSION: ${{ steps.get_details.outputs.version }}
+          FW_MD5: ${{ steps.get_details.outputs.md5 }}
         run: |
           python3 update_history.py \
-            "${{ steps.get_details.outputs.device_short }}" \
+            "${FW_DEVICE_SHORT}" \
             "${{ matrix.variant }}" \
-            "${{ steps.get_details.outputs.version }}" \
+            "${FW_VERSION}" \
             --json-file result.json \
-            --md5 "${{ steps.get_details.outputs.md5 }}"
+            --md5 "${FW_MD5}"
 
       - name: Upload Result
         uses: actions/upload-artifact@v5
@@ -379,6 +396,11 @@ jobs:
       
       - name: Send Telegram Notification
         if: steps.update_history.outputs.is_new == 'true' && env.TELEGRAM_BOT_TOKEN != '' && env.TELEGRAM_CHAT_ID != ''
+        env:
+          FW_VERSION: ${{ steps.get_details.outputs.version }}
+          FW_MD5: ${{ steps.get_details.outputs.md5 }}
+          FW_DEVICE_NAME: ${{ steps.get_details.outputs.device_name }}
+          FW_URL: ${{ steps.get_details.outputs.url }}
         run: |
           # Extract ARB from result.json (it is always created by previous steps if we are here)
           ARB=$(python3 -c "import sys, json; print(json.load(open('result.json')).get('arb_index', 'Unknown'))")
@@ -388,11 +410,12 @@ jobs:
           
           # Check if device+version is hardcode protected (shows ARB=0 but is actually protected)
           IS_HARDCODED=$(python3 -c "
+          import os
           from hardcode_rules import is_hardcode_protected
           from config import OOS_MAPPING
           device_id = '${{ matrix.device }}'
           oos_key = OOS_MAPPING.get(device_id, 'oneplus_' + device_id.lower().replace(' ', '_'))
-          version = '${{ steps.get_details.outputs.version }}'
+          version = os.environ['FW_VERSION']
           print('true' if is_hardcode_protected(oos_key, version) else 'false')
           ")
           if [[ "$IS_HARDCODED" == "true" ]]; then
@@ -401,7 +424,7 @@ jobs:
           fi
           
           # Prefer calculated MD5, fallback to API one
-          FINAL_MD5="${{ steps.get_details.outputs.md5 }}"
+          FINAL_MD5="${FW_MD5}"
           if [[ "$CALC_MD5" != "" && "$CALC_MD5" != "null" ]]; then
               FINAL_MD5="$CALC_MD5"
           fi
@@ -410,13 +433,13 @@ jobs:
             --token "$TELEGRAM_BOT_TOKEN" \
             --chat-id "$TELEGRAM_CHAT_ID" \
             --title "🆕 New Firmware Detected!" \
-            --device "${{ steps.get_details.outputs.device_name }}" \
+            --device "${FW_DEVICE_NAME}" \
             --variant "${{ matrix.variant }}" \
-            --version "${{ steps.get_details.outputs.version }}" \
+            --version "${FW_VERSION}" \
             --arb "$ARB" \
             --md5 "$FINAL_MD5" \
             --package-type "$PACKAGE_TYPE" \
-            --url "${{ steps.get_details.outputs.url }}"
+            --url "${FW_URL}"
 
 
       - name: Upload JSON History

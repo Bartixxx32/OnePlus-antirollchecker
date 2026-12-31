@@ -90,6 +90,11 @@ jobs:
       - name: Check ARB via OOS Downloader API (Springer)
         id: api_arb
         if: steps.cache-arb.outputs.cache-hit != 'true' && (matrix.source || 'springer') == 'springer'
+        env:
+          FW_VERSION: ${{ steps.get_details.outputs.version }}
+          FW_URL: ${{ steps.get_details.outputs.url }}
+          FW_MD5: ${{ steps.get_details.outputs.md5 }}
+          FW_OTA_VERSION: ${{ steps.get_details.outputs.ota_version }}
         run: |
           # Range-extract xbl_config through our oosdownloader API instead
           # of downloading the whole package (CN builds are several GB
@@ -105,10 +110,10 @@ jobs:
             if python3 check_arb_via_api.py \
                 --device-short "${{ matrix.device_short }}" \
                 --variant "${{ matrix.variant }}" \
-                --version "${{ steps.get_details.outputs.version }}" \
-                --url "${{ steps.get_details.outputs.url }}" \
-                --md5 "${{ steps.get_details.outputs.md5 }}" \
-                --ota-version "${{ steps.get_details.outputs.ota_version }}" \
+                --version "${FW_VERSION}" \
+                --url "${FW_URL}" \
+                --md5 "${FW_MD5}" \
+                --ota-version "${FW_OTA_VERSION}" \
                 --json > result.json; then
               cat result.json
               echo "ok=true" >> $GITHUB_OUTPUT
@@ -144,10 +149,14 @@ jobs:
 
       - name: Download Firmware
         if: steps.cache-arb.outputs.cache-hit != 'true' && steps.api_arb.outputs.ok != 'true' && (matrix.source || 'springer') == 'springer' && matrix.variant != 'CN'
+        env:
+          FW_URL: ${{ steps.get_details.outputs.url }}
+          FW_VERSION: ${{ steps.get_details.outputs.version }}
+          FW_MD5: ${{ steps.get_details.outputs.md5 }}
         run: |
-          URL="${{ steps.get_details.outputs.url }}"
-          VERSION="${{ steps.get_details.outputs.version }}"
-          MD5="${{ steps.get_details.outputs.md5 }}"
+          URL="${FW_URL}"
+          VERSION="${FW_VERSION}"
+          MD5="${FW_MD5}"
 
           MAX_RETRIES=5
           RETRY_COUNT=0
@@ -197,6 +206,11 @@ jobs:
 
       - name: Check ARB locally (all signed partitions)
         if: (matrix.source || 'springer') == 'springer' && steps.cache-arb.outputs.cache-hit != 'true' && steps.api_arb.outputs.ok != 'true' && hashFiles('firmware.zip') != ''
+        env:
+          FW_VERSION: ${{ steps.get_details.outputs.version }}
+          FW_OTA_VERSION: ${{ steps.get_details.outputs.ota_version }}
+          FW_MD5: ${{ steps.get_details.outputs.md5 }}
+          FW_URL: ${{ steps.get_details.outputs.url }}
         run: |
           # Fail-closed local check: extracts every candidate present in
           # the payload manifest (xbl_config, tz, xbl, abl, uefi, hyp,
@@ -205,10 +219,10 @@ jobs:
           if ! python3 check_local_zip.py firmware.zip \
             --tools-dir tools \
             --output-dir extracted \
-            --version "${{ steps.get_details.outputs.version }}" \
-            --ota-version "${{ steps.get_details.outputs.ota_version }}" \
-            --md5 "${{ steps.get_details.outputs.md5 }}" \
-            --url "${{ steps.get_details.outputs.url }}" \
+            --version "${FW_VERSION}" \
+            --ota-version "${FW_OTA_VERSION}" \
+            --md5 "${FW_MD5}" \
+            --url "${FW_URL}" \
             --json > result.json; then
             echo "::error::Local ARB check unverifiable, failing the job"
             rm -f result.json
@@ -217,10 +231,14 @@ jobs:
 
       - name: Check ARB via HTTP Range (OU)
         if: startsWith(matrix.source || 'springer', 'ou_')
+        env:
+          FW_URL: ${{ steps.get_details.outputs.url }}
+          FW_VERSION: ${{ steps.get_details.outputs.version }}
+          FW_MD5: ${{ steps.get_details.outputs.md5 }}
         run: |
-          URL="${{ steps.get_details.outputs.url }}"
-          VERSION="${{ steps.get_details.outputs.version }}"
-          MD5="${{ steps.get_details.outputs.md5 }}"
+          URL="${FW_URL}"
+          VERSION="${FW_VERSION}"
+          MD5="${FW_MD5}"
 
           if [[ "$URL" == "" || "$URL" == "null" ]]; then
             echo "No download URL found."
@@ -238,14 +256,17 @@ jobs:
 
       - name: Update History (Historical)
         if: hashFiles('result.json') != ''
+        env:
+          FW_VERSION: ${{ steps.get_details.outputs.version }}
+          FW_MD5: ${{ steps.get_details.outputs.md5 }}
         run: |
           python3 update_history.py \
             "${{ matrix.device_short }}" \
             "${{ matrix.variant }}" \
-            "${{ steps.get_details.outputs.version }}" \
+            "${FW_VERSION}" \
             --json-file result.json \
             --historical \
-            --md5 "${{ steps.get_details.outputs.md5 }}"
+            --md5 "${FW_MD5}"
 
       - name: Upload History
         uses: actions/upload-artifact@v5

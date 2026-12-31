@@ -146,7 +146,7 @@ const renderBadge = (v) => {
     // Undetectable ARB is a manual flag (hardcoded rules) based on
     // confirmed downgrade-brick reports, never an automatic parser failure.
     if (v.is_hardcoded) return `<span class="badge badge-hardcode" title="Manually flagged from downgrade-brick reports (hardcoded ARB protection)"><span class="badge-dot"></span>Undetectable ARB</span>`;
-    if (v.arb_detected === false || (typeof v.arb === 'number' && v.arb < 0)) return `<span class="badge badge-safe" title="No ARB record could be parsed; left as Safe"><span class="badge-dot"></span>Safe</span>`;
+    if (v.arb_detected === false || (typeof v.arb === 'number' && v.arb < 0)) return `<span class="badge badge-warning" title="ARB could not be verified"><span class="badge-dot"></span>Unknown</span>`;
     if (v.arb === 0) return `<span class="badge badge-safe"><span class="badge-dot"></span>Safe</span>`;
     if (typeof v.arb === 'number' && v.arb > 0) return `<span class="badge badge-danger"><span class="badge-dot"></span>Protected</span>`;
     return `<span class="badge badge-warning"><span class="badge-dot"></span>Unknown</span>`;

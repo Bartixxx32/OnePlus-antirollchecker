@@ -176,11 +176,11 @@ def main():
         # standard ARB is typically integer string "0" or "1"
         arb_val = int(args.arb.strip())
         if arb_val < 0:
-            # Auto parser failure: not manually flagged. Leave it as Safe
+            # Auto parser failure: not manually flagged. Report Unknown
             # without falsely displaying a detected ARB index.
             arb_display = "?"
-            arb_emoji = "✅"
-            arb_suffix = "Safe"
+            arb_emoji = "❓"
+            arb_suffix = "Unknown"
         elif arb_val > 0:
             arb_emoji = "❌" # Should probably be warning/error
         else:

@@ -171,12 +171,14 @@ jobs:
               --output-dir extracted \
               --final-dir firmware_data \
               --json > result.json
+            python3 mark_partial.py
           elif [ -f firmware.7z ]; then
             python3 analyze_firmware.py firmware.7z \
               --tools-dir tools \
               --output-dir extracted \
               --final-dir firmware_data \
               --json > result.json
+            python3 mark_partial.py
           elif [ -f firmware.zip ]; then
             # Full OTA ZIP: check every signed bootloader partition and
             # require package metadata identity + local MD5.
@@ -236,7 +238,7 @@ jobs:
                       status = '? ⚠️ **Undetectable ARB**'
                   elif unknown_arb:
                       arb_display = "?"
-                      status = '✅ **Safe to flash/roll back**'
+                      status = '❓ **Unknown: do not assume downgrade is safe**'
                   else:
                       arb_display = arb
                       status = '✅ **Safe to flash/roll back**' if arb_text == '0' else '⚠️ **Anti-Rollback Active!**'

@@ -226,6 +226,9 @@ def analyze_zip(zip_path, tools_dir, output_dir, version=None,
                 expected_ota=None, expected_md5=None, url=None):
     metadata = read_metadata_from_zip(zip_path)
     seed = validate_metadata(metadata, version, expected_ota)
+    if expected_ota and not expected_md5 and (
+            is_legacy_seed(seed) != is_legacy_seed(expected_ota)):
+        raise LocalArbError("Legacy seed match needs an expected MD5")
     md5 = _md5_file(zip_path)
     if expected_md5 and md5 != str(expected_md5).strip().lower():
         raise LocalArbError(

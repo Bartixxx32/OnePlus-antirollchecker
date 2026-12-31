@@ -441,8 +441,8 @@ async def status_cmd(update: Update, context: ContextTypes.DEFAULT_TYPE):
                     # Parser could not read an ARB record: left as Safe;
                     # Undetectable ARB is reserved for manual hardcoded flags.
                     arb_display = "?"
-                    status_icon = "🟢"
-                    arb_note = " (Safe)"
+                    status_icon = "❓"
+                    arb_note = " (Unknown)"
                 else:
                     arb = v_det.get('arb', '?')
                     arb_display = arb
@@ -502,8 +502,8 @@ async def latest(update: Update, context: ContextTypes.DEFAULT_TYPE, is_callback
             arb_note = " (Undetectable ARB)"
         elif arb_detected is False or (isinstance(v_det.get('arb'), (int, float)) and v_det.get('arb') < 0):
             arb_display = "?"
-            status_icon = "🟢"
-            arb_note = " (Safe)"
+            status_icon = "❓"
+            arb_note = " (Unknown)"
         else:
             arb = v_det.get('arb', '?')
             arb_display = arb

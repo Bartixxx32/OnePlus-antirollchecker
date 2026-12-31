@@ -154,6 +154,7 @@ jobs:
               --final-dir firmware_data \
               --allow-unknown \
               --json > result.json
+            python3 mark_partial.py
           elif [ -f firmware.7z ]; then
             python3 analyze_firmware.py firmware.7z \
               --tools-dir tools \
@@ -161,6 +162,7 @@ jobs:
               --final-dir firmware_data \
               --allow-unknown \
               --json > result.json
+            python3 mark_partial.py
           else
             # Full OTA ZIP: check every signed bootloader partition and
             # require package metadata identity + local MD5.

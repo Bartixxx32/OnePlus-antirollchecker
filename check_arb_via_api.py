@@ -241,7 +241,9 @@ def _check_single_partition(url, version, md5=None, partition="xbl_config",
     expected_ota = str(ota_version or "").strip()
     got_ota = str(response.headers.get("X-Ota-Version") or "").strip()
     if expected_ota:
-        if not _seeds_equivalent(got_ota, expected_ota):
+        if not _seeds_equivalent(got_ota, expected_ota) or (
+                not md5 and _is_legacy_seed(got_ota)
+                != _is_legacy_seed(expected_ota)):
             raise ArbIdentityError(
                 f"Partition {partition} identity mismatch: API seed "
                 f"{got_ota or 'missing'}, requested {expected_ota}")
@@ -394,7 +396,9 @@ def check_arb_via_v2(device_short, variant, version, url=None, md5=None,
         raise ArbIdentityError("OOS v2 response has no OTA build seed")
     expected_ota = str(ota_version or "").strip()
     if expected_ota:
-        if not _seeds_equivalent(got_ota, expected_ota):
+        if not _seeds_equivalent(got_ota, expected_ota) or (
+                not md5 and _is_legacy_seed(got_ota)
+                != _is_legacy_seed(expected_ota)):
             raise ArbIdentityError(
                 f"OOS v2 identity mismatch: checked {got_ota}, "
                 f"requested {expected_ota} ({version})")
