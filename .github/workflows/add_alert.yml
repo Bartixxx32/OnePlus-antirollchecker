@@ -24,6 +24,21 @@ on:
           - info
           - warning
           - danger
+      icon:
+        description: 'Alert icon (warning = default triangle; old app versions ignore this and show the triangle)'
+        required: false
+        default: 'warning'
+        type: choice
+        options:
+          - warning
+          - info
+          - success
+          - error
+          - party
+          - christmas
+          - fireworks
+          - gift
+          - none
       display:
         description: 'Where to show (banner=carousel, notification=system, omit=both)'
         required: false
@@ -68,6 +83,12 @@ jobs:
           if display:
               new_alert["display"] = display
 
+          # warning is the app default, so it stays out of the JSON and
+          # default alerts look exactly like alerts from before icons.
+          icon = os.environ.get("ICON", "").strip()
+          if icon and icon != "warning":
+              new_alert["icon"] = icon
+
           if "alerts" not in data or not isinstance(data["alerts"], list):
               data["alerts"] = []
 
@@ -87,6 +108,7 @@ jobs:
           DEVICE: ${{ inputs.device }}
           TYPE: ${{ inputs.type }}
           DISPLAY: ${{ inputs.display }}
+          ICON: ${{ inputs.icon }}
 
       - name: Commit and push to main
         run: |
