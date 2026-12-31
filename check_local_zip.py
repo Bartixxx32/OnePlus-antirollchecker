@@ -14,6 +14,7 @@ import argparse
 import hashlib
 import json
 import logging
+import re
 import shutil
 import subprocess
 import sys
@@ -35,6 +36,28 @@ PARSE_UNSUPPORTED = {"abl", "xbl_config"}
 
 class LocalArbError(RuntimeError):
     """Fail-closed local ARB verification error."""
+
+
+def seeds_equivalent(a, b):
+    """True when two OTA seeds name the same build.
+
+    Sources disagree on the channel letter for the same package:
+    Springer lists Find X9 Ultra 17.0.0.101 as CPH2841_11.A.10_1100_
+    202610181148 while the package metadata (same MD5) carries
+    CPH2841_11.C.10_1100_202610181148. Model, build and timestamp
+    identical with only the letter differing is the same build;
+    anything else (foreign model/build/timestamp) is not. The MD5
+    check stays exact wherever an MD5 is requested.
+    """
+    a = str(a or "").strip()
+    b = str(b or "").strip()
+    if not a or not b:
+        return False
+    if a == b:
+        return True
+    ma = re.match(r"^(.+_11\.)[A-Z](\..+)$", a)
+    mb = re.match(r"^(.+_11\.)[A-Z](\..+)$", b)
+    return bool(ma and mb and ma.groups() == mb.groups())
 
 
 def model_of(value):
@@ -65,7 +88,7 @@ def validate_metadata(metadata, version=None, expected_ota=None):
         raise LocalArbError("Package has no OTA build seed (ota_version)")
     if not model_of(seed):
         raise LocalArbError(f"Malformed OTA build seed: {seed}")
-    if expected_ota and seed != str(expected_ota).strip():
+    if expected_ota and not seeds_equivalent(seed, expected_ota):
         raise LocalArbError(
             f"Package identity mismatch: seed {seed} != {expected_ota}")
     version_name = str((metadata or {}).get("version_name") or "").strip()

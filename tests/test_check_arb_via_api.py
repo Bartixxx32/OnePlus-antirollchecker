@@ -115,6 +115,39 @@ def test_v2_rejects_missing_seed():
         mod.check_arb_via_v2("15", "EU", VERSION, md5=MD5, session=session)
 
 
+def test_v2_accepts_seed_channel_letter_alias():
+    # Find X9 Ultra 17.0.0.101: Springer seed ...11.A.10..., package
+    # metadata ...11.C.10..., same MD5/build/timestamp. Same build,
+    # not a foreign package; MD5 check stays exact.
+    session = FakeSession([v2_ok(
+        ota_version="CPH2841_11.C.10_1100_202610181148")])
+    result = mod.check_arb_via_v2(
+        "Find X9 Ultra", "SG", "CPH2841_17.0.0.101(EX01)", md5=MD5,
+        ota_version="CPH2841_11.A.10_1100_202610181148", session=session)
+    assert result["ota_version"] == "CPH2841_11.C.10_1100_202610181148"
+
+
+def test_v2_rejects_seed_alias_with_different_build():
+    session = FakeSession([v2_ok(
+        ota_version="CPH2841_11.C.12_1120_202611051008")])
+    with pytest.raises(mod.ArbIdentityError, match="identity mismatch"):
+        mod.check_arb_via_v2(
+            "Find X9 Ultra", "SG", "CPH2841_17.0.0.101(EX01)", md5=MD5,
+            ota_version="CPH2841_11.A.10_1100_202610181148",
+            session=session)
+
+
+def test_seeds_equivalent_only_letter_may_differ():
+    assert mod._seeds_equivalent(SEED, SEED)
+    assert mod._seeds_equivalent(
+        "CPH2841_11.A.10_1100_202610181148",
+        "CPH2841_11.C.10_1100_202610181148")
+    assert not mod._seeds_equivalent(SEED, OTHER_OWN_SEED)
+    assert not mod._seeds_equivalent(SEED, FOREIGN_SEED)
+    assert not mod._seeds_equivalent(SEED, "")
+    assert not mod._seeds_equivalent("", "")
+
+
 def test_v2_rejects_explicit_seed_mismatch():
     session = FakeSession([v2_ok()])
     with pytest.raises(mod.ArbIdentityError, match="identity mismatch"):

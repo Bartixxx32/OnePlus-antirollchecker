@@ -193,3 +193,13 @@ def test_missing_ota_metadata_entry_fails_closed(tmp_path, monkeypatch):
     zip_path = make_zip(tmp_path, metadata={})
     with pytest.raises(mod.LocalArbError, match="Could not read OTA metadata"):
         mod.analyze_zip(zip_path, tmp_path / "tools", tmp_path / "out")
+
+
+def test_expected_ota_channel_letter_alias_accepted():
+    # Springer A.10 vs package metadata C.10, same build/timestamp.
+    seed = mod.validate_metadata(
+        {"ota_version": "CPH2841_11.C.10_1100_202610181148",
+         "version_name": "CPH2841_17.0.0.101(EX01)"},
+        version="CPH2841_17.0.0.101(EX01)",
+        expected_ota="CPH2841_11.A.10_1100_202610181148")
+    assert seed == "CPH2841_11.C.10_1100_202610181148"

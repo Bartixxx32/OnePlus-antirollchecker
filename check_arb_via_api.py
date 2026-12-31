@@ -16,6 +16,7 @@ import hashlib
 import json
 import logging
 import random
+import re
 import sys
 import time
 
@@ -104,6 +105,28 @@ def _request_with_retry(session, method, url, timeout, **kwargs):
     return response
 
 
+def _seeds_equivalent(a, b):
+    """True when two OTA seeds name the same build.
+
+    Sources disagree on the channel letter for the same package:
+    Springer lists Find X9 Ultra 17.0.0.101 as CPH2841_11.A.10_1100_
+    202610181148 while the package metadata (same MD5) carries
+    CPH2841_11.C.10_1100_202610181148. Model, build and timestamp
+    identical with only the letter differing is the same build;
+    anything else (foreign model/build/timestamp) is not. The MD5
+    check stays exact wherever an MD5 is requested.
+    """
+    a = str(a or "").strip()
+    b = str(b or "").strip()
+    if not a or not b:
+        return False
+    if a == b:
+        return True
+    ma = re.match(r"^(.+_11\.)[A-Z](\..+)$", a)
+    mb = re.match(r"^(.+_11\.)[A-Z](\..+)$", b)
+    return bool(ma and mb and ma.groups() == mb.groups())
+
+
 def _model_of(version):
     if not version or "_" not in str(version):
         return None
@@ -171,7 +194,7 @@ def _check_single_partition(url, version, md5=None, partition="xbl_config",
     expected_ota = str(ota_version or "").strip()
     got_ota = str(response.headers.get("X-Ota-Version") or "").strip()
     if expected_ota:
-        if got_ota != expected_ota:
+        if not _seeds_equivalent(got_ota, expected_ota):
             raise ArbIdentityError(
                 f"Partition {partition} identity mismatch: API seed "
                 f"{got_ota or 'missing'}, requested {expected_ota}")
@@ -327,7 +350,7 @@ def check_arb_via_v2(device_short, variant, version, url=None, md5=None,
         raise ArbIdentityError("OOS v2 response has no OTA build seed")
     expected_ota = str(ota_version or "").strip()
     if expected_ota:
-        if got_ota != expected_ota:
+        if not _seeds_equivalent(got_ota, expected_ota):
             raise ArbIdentityError(
                 f"OOS v2 identity mismatch: checked {got_ota}, "
                 f"requested {expected_ota} ({version})")
