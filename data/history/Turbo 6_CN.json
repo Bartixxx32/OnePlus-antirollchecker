@@ -7,10 +7,11 @@
       "minor": 0,
       "arb_detected": true,
       "first_seen": "2026-12-30",
-      "last_checked": "2026-12-30",
+      "last_checked": "2027-01-02",
       "status": "current",
       "package_type": "full",
-      "md5": "206e34b94358c22394d40a9147cc16d7"
+      "md5": "206e34b94358c22394d40a9147cc16d7",
+      "ota_version": "PLU110_11.C.19_1190_202612121630"
     },
     {
       "version": "PLU110_17.0.0.100(CN01)",
